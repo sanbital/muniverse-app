@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MUNIVERSE App</title>
+  <meta name="robots" content="noindex" />
+  <script>
+    (function () {
+      var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+      var IOS_URL = "https://apps.apple.com/app/idXXXXXXXXX";
+      var AND_URL = "https://play.google.com/store/apps/details?id=XXXXXXXXX";
+
+      if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+        window.location.replace(IOS_URL);
+      } else if (/Android/.test(ua)) {
+        window.location.replace(AND_URL);
+      }
+    })();
+  </script>
+</head>
+<body>
+  이동 중입니다…<br/>
+  <a href="https://apps.apple.com/app/idXXXXXXXXX">App Store</a> ·
+  <a href="https://play.google.com/store/apps/details?id=XXXXXXXXX">Google Play</a>
+</body>
+</html>
