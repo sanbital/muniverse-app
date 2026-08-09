@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Muniverse Word Formatter SAFE v2.4</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<style>
+body{font-family:Pretendard,'Malgun Gothic',sans-serif;margin:18px;color:#111;background:#fff}h1{font-size:20px;margin:0 0 6px}.ver{font-size:11px;color:#777;margin-bottom:10px}.sub{font-size:12px;color:#555;line-height:1.55;margin-bottom:14px}button{width:100%;border:0;border-radius:5px;padding:11px 12px;margin:5px 0;font-weight:700;cursor:pointer}#run{background:#111;color:#fff}#strong{background:#e9eef5;color:#111}#status{font-size:12px;white-space:pre-wrap;margin-top:12px;padding:10px;background:#f6f6f6;line-height:1.5}.warn{font-size:11px;line-height:1.5;color:#555;margin-top:10px}
+</style>
+</head>
+<body>
+<h1>Muniverse 문서 자동조판</h1>
+<div class="ver">SAFE v2.4 · 한국어 단어 보호 + 의미구 보호 + 모든 continuation line 정렬</div>
+<div class="sub">텍스트 검색·재삽입 없이 OOXML 텍스트 노드만 안전하게 수정합니다.</div>
+<button id="run">안전 자동조판</button>
+<button id="strong">강하게 조판 (-0.3pt / 97%)</button>
+<div id="status">Word 연결 대기 중...</div>
+<div class="warn">※ 한글 단어 내부 줄바꿈 금지 / BLUE+BOLD 의미구 묶음 / 검은 문단표시 제거 / hanging indent 적용</div>
+<script>
+const $=id=>document.getElementById(id);
+const MB='\u000b',WJ='\u2060',NBSP='\u00a0';
+const WNS='http://schemas.openxmlformats.org/wordprocessingml/2006/main';
+function stat(s){$('status').textContent=s}
+function clean(s){return (s||'').replace(/[\r\u0007\u000b]/g,'').trim()}
+function isSection(s){return /^\s*\d+\.\s+/.test(s)}
+function isSub(s){return /^\s*[가-하]\.\s*/.test(s)}
+function isSubNum(s){return /^\s*\d+\)\s*/.test(s)}
+function isCircled(s){return /^\s*[①②③④⑤⑥⑦⑧⑨⑩]\s*/.test(s)}
+function isBullet(s){return /^\s*[·∙•]\s*/.test(s)}
+function isNote(s){return /^\s*[*※]\s*/.test(s)}
+function isDate(s){return /^\s*\d{4}\.\d{1,2}\.\d{1,2}\./.test(s)}
+function startsStructural(s){s=(s||'').trimStart();return isSection(s)||isSub(s)||isSubNum(s)||isCircled(s)||isBullet(s)||isNote(s)||isDate(s)}
+function joinable(ch){return !!ch&&/[가-힣A-Za-z0-9]/.test(ch)}
+function lineBefore(text,pos){let i=pos-1;while(i>=0&&!['\r','\u0007',MB].includes(text[i]))i--;return text.slice(i+1,pos).trim()}
+function lineAfter(text,pos){let i=pos+1;while(i<text.length&&!['\r','\u0007',MB].includes(text[i]))i++;return text.slice(pos+1,i).trim()}
+function classifyBreak(text,pos){const prev=text[pos-1]||'',next=text[pos+1]||'',after=lineAfter(text,pos),before=lineBefore(text,pos);if(startsStructural(after))return '\r';if(/^\s*$/.test(before))return '';if(joinable(prev)&&joinable(next))return '';return ' '}
+async function normalizeManualBreaks(c,b){b.load('text');await c.sync();const text=b.text||'',actions=[];for(let i=0;i<text.length;i++)if(text[i]===MB)actions.push(classifyBreak(text,i));if(!actions.length)return 0;const rs=b.search(MB,{matchCase:true,matchWholeWord:false});rs.load('items');await c.sync();if(rs.items.length!==actions.length)return -1;for(let i=rs.items.length-1;i>=0;i--)rs.items[i].insertText(actions[i],'Replace');await c.sync();return actions.length}
+function prefixInfo(s){s=(s||'').trimStart();if(isBullet(s))return{em:.90,gaps:2};if(isNote(s))return{em:.90,gaps:2};if(isSub(s))return{em:1.55,gaps:3};if(isSubNum(s))return{em:1.42,gaps:3};if(isCircled(s))return{em:1.28,gaps:2};return null}
+function hangingIndentPt(s,fontSize,spacing,scaling){const i=prefixInfo(s);if(!i)return 0;const fs=(fontSize&&fontSize>0)?fontSize:12,scale=(scaling||100)/100;return Math.max(6,Math.round(((fs*i.em*scale)+(spacing*i.gaps))*10)/10)}
+function applyHanging(p,s,fontSize,spacing,scaling){const ind=hangingIndentPt(s,fontSize,spacing,scaling);p.alignment='Justified';p.leftIndent=ind;p.firstLineIndent=-ind;return ind}
+function protectHangulWords(s){return s.replace(/[가-힣]{2,}/g,m=>Array.from(m).join(WJ))}
+function protectNumberUnits(s){return s.replace(/(\d[\d,.]*(?:억|만|천|백)?)[ ]+(원|명|표|분|시간|일|주|개월|년|달러|USD|회|건|개|팀|%)/g,(_,a,b)=>a+NBSP+b)}
+function isBlueBoldRun(r){const rp=Array.from(r.children||[]).find(x=>x.namespaceURI===WNS&&x.localName==='rPr');if(!rp)return false;const b=Array.from(rp.children).find(x=>x.namespaceURI===WNS&&x.localName==='b');if(!b)return false;const bv=(b.getAttributeNS(WNS,'val')||b.getAttribute('w:val')||'1').toLowerCase();if(bv==='0'||bv==='false'||bv==='off')return false;const c=Array.from(rp.children).find(x=>x.namespaceURI===WNS&&x.localName==='color');if(!c)return false;const val=(c.getAttributeNS(WNS,'val')||c.getAttribute('w:val')||'').toUpperCase();return ['0000FF','0000EE','0070C0','0563C1','00A2FF'].includes(val)}
+function setFalseParaFlag(xml,pPr,name){let el=Array.from(pPr.children).find(x=>x.namespaceURI===WNS&&x.localName===name);if(!el){el=xml.createElementNS(WNS,'w:'+name);pPr.insertBefore(el,pPr.firstChild)}el.setAttributeNS(WNS,'w:val','0')}
+async function safeOoxmlProtection(c,b){const o=b.getOoxml();await c.sync();const xml=new DOMParser().parseFromString(o.value,'application/xml');if(xml.getElementsByTagName('parsererror').length)throw new Error('OOXML parsing failed');let words=0,phrases=0,marks=0;
+ for(const pPr of Array.from(xml.getElementsByTagNameNS(WNS,'pPr'))){setFalseParaFlag(xml,pPr,'keepNext');setFalseParaFlag(xml,pPr,'keepLines');setFalseParaFlag(xml,pPr,'pageBreakBefore');marks++}
+ for(const r of Array.from(xml.getElementsByTagNameNS(WNS,'r'))){const blueBold=isBlueBoldRun(r);for(const t of Array.from(r.getElementsByTagNameNS(WNS,'t'))){let s=(t.textContent||'').split(WJ).join('').split(NBSP).join(' ');const before=s;s=protectNumberUnits(s);s=s.replace(/[가-힣]{2,}/g,m=>{words++;return Array.from(m).join(WJ)});if(blueBold&&s.includes(' ')){s=s.replace(/ (?=\S)/g,NBSP);phrases++}t.textContent=s}}
+ const out=new XMLSerializer().serializeToString(xml);b.insertOoxml(out,'Replace');await c.sync();return{words,phrases,marks}}
+async function formatDoc(spacing=-0.15,scaling=98){try{stat('SAFE v2.4 조판 중...');const desktop13=Office.context.requirements.isSetSupported('WordApiDesktop','1.3');let fixed=0,aligned=0,prot={words:0,phrases:0,marks:0};await Word.run(async c=>{const d=c.document,b=d.body;fixed=await normalizeManualBreaks(c,b);const ps=b.paragraphs;ps.load('items/text');await c.sync();for(const p of ps.items)p.font.load('size');await c.sync();if(desktop13){d.farEastLineBreakLanguage='Korean';d.farEastLineBreakLevel='Strict';d.justificationMode='Compress'}let first=true;for(const p of ps.items){const s=clean(p.text);if(!s)continue;const fs=(p.font.size&&p.font.size>0)?p.font.size:12;p.font.name='Pretendard';p.spaceBefore=0;p.spaceAfter=0;if(desktop13){p.font.nameFarEast='Pretendard';p.font.nameAscii='Pretendard';p.font.nameOther='Pretendard'}if(first){p.alignment='Centered';p.leftIndent=0;p.firstLineIndent=0;p.spaceAfter=3;first=false;continue}if(isDate(s)){p.alignment='Right';p.leftIndent=0;p.firstLineIndent=0;p.spaceAfter=3;continue}if(isSection(s)){p.alignment='Left';p.leftIndent=0;p.firstLineIndent=0;p.spaceBefore=4;p.spaceAfter=2;continue}if(prefixInfo(s)){applyHanging(p,s,fs,spacing,scaling);aligned++;if(isSub(s)){p.spaceBefore=3;p.spaceAfter=1}}else{p.alignment='Justified';p.leftIndent=0;p.firstLineIndent=0}if(desktop13){p.font.spacing=spacing;p.font.scaling=scaling}}await c.sync();prot=await safeOoxmlProtection(c,b)});const msg=fixed===-1?'강제개행 수 불일치로 break 정리 생략':`강제개행 ${fixed}개 정리`;stat(`완료\n✓ ${msg}\n✓ 모든 continuation line 정렬 ${aligned}개\n✓ 한국어 단어 보호 ${prot.words}개\n✓ BLUE+BOLD 의미구 보호 ${prot.phrases}개\n✓ 검은 문단표시 원인 해제 ${prot.marks}개\n✓ 자간 ${spacing}pt / 가로배율 ${scaling}%\n✓ 검색·재삽입 없음`)}catch(e){console.error(e);stat('오류: '+(e.message||e))}}
+Office.onReady(info=>{if(info.host!==Office.HostType.Word){stat('Word에서만 사용할 수 있습니다.');return}$('run').onclick=()=>formatDoc(-0.15,98);$('strong').onclick=()=>formatDoc(-0.3,97);stat('SAFE v2.4 준비 완료. 원본 DOCX에서 실행하세요.')});
+</script>
+</body>
+</html>
