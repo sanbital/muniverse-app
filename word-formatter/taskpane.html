@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muniverse Word Formatter</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <style>
+    body{font-family:Pretendard,'Malgun Gothic',sans-serif;margin:18px;color:#111;background:#fff}
+    h1{font-size:20px;margin:0 0 8px}.sub{font-size:12px;color:#666;line-height:1.55;margin-bottom:14px}
+    button{width:100%;border:0;border-radius:5px;padding:11px 12px;margin:5px 0;font-weight:700;cursor:pointer}
+    #run{background:#111;color:#fff}#restore{background:#eee;color:#222}
+    #status{font-size:12px;white-space:pre-wrap;margin-top:12px;padding:10px;background:#f6f6f6;line-height:1.5}
+  </style>
+</head>
+<body>
+  <h1>Muniverse 문서 자동조판</h1>
+  <div class="sub">Node·CMD·로컬 서버 없이 실행되는 호스팅형 Word Add-in</div>
+  <button id="run">지금 자동조판</button>
+  <button id="restore">보호문자 제거</button>
+  <div id="status">Word 연결 대기 중...</div>
+<script>
+const WJ='\u2060', NBSP='\u00A0';
+const $=id=>document.getElementById(id);
+function stat(s){$('status').textContent=s}
+function clean(s){return (s||'').replace(/[\r\u0007\u000b]/g,'').trim()}
+function isSection(s){return /^\s*\d+\.\s+/.test(s)}
+function isSub(s){return /^\s*[가-하]\.\s*/.test(s)}
+function isBullet(s){return /^\s*[·∙•]\s*/.test(s)}
+function isNote(s){return /^\s*[*※]\s*/.test(s)}
+function isDate(s){return /^\s*\d{4}\.\d{1,2}\.\d{1,2}\./.test(s)}
+function protectToken(t){if(!/[가-힣]/.test(t)||t.length<2||t.length>30||t.includes(WJ))return t;return Array.from(t).join(WJ)}
+function phraseNoBreak(p){return p.split(' ').map(x=>/[가-힣]/.test(x)&&x.length>1?Array.from(x).join(WJ):x).join(NBSP)}
+const fixedPhrases=['비즈니스 모델','플랫폼 가치','글로벌 트래픽','신규 가입자','신규 가입 및 결제 전환','결제 전환','콘텐츠 제작','투표권 내재화','본사 시너지','랜딩 전환율','수익 모델','엄격히 준수해야 함','플랫폼 가치 제고','랜딩 전환율 극대화'];
+function getPhrases(text){const out=new Set(fixedPhrases.filter(p=>text.includes(p)));for(const m of text.matchAll(/\d[\d,.]*(?:억|만|천|백)?\s*(?:원|명|표|분|시간|일|주|개월|년|달러|USD|회|건|개|팀|%)/g))out.add(m[0].trim());return [...out].sort((a,b)=>b.length-a.length)}
+async function replaceAll(body,needle,repl){const rs=body.search(needle,{matchCase:true,matchWholeWord:false});rs.load('items');await body.context.sync();for(const r of rs.items)r.insertText(repl,'Replace');if(rs.items.length)await body.context.sync()}
+async function removeProtection(){try{stat('보호문자 제거 중...');await Word.run(async c=>{const b=c.document.body;await replaceAll(b,WJ,'');await replaceAll(b,NBSP,' ');});stat('보호문자 제거 완료');}catch(e){stat('오류: '+e.message)}}
+async function normalizeManualBreaks(body){let rs=body.search('^l',{matchCase:true,matchWholeWord:false});rs.load('items,text');await body.context.sync();for(let i=rs.items.length-1;i>=0;i--){const r=rs.items[i];r.insertText(' ','Replace')}if(rs.items.length)await body.context.sync()}
+async function formatDoc(){try{
+ stat('자동조판 중...');
+ const desktop13=Office.context.requirements.isSetSupported('WordApiDesktop','1.3');
+ await Word.run(async c=>{
+   const d=c.document,b=d.body,ps=b.paragraphs;b.load('text');ps.load('items/text');await c.sync();
+   await replaceAll(b,WJ,''); await replaceAll(b,NBSP,' ');
+   await normalizeManualBreaks(b);
+   ps.load('items/text');b.load('text');await c.sync();
+   if(desktop13){d.farEastLineBreakLanguage='Korean';d.farEastLineBreakLevel='Strict';d.justificationMode='Compress'}
+   let first=true;
+   for(const p of ps.items){const s=clean(p.text);if(!s)continue;
+     p.font.name='Pretendard'; p.spaceBefore=0; p.spaceAfter=0;
+     if(desktop13){p.font.nameFarEast='Pretendard';p.font.nameAscii='Pretendard';p.font.nameOther='Pretendard'}
+     if(first){p.alignment='Centered';p.font.bold=true;p.spaceAfter=3;first=false;continue}
+     if(isDate(s)){p.alignment='Right';p.spaceAfter=3}
+     else if(isSection(s)){p.alignment='Left';p.font.bold=true;p.spaceBefore=4;p.spaceAfter=2}
+     else if(isSub(s)){p.alignment='Justified';p.leftIndent=18;p.firstLineIndent=-18;p.spaceBefore=3;p.spaceAfter=1;p.font.bold=true}
+     else if(isBullet(s)){p.alignment='Justified';p.leftIndent=11;p.firstLineIndent=-11}
+     else if(isNote(s)){p.alignment='Justified';p.leftIndent=10;p.firstLineIndent=-10}
+     else{p.alignment='Justified';p.leftIndent=0;p.firstLineIndent=0}
+     if(desktop13&&!isSection(s)&&!isDate(s)){p.font.spacing=-0.1;p.font.scaling=99}
+   }
+   await c.sync();
+   b.load('text');await c.sync();
+   for(const phrase of getPhrases(b.text.replaceAll(WJ,'').replaceAll(NBSP,' ')))await replaceAll(b,phrase,phraseNoBreak(phrase));
+   b.load('text');await c.sync();
+   const tokens=[...new Set(b.text.replaceAll(WJ,'').split(/\s+/).filter(x=>/[가-힣]/.test(x)&&x.length>=2&&x.length<=30))].sort((a,b)=>b.length-a.length);
+   for(const t of tokens){const pt=protectToken(t);if(pt!==t)await replaceAll(b,t,pt)}
+   await c.sync();
+ });
+ stat('완료\n✓ Word Compress\n✓ 양쪽 정렬\n✓ 자간 -0.1pt / 장평 99%\n✓ 한국어 단어 내부 줄바꿈 보호');
+ }catch(e){console.error(e);stat('오류: '+(e.message||e))}}
+Office.onReady(info=>{if(info.host!==Office.HostType.Word){stat('Word에서만 사용할 수 있습니다.');return}$('run').onclick=formatDoc;$('restore').onclick=removeProtection;setTimeout(formatDoc,400)});
+</script>
+</body>
+</html>
