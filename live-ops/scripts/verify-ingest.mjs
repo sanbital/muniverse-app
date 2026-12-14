@@ -8,7 +8,10 @@ const config = await new Promise((resolve) => input.once("line", (line) => resol
 process.stdin.setRawMode?.(false);
 input.close();
 const site = "https://muniverse-live-ops-20261214.lkr9912.chatgpt.site";
-const headers = { "OAI-Sites-Authorization": "Bearer " + config.serviceToken };
+const headers = {
+  "OAI-Sites-Authorization": "Bearer " + config.serviceToken,
+  "x-muniverse-collector": config.serviceToken,
+};
 async function snapshot() {
   const response = await fetch(site + "/api/snapshot", { headers, cache: "no-store" });
   assert.equal(response.status, 200);
@@ -20,6 +23,10 @@ async function write(patch) {
   return fetch(site + "/api/ingest", { method: "POST", headers, body });
 }
 const before = await snapshot();
+const noWriter = await fetch(site + "/api/ingest", {
+  method: "POST", headers: { "OAI-Sites-Authorization": "Bearer " + config.serviceToken },
+});
+assert.equal(noWriter.status, 401, "Site access alone must not grant write access");
 assert.ok(before.votes.length > 0);
 const invalid = structuredClone(before.votes);
 invalid[0].gold += 1;
@@ -36,5 +43,5 @@ assert.equal(after.voteCheckedAt, before.voteCheckedAt, "A verification read mus
 const denied = await fetch("https://kkaoerbblpuszptiibvo.supabase.co/functions/v1/muniverse-live/snapshot");
 assert.equal(denied.status, 401);
 console.log(JSON.stringify({ invalidLumiRejected: true, partialSectionsPreserved: true,
-  captureTimePreserved: true, anonymousUpstreamDenied: true }));
+  captureTimePreserved: true, anonymousUpstreamDenied: true, siteAccessWithoutWriterDenied: true }));
 

@@ -1,10 +1,10 @@
 # 1분 운영 현황 수집
 
-이 스레드의 인증된 ChatGPT 인앱 브라우저에서 직접 읽는다. PC Chrome의 로그인 상태와 원본 스프레드시트 갱신 시각에 의존하지 않는다.
+이 스레드의 인증된 ChatGPT 인앱 브라우저에서 직접 읽는다. PC Chrome의 로그인 상태와 원본 스프레드시트 갱신 시각에 의존하지 않는다. 공개 조회 주소는 https://sanbital.github.io/muniverse-app/live/ 이며 아래의 Site 주소는 수집 작업 전용 중계다. 두 화면은 같은 Supabase 최신 데이터 1개를 읽는다.
 
 ## 실행 순서
 
-1. Sites get_site에 project_id appgprj_6b1ff5de356c8191953b5e564530b413을 전달해 owner-private 상태와 siwc_bypass_bearer_token을 읽는다. 토큰은 메모리에서만 다루고 출력하지 않는다.
+1. Sites get_site에 project_id appgprj_6b1ff5de356c8191953b5e564530b413을 전달해 소유자 권한과 siwc_bypass_bearer_token을 읽는다. GitHub Pages 조회 화면은 공개이며 Site 중계는 소유자 전용이다. 쓰기에는 별도 인증이 적용된다. 토큰은 메모리에서만 다루고 출력하지 않는다.
 2. 프로젝트 폴더에서 node scripts/collector-bridge.mjs를 PTY 세션으로 실행한다. Ready 메시지 뒤 표준 입력으로 한 줄 JSON { "serviceToken": <반환된 토큰> }과 실제 개행을 전달한다. 명령 인수·파일·로그에 토큰을 넣지 않는다.
 3. mcp__cua_repl의 기존 인앱 브라우저를 사용한다. 현재 브라우저 ID는 2이며 대시보드 탭 1, 투표 탭 9, 상품 탭 10, 구매내역 탭 11이다. 없어진 탭만 같은 브라우저에서 다시 열고 로그인 여부를 확인한다. 원본 시트 수집용 다른 브라우저는 건드리지 않는다.
 4. scripts/browser-collector.js의 함수를 CUA REPL에서 정의하고 runLiveCollector(adminTab, votesDash, productsTab, purchasesTab)를 호출한다. 이미 같은 함수와 핸들이 살아 있으면 재사용한다. 브라우저 제어는 이 스크립트의 문서화된 CUA API로만 수행한다.
@@ -21,7 +21,7 @@
 
 ## 운영
 
-브리지는 Site의 기존 서비스 접근 권한과 서버 비밀 환경변수를 사용한다. 매 실행마다 Supabase 커넥터 인증이나 SQL 토큰 발급이 필요하지 않다. Site의 접근 설정과 Supabase RLS는 유지한다. 저장 대상은 최신 JSON 1행과 최신 JPEG 1개다.
+브리지는 Site의 기존 서비스 접근 권한과 서버 비밀 환경변수를 사용한다. x-muniverse-collector 헤더가 서버의 MUNIVERSE_COLLECTOR_TOKEN과 일치해야 쓰기가 허용된다. 이 값은 기존 Site 서비스 접근값이며 저장하거나 출력하지 않는다. 서비스 접근값이 회전되면 소유자 작업에서 서버 비밀 환경변수도 함께 갱신한다. 매 실행마다 Supabase 커넥터 인증이나 SQL 토큰 발급이 필요하지 않다. 공개 조회는 쓰기 권한을 주지 않으며 Supabase RLS는 유지한다. 저장 대상은 최신 JSON 1행과 최신 JPEG 1개다.
 
 모든 수집 시각은 ISO UTC로 보내고 웹은 KST로 표시한다. 화면은 항목별 실제 수집 시각을 표시하며 2분 넘게 지연되면 빨간 상태로 표시한다. 예약 시각과 실제 성공 시각을 혼동하지 않는다. 이전 실행이 밀렸으면 현재 화면을 한 번 수집하고 지난 시각의 실행을 재생하지 않는다.
 

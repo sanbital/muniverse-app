@@ -1,10 +1,11 @@
 # 뮤니버스 실시간 운영 현황
 
-관리자 메인 화면, 진행 중 투표, 판매 중 상품을 한 곳에서 확인하는 내부용 웹 페이지입니다. 웹 페이지는 1분마다 최신 스냅샷을 읽습니다. 모바일에서는 판매 상품과 옵션을 카드로 표시하고, 대시보드 캡처 원본을 확대해 볼 수 있습니다.
+관리자 메인 화면, 진행 중 투표, 판매 중 상품을 한 곳에서 확인하는 웹 페이지입니다. 웹 페이지는 1분마다 최신 스냅샷을 읽습니다. 모바일에서는 판매 상품과 옵션을 카드로 표시하고, 대시보드 캡처 원본을 확대해 볼 수 있습니다. 조회는 공개하며 데이터 변경은 전용 수집 인증값으로 보호합니다.
 
 ## 구성
 
-- ChatGPT Site Worker: 비공개 웹 화면과 데이터 프록시
+- GitHub Pages: 로그인 없는 공개 조회 화면 (https://sanbital.github.io/muniverse-app/live/)
+- Site Worker: 소유자 전용 화면과 인증된 수집 경로
 - Supabase Edge Function: 읽기 및 일회용 토큰을 이용한 업로드
 - Supabase PostgreSQL: 최신 JSON 스냅샷 1행
 - Supabase Storage: 비공개 `dashboard-latest.jpg` 1개
@@ -14,6 +15,8 @@
 ## 수집 데이터
 
 현재 수집 경로와 실행 절차는 COLLECTOR.md를 따른다. 인증된 클라우드 인앱 브라우저에서 직접 읽고, owner-private Site의 전용 쓰기 경로로 업로드한다. 원본 시트 갱신이나 매 실행의 Supabase OAuth 인증에 의존하지 않는다. 각 투표에는 골드루미·애드루미·프리루미 사용량과 합계가 따로 표시된다.
+
+공개 화면은 Supabase 함수의 public-snapshot과 public-image를 읽는다. 공개 JSON은 집계 필드만 허용하며 쓰기 경로는 인증이 필요하다. Storage 버킷과 데이터 테이블은 비공개로 유지한다. node scripts/build.mjs가 생성한 dist/public/index.html을 GitHub 저장소 main의 live/index.html로 게시한다.
 
 `snapshot` 필드는 `dashboard`, `votes`, `sales`를 가진 JSON입니다. 투표는 진행 중인 항목별 총 득표, 사용 루미, 상위 5위 후보를 담습니다. 판매는 결제완료 수량을 상품·옵션별 국내/해외로 집계합니다. 수량 검증을 통과한 항목만 올립니다. 주문번호, 이메일, 고객 정보는 올리지 않습니다.
 

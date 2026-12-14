@@ -20,7 +20,10 @@ process.stdin.setRawMode?.(false);
 input.close();
 const site = "https://muniverse-live-ops-20261214.lkr9912.chatgpt.site";
 if (typeof config.serviceToken !== "string" || config.serviceToken.length < 20) throw Error("Site service access required");
-const auth = { "OAI-Sites-Authorization": "Bearer " + config.serviceToken };
+const auth = {
+  "OAI-Sites-Authorization": "Bearer " + config.serviceToken,
+  "x-muniverse-collector": config.serviceToken,
+};
 const root = fileURLToPath(new URL("..", import.meta.url));
 const exec = promisify(execFile);
 const downloads = path.join(os.homedir(), "Downloads");

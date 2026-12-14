@@ -3,6 +3,8 @@ const KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
 const READ_HASH = "263368e8b9fb9eb26a2335704f2b7b50b31da62ddbae09196b3c1e1542ebfd26";
 const WRITE_HASH = "085bdb91b8b7729661c7501763dede1562a13d694738ca382dea43e885815a2a";
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
+const PUBLIC_HEADERS = { ...JSON_HEADERS, "access-control-allow-origin": "*",
+  "access-control-allow-methods": "GET, OPTIONS", "x-content-type-options": "nosniff" };
 const reply = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: JSON_HEADERS });
 const dbHeaders = () => ({ apikey: KEY, authorization: "Bearer " + KEY, "content-type": "application/json" });
 const digest = async (value) => {
@@ -51,6 +53,37 @@ Deno.serve(async (request) => {
     if (!BASE || !KEY) return reply({ error: "server configuration" }, 503);
     const path = new URL(request.url).pathname.split("/").pop();
     const token = request.headers.get("x-muniverse-token") || "";
+    if (path === "public-snapshot" || path === "public-image") {
+      if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: PUBLIC_HEADERS });
+      if (request.method !== "GET") return reply({ error: "method not allowed" }, 405);
+      if (path === "public-snapshot") {
+        const row = await single("muniverse_live_snapshot", "captured_at,payload,has_screenshot,updated_at");
+        const data = row?.payload || {};
+        // Publish aggregate operational fields only. Never serialize arbitrary payload keys.
+        const dashboard = data.dashboard || {};
+        const pick = (value, fields) => Object.fromEntries(fields.map((key) => [key, value[key]]));
+        const result = {
+          dashboard: pick(dashboard, ["users30m", "dau", "revenueToday", "activeVotes"]),
+          votes: (data.votes || []).map((v) => ({
+            ...pick(v, ["title", "category", "gold", "ad", "free", "lumiUsed", "totalVotes"]),
+            candidates: (v.candidates || []).map((c) => pick(c, ["name", "votes"])),
+          })),
+          sales: (data.sales || []).map((s) => ({
+            ...pick(s, ["name", "type", "status", "domestic", "overseas", "total", "orders", "regionPending"]),
+            options: (s.options || []).map((o) => pick(o, ["name", "domestic", "overseas", "total"])),
+          })),
+          voteCheckedAt: data.voteCheckedAt, salesCheckedAt: data.salesCheckedAt,
+          saleScope: data.saleScope, capturedAt: row?.captured_at || null,
+          updatedAt: row?.updated_at || null, hasScreenshot: Boolean(row?.has_screenshot),
+        };
+        return new Response(JSON.stringify(result), { headers: PUBLIC_HEADERS });
+      }
+      const res = await fetch(BASE + "/storage/v1/object/authenticated/muniverse-live/dashboard-latest.jpg", {
+        headers: { apikey: KEY, authorization: "Bearer " + KEY }, cache: "no-store",
+      });
+      if (!res.ok) return new Response(JSON.stringify({ error: "image unavailable" }), { status: res.status, headers: PUBLIC_HEADERS });
+      return new Response(res.body, { headers: { ...PUBLIC_HEADERS, "content-type": "image/jpeg" } });
+    }
     if (request.method === "GET" && (path === "snapshot" || path === "image")) {
       if (!token || await digest(token) !== READ_HASH) return reply({ error: "unauthorized" }, 401);
       if (path === "snapshot") {

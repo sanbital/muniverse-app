@@ -117,7 +117,7 @@
   </style>
 </head>
 <body>
-  <header><div><b>MUNIVERSE</b><h1>실시간 운영 현황</h1><small>대시보드 캡처 · 진행 중 투표 · 판매 중 상품</small></div><small>내부 운영용</small></header>
+  <header><div><b>MUNIVERSE</b><h1>실시간 운영 현황</h1><small>대시보드 캡처 · 진행 중 투표 · 판매 중 상품</small></div><small>운영 현황</small></header>
   <main>
     <div class="top"><div class="status" role="status" aria-live="polite"><i id="dot" class="dot"></i><span id="status">데이터를 불러오는 중</span></div><button id="refresh" class="refresh" type="button">지금 새로고침</button></div>
     <div id="source-times" class="source-times" aria-label="항목별 실제 수집 시각"></div>
@@ -150,6 +150,9 @@
   </main>
   <script>
     var state = null;
+    var apiBase = document.documentElement.dataset.apiBase || '';
+    var snapshotUrl = apiBase ? apiBase + '/public-snapshot' : '/api/snapshot';
+    var imageUrl = apiBase ? apiBase + '/public-image' : '/api/image';
     var refreshing = false;
     var lastFetchAt = 0;
     var fmt = function(x) { return Number.isFinite(x) ? x.toLocaleString('ko-KR') : '—'; };
@@ -185,7 +188,7 @@
       var img = document.getElementById('image');
       var link = document.getElementById('image-open');
       if (state.hasScreenshot) {
-        var url = '/api/image?t=' + encodeURIComponent(state.capturedAt || '');
+        var url = imageUrl + '?t=' + encodeURIComponent(state.capturedAt || '');
         img.innerHTML = '<img class="capture" alt="어드민 최신 화면" src="' + url + '">';
         img.className = '';
         link.href = url;
@@ -230,7 +233,7 @@
       button.disabled = true;
       button.textContent = '불러오는 중';
       try {
-        var r = await fetch('/api/snapshot', {cache:'no-store', signal: AbortSignal.timeout(15000)});
+        var r = await fetch(snapshotUrl, {cache:'no-store', signal: AbortSignal.timeout(15000)});
         if (!r.ok) throw Error('HTTP ' + r.status);
         state = await r.json();
         lastFetchAt = Date.now();

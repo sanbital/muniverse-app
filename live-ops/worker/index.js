@@ -1,6 +1,16 @@
 // The build embeds worker/page.html at this placeholder.
 const PAGE = "__PAGE_HTML__";
 const UPSTREAM = "https://kkaoerbblpuszptiibvo.supabase.co/functions/v1/muniverse-live";
+async function writerAllowed(request, env) {
+  const token = request.headers.get("x-muniverse-collector");
+  if (!token || !env.MUNIVERSE_COLLECTOR_TOKEN) return false;
+  const hash = (value) => crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
+  const [sent, expected] = await Promise.all([hash(token), hash(env.MUNIVERSE_COLLECTOR_TOKEN)]);
+  const a = new Uint8Array(sent), b = new Uint8Array(expected);
+  let different = 0;
+  for (let i = 0; i < a.length; i++) different |= a[i] ^ b[i];
+  return different === 0;
+}
 
 export default {
   async fetch(request, env) {
@@ -14,9 +24,10 @@ export default {
         },
       });
     }
-    // The Site is owner-private. Sites dispatch checks the visitor or service token.
+    // Public viewing never grants write access.
     if (path === "/api/ingest") {
       if (request.method !== "POST") return new Response("Method not allowed", { status: 405 });
+      if (!await writerAllowed(request, env)) return new Response("Unauthorized", { status: 401 });
       if (!env.MUNIVERSE_WRITE_TOKEN) return new Response("Writer unavailable", { status: 503 });
       if (!request.headers.get("content-type")?.startsWith("multipart/form-data")) return new Response("Multipart body required", { status: 415 });
       const body = await request.arrayBuffer();
