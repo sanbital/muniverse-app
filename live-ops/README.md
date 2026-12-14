@@ -4,6 +4,8 @@
 
 ## 구성
 
+독립 수집기는 Windows 예약 작업에서 전용 Playwright 브라우저와 읽기 API를 60초마다 실행한다.
+
 - GitHub Pages: 로그인 없는 공개 조회 화면 (https://sanbital.github.io/muniverse-app/live/)
 - Site Worker: 소유자 전용 화면과 인증된 수집 경로
 - Supabase Edge Function: 읽기 및 일회용 토큰을 이용한 업로드
@@ -14,7 +16,9 @@
 
 ## 수집 데이터
 
-현재 수집 경로와 실행 절차는 COLLECTOR.md를 따른다. 인증된 클라우드 인앱 브라우저에서 직접 읽고, owner-private Site의 전용 쓰기 경로로 업로드한다. 원본 시트 갱신이나 매 실행의 Supabase OAuth 인증에 의존하지 않는다. 각 투표에는 골드루미·애드루미·프리루미 사용량과 합계가 따로 표시된다.
+현재 수집 경로와 실행 절차는 COLLECTOR.md를 따른다. 전용 수집기가 어드민의 정상 조회 API와 별도 숨김 브라우저를 사용해 읽고 Supabase의 인증된 쓰기 경로로 직접 업로드한다. ChatGPT 대화·인앱 브라우저·원본 시트 갱신·매 실행의 커넥터 인증에 의존하지 않는다. 각 투표에는 골드루미·애드루미·프리루미 사용량과 합계가 따로 표시된다.
+
+수집기는 현재 PC의 사용자 로그온 상태에서 실행하며 예약 작업이 로그온 시 자동 시작한다. 로그인 세션과 수집 인증값은 Windows DPAPI CurrentUser로 암호화해 소스 밖에 보관한다. 비밀번호·인증 코드는 저장하지 않는다. 고객 원시 행은 메모리에서 집계하고 최신 집계와 캡처 1개만 업로드한다.
 
 공개 화면은 Supabase 함수의 public-snapshot과 public-image를 읽는다. 공개 JSON은 집계 필드만 허용하며 쓰기 경로는 인증이 필요하다. Storage 버킷과 데이터 테이블은 비공개로 유지한다. node scripts/build.mjs가 생성한 dist/public/index.html을 GitHub 저장소 main의 live/index.html로 게시한다.
 

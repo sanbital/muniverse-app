@@ -6,6 +6,7 @@ import collections
 import json
 import re
 import sys
+from io import BytesIO
 
 import openpyxl
 
@@ -80,5 +81,6 @@ def tally(path: str) -> dict:
 if __name__ == "__main__":
     if len(sys.argv) != 2:
         raise SystemExit("Usage: aggregate_goods.py GOODS_EXPORT.xlsx")
-    print(json.dumps(tally(sys.argv[1]), ensure_ascii=True))
+    source = BytesIO(sys.stdin.buffer.read()) if sys.argv[1] == "-" else sys.argv[1]
+    print(json.dumps(tally(source), ensure_ascii=True))
 
