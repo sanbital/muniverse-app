@@ -14,6 +14,26 @@ export default {
         },
       });
     }
+    // The Site is owner-private. Sites dispatch checks the visitor or service token.
+    if (path === "/api/ingest") {
+      if (request.method !== "POST") return new Response("Method not allowed", { status: 405 });
+      if (!env.MUNIVERSE_WRITE_TOKEN) return new Response("Writer unavailable", { status: 503 });
+      if (!request.headers.get("content-type")?.startsWith("multipart/form-data")) return new Response("Multipart body required", { status: 415 });
+      const body = await request.arrayBuffer();
+      if (body.byteLength > 1300000) return new Response("Body too large", { status: 413 });
+      const written = await fetch(UPSTREAM + "/ingest", {
+        method: "POST",
+        headers: {
+          "x-muniverse-token": env.MUNIVERSE_WRITE_TOKEN,
+          "content-type": request.headers.get("content-type"),
+        },
+        body,
+      });
+      return new Response(written.body, {
+        status: written.status,
+        headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+      });
+    }
     if (path !== "/api/snapshot" && path !== "/api/image") {
       return new Response("Not found", { status: 404 });
     }

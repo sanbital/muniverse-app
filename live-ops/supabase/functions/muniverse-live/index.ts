@@ -1,6 +1,7 @@
 const BASE = Deno.env.get("SUPABASE_URL");
 const KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
 const READ_HASH = "263368e8b9fb9eb26a2335704f2b7b50b31da62ddbae09196b3c1e1542ebfd26";
+const WRITE_HASH = "085bdb91b8b7729661c7501763dede1562a13d694738ca382dea43e885815a2a";
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const reply = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: JSON_HEADERS });
 const dbHeaders = () => ({ apikey: KEY, authorization: "Bearer " + KEY, "content-type": "application/json" });
@@ -16,6 +17,10 @@ const single = async (table, select) => {
   return (await res.json())[0];
 };
 const validInt = (value) => Number.isInteger(value) && value >= 0;
+const sourceTime = (value) => {
+  if (typeof value !== "string") return NaN;
+  return Date.parse(/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(value) ? value.replace(" ", "T") + "+09:00" : value);
+};
 const validSales = (items) => Array.isArray(items) && items.every((item) => {
   if (typeof item.name !== "string" || !item.name.trim()) return false;
   if (!validInt(item.total)) return false;
@@ -32,7 +37,9 @@ const validSales = (items) => Array.isArray(items) && items.every((item) => {
 });
 const validVotes = (items) => Array.isArray(items) && items.every((item) =>
   typeof item.title === "string" && item.title.trim() &&
-  (item.totalVotes === null || validInt(item.totalVotes)) && validInt(item.lumiUsed) &&
+  (item.totalVotes === null || validInt(item.totalVotes)) &&
+  [item.gold, item.ad, item.free, item.lumiUsed].every(validInt) &&
+  item.gold + item.ad + item.free === item.lumiUsed &&
   Array.isArray(item.candidates) && item.candidates.length <= 5 &&
   item.candidates.every((candidate, index) =>
     typeof candidate.name === "string" && candidate.name.trim() &&
@@ -47,8 +54,8 @@ Deno.serve(async (request) => {
     if (request.method === "GET" && (path === "snapshot" || path === "image")) {
       if (!token || await digest(token) !== READ_HASH) return reply({ error: "unauthorized" }, 401);
       if (path === "snapshot") {
-        const row = await single("muniverse_live_snapshot", "captured_at,payload,has_screenshot");
-        return reply({ ...(row?.payload || {}), capturedAt: row?.captured_at || null, hasScreenshot: Boolean(row?.has_screenshot) });
+        const row = await single("muniverse_live_snapshot", "captured_at,payload,has_screenshot,updated_at");
+        return reply({ ...(row?.payload || {}), capturedAt: row?.captured_at || null, updatedAt: row?.updated_at || null, hasScreenshot: Boolean(row?.has_screenshot) });
       }
       const res = await fetch(BASE + "/storage/v1/object/authenticated/muniverse-live/dashboard-latest.jpg", {
         headers: { apikey: KEY, authorization: "Bearer " + KEY }, cache: "no-store",
@@ -57,22 +64,40 @@ Deno.serve(async (request) => {
       return new Response(res.body, { headers: { "content-type": "image/jpeg", "cache-control": "no-store" } });
     }
     if (request.method !== "POST" || path !== "ingest") return reply({ error: "not found" }, 404);
-    const control = await single("muniverse_live_control", "upload_token,upload_expires_at");
-    if (!token || !control?.upload_token || token !== control.upload_token || Date.parse(control.upload_expires_at) < Date.now()) {
-      return reply({ error: "unauthorized" }, 401);
+    const serviceWriter = Boolean(token) && await digest(token) === WRITE_HASH;
+    if (!serviceWriter) {
+      const control = await single("muniverse_live_control", "upload_token,upload_expires_at");
+      if (!token || !control?.upload_token || token !== control.upload_token || Date.parse(control.upload_expires_at) < Date.now()) {
+        return reply({ error: "unauthorized" }, 401);
+      }
     }
     const form = await request.formData();
-    const raw = form.get("snapshot");
+    const patch = form.get("patch");
+    const raw = patch ?? form.get("snapshot");
     const image = form.get("screenshot");
     if (raw !== null && (typeof raw !== "string" || raw.length > 200000)) return reply({ error: "invalid snapshot" }, 400);
-    const data = raw === null ? (await single("muniverse_live_snapshot", "payload"))?.payload : JSON.parse(raw);
+    const previous = await single("muniverse_live_snapshot", "payload,captured_at,has_screenshot");
+    let data = previous?.payload || {};
+    if (raw !== null) {
+      const incoming = JSON.parse(raw);
+      const keys = ["dashboard", "votes", "sales", "voteCheckedAt", "salesCheckedAt", "dashboardCheckedAt", "voteSource", "salesSource", "saleScope"];
+      if (!incoming || typeof incoming !== "object" || Array.isArray(incoming) || Object.keys(incoming).some((key) => !keys.includes(key))) return reply({ error: "invalid fields" }, 400);
+      data = { ...data, ...incoming };
+      for (const [section, timeKey] of [["votes", "voteCheckedAt"], ["sales", "salesCheckedAt"], ["dashboard", "dashboardCheckedAt"]]) {
+        if (section in incoming) {
+          if (!Number.isFinite(sourceTime(incoming[timeKey]))) return reply({ error: "missing source time" }, 400);
+          if (sourceTime(incoming[timeKey]) < sourceTime(previous?.payload?.[timeKey] || "1970-01-01")) return reply({ error: "stale section" }, 409);
+        }
+      }
+    }
     if (!data || !validVotes(data.votes) || !validSales(data.sales) || !data.dashboard || typeof data.dashboard !== "object") {
       return reply({ error: "invalid data" }, 400);
     }
     if (image && (!(image instanceof File) || image.type !== "image/jpeg" || image.size < 1000 || image.size > 1048576)) {
       return reply({ error: "invalid image" }, 400);
     }
-    const capturedAt = new Date().toISOString();
+    const updatedAt = new Date().toISOString();
+    const capturedAt = image ? updatedAt : previous?.captured_at;
     if (image) {
       const uploaded = await fetch(BASE + "/storage/v1/object/muniverse-live/dashboard-latest.jpg", {
         method: "POST",
@@ -81,19 +106,20 @@ Deno.serve(async (request) => {
       });
       if (!uploaded.ok) return reply({ error: "image upload " + uploaded.status }, 502);
     }
-    const previous = await single("muniverse_live_snapshot", "has_screenshot");
     const updated = await fetch(BASE + "/rest/v1/muniverse_live_snapshot?id=eq.1", {
       method: "PATCH",
       headers: { ...dbHeaders(), prefer: "return=representation" },
-      body: JSON.stringify({ captured_at: capturedAt, payload: data, has_screenshot: Boolean(image) || Boolean(previous?.has_screenshot), updated_at: capturedAt }),
+      body: JSON.stringify({ captured_at: capturedAt, payload: data, has_screenshot: Boolean(image) || Boolean(previous?.has_screenshot), updated_at: updatedAt }),
     });
     if (!updated.ok) return reply({ error: "snapshot update " + updated.status }, 502);
-    const cleared = await fetch(BASE + "/rest/v1/muniverse_live_control?id=eq.1", {
-      method: "PATCH", headers: dbHeaders(),
-      body: JSON.stringify({ upload_token: null, upload_expires_at: null }),
-    });
-    if (!cleared.ok) return reply({ error: "token cleanup " + cleared.status }, 502);
-    return reply({ ok: true, capturedAt, imageBytes: image?.size || 0 });
+    if (!serviceWriter) {
+      const cleared = await fetch(BASE + "/rest/v1/muniverse_live_control?id=eq.1", {
+        method: "PATCH", headers: dbHeaders(),
+        body: JSON.stringify({ upload_token: null, upload_expires_at: null }),
+      });
+      if (!cleared.ok) return reply({ error: "token cleanup " + cleared.status }, 502);
+    }
+    return reply({ ok: true, capturedAt, updatedAt, voteCheckedAt: data.voteCheckedAt, salesCheckedAt: data.salesCheckedAt, imageBytes: image?.size || 0 });
   } catch (error) {
     return reply({ error: String(error?.message || error) }, 500);
   }

@@ -47,6 +47,17 @@
     .vote { border: 1px solid #dce4ef; border-radius: 12px; padding: 16px; min-width: 0; }
     .vote h3 { font-size: 16px; line-height: 1.4; margin: 0 0 9px; overflow-wrap: anywhere; }
     .vote-meta { color: #52617b; font-size: 14px; line-height: 1.5; }
+    .lumi-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin: 12px 0 8px; }
+    .lumi { padding: 10px 6px; border-radius: 9px; text-align: center; background: #f4f6fb; min-width: 0; }
+    .lumi span { display: block; font-size: 12px; color: #47566e; white-space: nowrap; }
+    .lumi strong { display: block; margin-top: 4px; font-size: 17px; font-variant-numeric: tabular-nums; }
+    .lumi.gold { background: #fff5da; }
+    .lumi.ad { background: #eaf4ff; }
+    .lumi.free { background: #f0edff; }
+    .lumi-total { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: #52617b; margin-bottom: 16px; }
+    .source-times { display: flex; gap: 7px; flex-wrap: wrap; margin: -4px 0 14px; }
+    .source-time { padding: 6px 9px; border-radius: 7px; background: #eaf5ef; color: #22633e; font-size: 12px; line-height: 1.4; }
+    .source-time.late { background: #fff0ef; color: #a42b3b; }
     .cand { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; font-size: 14px; line-height: 1.4; margin-top: 12px; }
     .cand span { overflow-wrap: anywhere; }
     .cand b { font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -109,6 +120,7 @@
   <header><div><b>MUNIVERSE</b><h1>실시간 운영 현황</h1><small>대시보드 캡처 · 진행 중 투표 · 판매 중 상품</small></div><small>내부 운영용</small></header>
   <main>
     <div class="top"><div class="status" role="status" aria-live="polite"><i id="dot" class="dot"></i><span id="status">데이터를 불러오는 중</span></div><button id="refresh" class="refresh" type="button">지금 새로고침</button></div>
+    <div id="source-times" class="source-times" aria-label="항목별 실제 수집 시각"></div>
     <nav aria-label="운영 현황" role="tablist">
       <button id="tab-dashboard" role="tab" aria-controls="dashboard" aria-selected="true" data-tab="dashboard" class="on" type="button">대시보드</button>
       <button id="tab-votes" role="tab" aria-controls="votes" aria-selected="false" data-tab="votes" type="button">투표</button>
@@ -138,9 +150,25 @@
   </main>
   <script>
     var state = null;
+    var refreshing = false;
+    var lastFetchAt = 0;
     var fmt = function(x) { return Number.isFinite(x) ? x.toLocaleString('ko-KR') : '—'; };
     var esc = function(x) { return String(x == null ? '' : x).replace(/[&<>"']/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
     function status(text, mode) { document.getElementById('status').textContent = text; document.getElementById('dot').className = 'dot ' + mode; }
+    function parsedTime(value) {
+      if (!value) return NaN;
+      return Date.parse(/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(value) ? value.replace(' ', 'T') + '+09:00' : value);
+    }
+    function sourceStatus() {
+      if (!state) return;
+      var sources = [['대시보드', state.capturedAt], ['투표', state.voteCheckedAt], ['판매', state.salesCheckedAt]];
+      var stale = sources.filter(function(s) { return !Number.isFinite(parsedTime(s[1])) || Date.now() - parsedTime(s[1]) > 120000; });
+      document.getElementById('source-times').innerHTML = sources.map(function(s) {
+        var time = parsedTime(s[1]), late = !Number.isFinite(time) || Date.now() - time > 120000;
+        return '<span class="source-time' + (late ? ' late' : '') + '">' + s[0] + ' ' + (Number.isFinite(time) ? new Date(time).toLocaleTimeString('ko-KR', {timeZone:'Asia/Seoul',hour12:false}) : '미수집') + (late ? ' · 지연' : '') + '</span>';
+      }).join('');
+      status(stale.length ? stale.map(function(s) { return s[0]; }).join('·') + ' 수집 지연' : '1분 자동 갱신 중', stale.length ? 'bad' : 'ok');
+    }
     function activateTab(id) {
       if (!['dashboard', 'votes', 'sales'].includes(id)) id = 'dashboard';
       document.querySelectorAll('nav button').forEach(function(b) { var on = b.dataset.tab === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', String(on)); });
@@ -174,11 +202,12 @@
       sel.value = current;
       var q = document.getElementById('vote-search').value.toLowerCase();
       var list = all.filter(function(v) { return (!sel.value || (v.category || '미분류') === sel.value) && (!q || (v.title || '').toLowerCase().includes(q) || (v.candidates || []).some(function(c) { return (c.name || '').toLowerCase().includes(q); })); });
-      document.getElementById('vote-summary').textContent = '진행 중 ' + fmt(all.length) + '건 · 표시 ' + fmt(list.length) + '건 · 후보별 상위 5위' + (state.voteCheckedAt ? ' · 시트 집계 ' + state.voteCheckedAt : '');
+      document.getElementById('vote-summary').textContent = '진행 중 ' + fmt(all.length) + '건 · 표시 ' + fmt(list.length) + '건 · 후보별 상위 5위 · 루미는 투표별 누적 사용량';
       document.getElementById('vote-list').innerHTML = list.length ? list.map(function(v) {
         var top = Math.max(1, ...(v.candidates || []).map(function(c) { return c.votes || 0; }));
-        var meta = esc(v.category || '미분류') + (Number.isFinite(v.totalVotes) ? ' · 총 ' + fmt(v.totalVotes) + '표' : '') + ' · 사용 루미 ' + fmt(v.lumiUsed);
-        return '<article class="vote"><h3>' + esc(v.title) + '</h3><div class="vote-meta">' + meta + '</div>' + (v.candidates || []).slice(0, 5).map(function(c, i) { return '<div class="cand"><span>' + (i + 1) + '위 ' + esc(c.name) + '</span><b>' + fmt(c.votes) + '표</b></div><div class="bar"><i style="width:' + Math.max(0, Math.round((c.votes || 0) / top * 100)) + '%"></i></div>'; }).join('') + '</article>';
+        var meta = esc(v.category || '미분류') + (Number.isFinite(v.totalVotes) ? ' · 총 ' + fmt(v.totalVotes) + '표' : '');
+        var lumi = '<div class="lumi-grid" aria-label="루미별 사용량">' + [['골드루미',v.gold,'gold'],['애드루미',v.ad,'ad'],['프리루미',v.free,'free']].map(function(x) { return '<div class="lumi ' + x[2] + '"><span>' + x[0] + '</span><strong>' + fmt(x[1]) + '</strong></div>'; }).join('') + '</div><div class="lumi-total"><span>사용량 합계</span><b>' + fmt(v.lumiUsed) + ' 루미</b></div>';
+        return '<article class="vote"><h3>' + esc(v.title) + '</h3><div class="vote-meta">' + meta + '</div>' + lumi + (v.candidates || []).slice(0, 5).map(function(c, i) { return '<div class="cand"><span>' + (i + 1) + '위 ' + esc(c.name) + '</span><b>' + fmt(c.votes) + '표</b></div><div class="bar"><i style="width:' + Math.max(0, Math.round((c.votes || 0) / top * 100)) + '%"></i></div>'; }).join('') + '</article>';
       }).join('') : '<div class="empty">표시할 검증된 투표 데이터가 없습니다.</div>';
     }
     function statRow(x) { return '<div class="stat-row"><div class="stat"><span>국내</span><strong>' + fmt(x.domestic) + '</strong></div><div class="stat"><span>해외</span><strong>' + fmt(x.overseas) + '</strong></div><div class="stat"><span>계</span><strong>' + fmt(x.total) + '</strong></div></div>'; }
@@ -186,7 +215,7 @@
       var all = state.sales || [], q = document.getElementById('sale-search').value.toLowerCase(), sort = document.getElementById('sale-sort').value;
       var list = all.filter(function(s) { return (s.name || '').toLowerCase().includes(q) || (s.options || []).some(function(o) { return (o.name || '').toLowerCase().includes(q); }); }).slice();
       list.sort(function(a, b) { return sort === 'name' ? (a.name || '').localeCompare(b.name || '', 'ko') : (b[sort] || 0) - (a[sort] || 0); });
-      document.getElementById('sale-summary').textContent = '상품 ' + fmt(all.length) + '건 · 표시 ' + fmt(list.length) + '건 · 결제완료 수량' + (state.saleScope ? ' · ' + state.saleScope : '') + (state.salesCheckedAt ? ' · 시트 집계 ' + state.salesCheckedAt : '');
+      document.getElementById('sale-summary').textContent = '상품 ' + fmt(all.length) + '건 · 표시 ' + fmt(list.length) + '건 · 결제완료 수량' + (state.saleScope ? ' · ' + state.saleScope : '');
       document.getElementById('sale-body').innerHTML = list.length ? list.map(function(s) {
         return '<tr><td>' + esc(s.name) + '</td><td>' + esc(s.status || '판매중') + '</td><td class="num">' + fmt(s.domestic) + '</td><td class="num">' + fmt(s.overseas) + '</td><td class="num">' + fmt(s.total) + '</td><td class="num">' + fmt(s.orders) + '</td></tr>' + (s.options || []).map(function(o) { return '<tr class="option"><td>↳ ' + esc(o.name) + '</td><td></td><td class="num">' + fmt(o.domestic) + '</td><td class="num">' + fmt(o.overseas) + '</td><td class="num">' + fmt(o.total) + '</td><td></td></tr>'; }).join('');
       }).join('') : '<tr><td colspan="6" class="muted">표시할 검증된 판매 데이터가 없습니다.</td></tr>';
@@ -195,14 +224,20 @@
       }).join('') : '<div class="empty">표시할 검증된 판매 데이터가 없습니다.</div>';
     }
     async function refresh() {
+      if (refreshing) return;
+      refreshing = true;
+      var button = document.getElementById('refresh');
+      button.disabled = true;
+      button.textContent = '불러오는 중';
       try {
-        var r = await fetch('/api/snapshot', {cache:'no-store'});
+        var r = await fetch('/api/snapshot', {cache:'no-store', signal: AbortSignal.timeout(15000)});
         if (!r.ok) throw Error('HTTP ' + r.status);
         state = await r.json();
+        lastFetchAt = Date.now();
         dashboard(); votes(); sales();
-        var age = state.capturedAt ? Date.now() - new Date(state.capturedAt).getTime() : Infinity;
-        status((age > 180000 ? '갱신 지연 · ' : '최근 갱신 · ') + (state.capturedAt ? new Date(state.capturedAt).toLocaleTimeString('ko-KR', {timeZone:'Asia/Seoul'}) : '미수집'), age > 180000 ? 'bad' : 'ok');
-      } catch (e) { status('조회 실패 · ' + e.message, 'bad'); }
+        sourceStatus();
+      } catch (e) { status('조회 실패 · 잠시 후 다시 시도합니다', 'bad'); }
+      finally { refreshing = false; button.disabled = false; button.textContent = '지금 새로고침'; }
     }
     document.getElementById('refresh').onclick = refresh;
     ['category', 'vote-search', 'sale-search', 'sale-sort'].forEach(function(id) {
@@ -210,6 +245,9 @@
     });
     refresh();
     setInterval(refresh, 60000);
+    setInterval(sourceStatus, 15000);
+    document.addEventListener('visibilitychange', function() { if (!document.hidden && Date.now() - lastFetchAt > 10000) refresh(); });
+    window.addEventListener('online', refresh);
   </script>
 </body>
 </html>
