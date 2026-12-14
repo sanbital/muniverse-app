@@ -1,4 +1,4 @@
-import { cp, mkdir, rm } from "node:fs/promises";
+import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -10,7 +10,16 @@ if (path.dirname(dist) !== root || path.basename(dist) !== "dist") {
 await rm(dist, { recursive: true, force: true });
 await mkdir(path.join(dist, "server"), { recursive: true });
 await mkdir(path.join(dist, ".openai"), { recursive: true });
-await cp(path.join(root, "worker", "index.js"), path.join(dist, "server", "index.js"));
+const source = await readFile(path.join(root, "worker", "index.js"), "utf8");
+const page = await readFile(path.join(root, "worker", "page.html"), "utf8");
+const marker = '"__PAGE_HTML__"';
+if (!source.includes(marker) || source.indexOf(marker) !== source.lastIndexOf(marker)) {
+  throw new Error("Expected exactly one page placeholder");
+}
+await writeFile(
+  path.join(dist, "server", "index.js"),
+  source.replace(marker, JSON.stringify(page)),
+);
 await cp(path.join(root, ".openai", "hosting.json"), path.join(dist, ".openai", "hosting.json"));
 console.log("Built " + dist);
 

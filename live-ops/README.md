@@ -1,6 +1,6 @@
 # 뮤니버스 실시간 운영 현황
 
-관리자 메인 화면, 진행 중 투표, 판매 중 상품을 한 곳에서 확인하는 내부용 웹 페이지입니다. 웹 페이지는 1분마다 최신 스냅샷을 읽습니다.
+관리자 메인 화면, 진행 중 투표, 판매 중 상품을 한 곳에서 확인하는 내부용 웹 페이지입니다. 웹 페이지는 1분마다 최신 스냅샷을 읽습니다. 모바일에서는 판매 상품과 옵션을 카드로 표시하고, 대시보드 캡처 원본을 확대해 볼 수 있습니다.
 
 ## 구성
 
@@ -18,6 +18,8 @@
 업로드 전에는 `muniverse_live_control`의 단기 토큰을 발급합니다. 업로드 성공 후 토큰을 비웁니다. Site의 `MUNIVERSE_READ_TOKEN`은 비밀 환경 변수로 설정합니다.
 
 ## 배포
+
+화면은 worker/page.html에서 수정합니다. 빌드가 이 HTML을 Worker 파일에 포함합니다. 로컬 미리보기 스크립트는 읽기 토큰을 표준 입력으로 받습니다.
 
 `node scripts/build.mjs`로 `dist/server/index.js`를 만들고 Sites 워크플로로 배포합니다. Supabase 함수는 `supabase/functions/muniverse-live/index.ts`를 배포합니다. `READ_HASH`는 Site 비밀 읽기 토큰의 SHA-256 해시입니다.
 

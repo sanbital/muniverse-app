@@ -1,4 +1,4 @@
-import worker from "../worker/index.js";
+import worker from "../dist/server/index.js";
 import { createInterface } from "node:readline/promises";
 
 const input = createInterface({ input: process.stdin, output: process.stdout });
