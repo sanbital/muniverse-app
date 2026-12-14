@@ -1,0 +1,23 @@
+# 뮤니버스 실시간 운영 현황
+
+관리자 메인 화면, 진행 중 투표, 판매 중 상품을 한 곳에서 확인하는 내부용 웹 페이지입니다. 웹 페이지는 1분마다 최신 스냅샷을 읽습니다.
+
+## 구성
+
+- ChatGPT Site Worker: 비공개 웹 화면과 데이터 프록시
+- Supabase Edge Function: 읽기 및 일회용 토큰을 이용한 업로드
+- Supabase PostgreSQL: 최신 JSON 스냅샷 1행
+- Supabase Storage: 비공개 `dashboard-latest.jpg` 1개
+
+이전 스냅샷 행과 캡처 파일을 갱신하며 이력 테이블이나 버전 기능은 사용하지 않습니다. 스크린샷에 고객 개인정보가 들어가지 않도록 메인 대시보드만 캡처합니다.
+
+## 수집 데이터
+
+`snapshot` 필드는 `dashboard`, `votes`, `sales`를 가진 JSON입니다. 투표는 진행 중인 항목별 총 득표, 사용 루미, 상위 5위 후보를 담습니다. 판매는 결제완료 수량을 상품·옵션별 국내/해외로 집계합니다. 수량 검증을 통과한 항목만 올립니다. 주문번호, 이메일, 고객 정보는 올리지 않습니다.
+
+업로드 전에는 `muniverse_live_control`의 단기 토큰을 발급합니다. 업로드 성공 후 토큰을 비웁니다. Site의 `MUNIVERSE_READ_TOKEN`은 비밀 환경 변수로 설정합니다.
+
+## 배포
+
+`node scripts/build.mjs`로 `dist/server/index.js`를 만들고 Sites 워크플로로 배포합니다. Supabase 함수는 `supabase/functions/muniverse-live/index.ts`를 배포합니다. `READ_HASH`는 Site 비밀 읽기 토큰의 SHA-256 해시입니다.
+
