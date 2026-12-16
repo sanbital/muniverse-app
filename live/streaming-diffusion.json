@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T16:06:40.076+09:00",
+  "updatedAt": "2026-12-16T16:11:04.211+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T16:04:37.437+09:00",
-    "lastSuccessAt": "2026-12-16T16:06:40.076+09:00",
-    "note": "DC 내부 공개 검색·팬사이트 목록·웹 검색에서 신규 2026 Muniverse 스트리밍 원문 0건. 기존 DC 글 11건·팬사이트와 커뮤니티 글 각 1건의 조회수 재확인. 더쿠·인스티즈·MLBPARK·에펨코리아·네이트판·디미토리, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·공개 Telegram, Weibo/시나·PTT·Dcard·LIHKG 및 현지 매체 검색. 한·영·일·태·인니·간체·번체 검색, 중국 본토·대만·홍콩·마카오 각각 확인. 행사·출연진·방청 신청·투표·2025 행사·다른 상품·VPN 시청 안내·자동 번역 미러·색인만의 결과 제외. Facebook·TikTok·인스티즈·Weibo 공개 검색/원문 차단, 더쿠 내부 검색 403, 비공개·로그인 영역과 일부 댓글·지표 확인 제한. DC 원문 재확인 요청 자체가 표시 조회수를 늘릴 수 있습니다."
+    "lastAttemptAt": "2026-12-16T16:09:37.514+09:00",
+    "lastSuccessAt": "2026-12-16T16:11:04.211+09:00",
+    "note": "DC 내부 공개 검색과 팬사이트 공개 목록·원문, 국내외 웹 검색에서 신규 2026 Muniverse 스트리밍 글 0건. 팬사이트 글 1건의 공개 조회수를 재확인했으며 DC 원문 재방문은 조회수를 직접 높일 수 있어 이전 관측값과 시점을 보존. 더쿠·인스티즈·MLBPARK·에펨코리아·네이트판·디미토리, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·공개 Telegram, Weibo/시나·PTT·Dcard·LIHKG와 현지 매체 검색. 한·영·일·태·인니·베트남·간체·번체 및 이·불·서·포 검색; 중국 본토·대만·홍콩·마카오 각각 확인. 출연진 소개·방청 신청·2025 행사·투표·공식 글·자동 번역 미러·VPN 우회 안내·색인만의 결과 제외. Facebook·TikTok·Weibo·인스티즈 접근 차단, 더쿠 내부 검색 403, 비공개·로그인 영역과 일부 댓글·지표 확인 제한."
   },
   "regions": [
     {
@@ -586,8 +586,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:05:48+09:00",
-      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:10:31+09:00",
+      "metricCheckLabel": "12/16 16:10 KST 팬사이트 공개 원문 표시값",
       "note": "댓글5개 작성자는 원글 포함3명. 영어판은 자동 번역이며 별도 해외 반응 아님",
       "supportingUrls": []
     },
@@ -1221,6 +1221,17 @@
     },
     {
       "at": "2026-12-16T16:06:40.076+09:00",
+      "kind": "research",
+      "totalPosts": 33,
+      "streamingPosts": 33,
+      "regionCount": 6,
+      "knownViews": 24089,
+      "viewCoverage": 20,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T16:11:04.211+09:00",
       "kind": "research",
       "totalPosts": 33,
       "streamingPosts": 33,
