@@ -41,25 +41,21 @@
   }
   function eligible(post) {
     return post && post.eventYear === YEAR && post.verification === 'original' && !post.official &&
-      !post.duplicateOf && post.kind !== 'translation' && ['streaming', 'lineup'].includes(post.scope) && !!safeUrl(post.url);
+      !post.duplicateOf && post.kind !== 'translation' && post.scope === 'streaming' && !!safeUrl(post.url);
   }
   function uniquePosts(data) {
     var found = new Map();
     (Array.isArray(data.posts) ? data.posts : []).filter(eligible).forEach(function (post) {
       var key = post.conversationKey || canonicalKey(post.url);
       if (!found.has(key)) found.set(key, post);
-      else {
-        var old = found.get(key);
-        if (old.scope === 'lineup' && post.scope === 'streaming') found.set(key, post);
-      }
     });
     return Array.from(found.values());
   }
   function derive(data) {
-    var posts = uniquePosts(data), stream = posts.filter(function (p) { return p.scope === 'streaming'; });
+    var posts = uniquePosts(data);
     var regions = new Map((data.regions || []).map(function (r) { return [r.id, r]; }));
     var counted = new Map(), covered = 0, knownViews = 0, reposts = 0;
-    stream.forEach(function (p) {
+    posts.forEach(function (p) {
       var region = regions.get(p.region);
       if (region && region.counted === true && COUNTABLE_BASES.includes(region.basis)) counted.set(region.countKey || region.id, region);
       var views = metric(p, 'views');
@@ -67,8 +63,8 @@
       var rt = metric(p, 'reposts'); if (rt !== null) reposts += rt;
     });
     var domestic = Array.from(counted.values()).filter(function (r) { return r.domestic; }).length;
-    return { posts: posts, streamingPosts: stream, totalPosts: posts.length, streamingCount: stream.length,
-      lineupCount: posts.length - stream.length, regionCount: counted.size, domesticRegions: domestic,
+    return { posts: posts, streamingPosts: posts, totalPosts: posts.length, streamingCount: posts.length,
+      regionCount: counted.size, domesticRegions: domestic,
       foreignRegions: counted.size - domestic, knownViews: knownViews, viewCoverage: covered, reposts: reposts };
   }
   function groupPosts(data, posts) {
@@ -96,7 +92,7 @@
     var $ = function (id) { return doc.getElementById(id); };
     var active = function () { return win.location.hash.slice(1) === 'streaming'; };
     var url = new URL('./streaming-diffusion.json', doc.baseURI);
-    var labels = { fan_post: '팬 게시글', community_post: '커뮤니티', question: '시청 문의', guide: '시청 가이드', media_article: '매체 기사', lineup: '출연진 소식만' };
+    var labels = { fan_post: '팬 게시글', community_post: '커뮤니티', question: '시청 문의', guide: '시청 가이드', media_article: '매체 기사' };
     var opinions = { criticism: '구성 비판', purchase: '구매 자가 보고', question: '질문', anticipation: '무대 기대' };
     function updateStatus() {
       if (!active()) return;
@@ -114,13 +110,14 @@
       $('dot').className = 'dot ' + mode;
     }
     function renderMetrics() {
-      var stats = derive(dataset), history = dataset.history || [], latest = history[history.length - 1];
-      var delta = latest && latest.kind !== 'initial' && Number.isFinite(latest.newPosts) ? latest.newPosts : null;
+      var stats = derive(dataset), history = dataset.history || [];
+      var latestResearch = history.slice().reverse().find(function (entry) { return entry.kind === 'research'; });
+      var delta = latestResearch && Number.isFinite(latestResearch.newStreamingPosts) ? latestResearch.newStreamingPosts : latestResearch && Number.isFinite(latestResearch.newPosts) ? latestResearch.newPosts : null;
       var metrics = [
         ['확산 확인 지역·언어권', number(stats.regionCount) + '개', '국내 ' + stats.domesticRegions + ' · 해외·외국어권 ' + stats.foreignRegions],
-        ['스트리밍 언급 글', number(stats.streamingCount) + '건', '전체 자료 ' + stats.totalPosts + '건 · 출연진만 ' + stats.lineupCount + '건'],
+        ['스트리밍 언급 글', number(stats.streamingCount) + '건', 'Muniverse 중계·상품 언급 원문만 집계'],
         ['확인 조회수 합계', number(stats.knownViews) + '회', '조회수 확인 ' + stats.viewCoverage + '/' + stats.streamingCount + '건 · 중복 이용자 포함'],
-        ['직전 조사 대비 신규', delta === null ? '첫 집계' : '+' + number(delta) + '건', delta === null ? '다음 조사부터 증감 표시' : '확인된 신규 게시글·기사']
+        ['직전 조사 대비 신규', delta === null ? '첫 집계' : '+' + number(delta) + '건', delta === null ? '다음 조사부터 증감 표시' : '스트리밍 언급 신규 게시글·기사']
       ];
       $('diffusion-metrics').innerHTML = metrics.map(function (m) { return '<div class="metric"><span>' + esc(m[0]) + '</span><strong>' + esc(m[1]) + '</strong><small>' + esc(m[2]) + '</small></div>'; }).join('');
       var last = dataset.collection && dataset.collection.lastSuccessAt;
@@ -136,7 +133,7 @@
     function postHtml(p) {
       var href = safeUrl(p.url), views = metric(p, 'views'), repost = metric(p, 'reposts');
       var kindLabel = labels[p.kind] || '게시글';
-      var badge = '<span class="diffusion-badge' + (p.scope === 'lineup' ? ' is-lineup' : '') + '">' + esc(kindLabel) + '</span>';
+      var badge = '<span class="diffusion-badge">' + esc(kindLabel) + '</span>';
       if (opinions[p.sentiment]) badge += '<span class="diffusion-badge opinion">' + esc(opinions[p.sentiment]) + '</span>';
       var sources = (p.supportingUrls || []).filter(function (s) { return !!safeUrl(s.url); }).map(function (s) { return '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + ' ↗</a>'; }).join('');
       var counts = views === null ? '조회수 미확인' : '조회 ' + number(views) + '회';
@@ -148,15 +145,14 @@
     }
     function renderPosts() {
       if (!dataset) return;
-      var stats = derive(dataset), region = $('diffusion-region-filter').value, scope = $('diffusion-scope-filter').value, query = $('diffusion-search').value.trim().toLowerCase();
+      var stats = derive(dataset), region = $('diffusion-region-filter').value, query = $('diffusion-search').value.trim().toLowerCase();
       var list = stats.posts.filter(function (p) {
-        return (!region || p.region === region) && (!scope || p.scope === scope) && (!query || [p.title, p.summary, p.author, p.platform, p.language].join(' ').toLowerCase().includes(query));
+        return (!region || p.region === region) && (!query || [p.title, p.summary, p.author, p.platform, p.language].join(' ').toLowerCase().includes(query));
       });
       var groups = groupPosts(dataset, list);
-      $('diffusion-list-summary').textContent = '표시 ' + list.length + '건 · ' + groups.length + '개 국가·지역 묶음 / 전체 자료 ' + stats.totalPosts + '건';
+      $('diffusion-list-summary').textContent = '표시 ' + list.length + '건 · ' + groups.length + '개 국가·지역 묶음 / 전체 스트리밍 자료 ' + stats.totalPosts + '건';
       $('diffusion-country-list').innerHTML = groups.length ? groups.map(function (g) {
-        var stream = g.posts.filter(function (p) { return p.scope === 'streaming'; }).length;
-        return '<article class="card diffusion-country" id="diffusion-region-' + slug(g.region.id) + '"><div class="diffusion-country-head"><h2>' + esc(g.region.label) + '</h2><b>' + g.posts.length + '건</b></div><p class="muted">' + esc(g.region.note || '') + '</p><div class="diffusion-country-count">스트리밍 언급 ' + stream + '건' + (g.posts.length - stream ? ' · 출연진 소식만 ' + (g.posts.length - stream) + '건' : '') + '</div><ol class="diffusion-posts">' + g.posts.map(postHtml).join('') + '</ol></article>';
+        return '<article class="card diffusion-country" id="diffusion-region-' + slug(g.region.id) + '"><div class="diffusion-country-head"><h2>' + esc(g.region.label) + '</h2><b>' + g.posts.length + '건</b></div><p class="muted">' + esc(g.region.note || '') + '</p><ol class="diffusion-posts">' + g.posts.map(postHtml).join('') + '</ol></article>';
       }).join('') : '<div class="empty">조건에 맞는 게시글이 없습니다.</div>';
     }
     async function refresh(force) {
@@ -179,11 +175,11 @@
       }());
       return loading;
     }
-    ['diffusion-region-filter', 'diffusion-scope-filter', 'diffusion-search'].forEach(function (id) { $(id).addEventListener(id === 'diffusion-search' ? 'input' : 'change', renderPosts); });
+    ['diffusion-region-filter', 'diffusion-search'].forEach(function (id) { $(id).addEventListener(id === 'diffusion-search' ? 'input' : 'change', renderPosts); });
     $('diffusion-region-jumps').addEventListener('click', function (event) {
       var button = event.target.closest('[data-diffusion-jump]');
       if (!button) return;
-      $('diffusion-region-filter').value = ''; $('diffusion-scope-filter').value = ''; $('diffusion-search').value = ''; renderPosts();
+      $('diffusion-region-filter').value = ''; $('diffusion-search').value = ''; renderPosts();
       var target = $('diffusion-region-' + slug(button.dataset.diffusionJump));
       if (target) target.scrollIntoView({ behavior: win.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     });

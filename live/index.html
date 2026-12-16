@@ -123,7 +123,7 @@
       .sale-status { display: inline-block; margin-top: 7px; }
     }
   </style>
-  <link rel="stylesheet" href="./streaming-diffusion.css">
+  <link rel="stylesheet" href="./streaming-diffusion.css?v=20261216b">
 </head>
 <body>
   <header><div><b>MUNIVERSE</b><h1>실시간 운영 현황</h1><small>대시보드 · 투표 · 판매 · 스트리밍권 확산</small></div><small>운영 현황</small></header>
@@ -160,9 +160,9 @@
     <section id="streaming" role="tabpanel" aria-labelledby="tab-streaming">
       <div class="diffusion-heading"><div><div class="diffusion-kicker">2026 MBC 가요대제전</div><h2>스트리밍권 확산 현황</h2><p id="diffusion-updated" class="muted">조사 자료를 불러오는 중</p></div><span class="diffusion-cadence">매시간 조사 · 갱신</span></div>
       <div id="diffusion-metrics" class="metrics" aria-label="스트리밍권 확산 대시보드"></div>
-      <p class="diffusion-method">국가·지역은 계정 소개·게시 언어·공개 게시 위치 기준이며 실제 국적·거주국과 다를 수 있습니다. 국가 미상과 현지화 기사는 지역 수에 포함하지 않습니다. 조회수는 확인한 글의 표시값 합계로, 중복 이용자를 포함하며 실제 구매 전환이나 고유 도달 인원이 아닙니다.</p>
+      <p class="diffusion-method">확산은 Muniverse 스트리밍을 언급한 공개 글·대화만 집계합니다. 출연진·행사 소개만 있는 글은 제외합니다. 국가·지역은 계정 소개·게시 언어·공개 게시 위치 기준이며 실제 국적·거주국과 다를 수 있습니다. 국가 미상과 현지화 기사는 지역 수에 포함하지 않습니다. 조회수는 확인한 글의 표시값 합계로, 중복 이용자를 포함하며 실제 구매 전환이나 고유 도달 인원이 아닙니다.</p>
       <div class="card"><h2>국가·지역별 바로 보기</h2><div id="diffusion-region-jumps" class="diffusion-jumps"></div><p id="diffusion-health" class="diffusion-health"></p></div>
-      <div class="card"><div class="controls diffusion-filters"><select id="diffusion-region-filter" aria-label="확산 국가·지역 선택"><option value="">모든 국가·지역</option></select><select id="diffusion-scope-filter" aria-label="게시글 구분"><option value="">모든 게시글</option><option value="streaming">스트리밍 언급</option><option value="lineup">출연진 소식만</option></select><input id="diffusion-search" type="search" aria-label="확산 게시글 검색" placeholder="아티스트·커뮤니티·내용 검색"></div></div>
+      <div class="card"><div class="controls diffusion-filters"><select id="diffusion-region-filter" aria-label="확산 국가·지역 선택"><option value="">모든 국가·지역</option></select><input id="diffusion-search" type="search" aria-label="확산 게시글 검색" placeholder="아티스트·커뮤니티·내용 검색"></div></div>
       <p id="diffusion-list-summary" class="muted diffusion-list-summary" aria-live="polite"></p>
       <div id="diffusion-country-list"><div class="empty">국가·지역별 자료를 불러오는 중입니다.</div></div>
     </section>
@@ -323,7 +323,7 @@
     document.addEventListener('visibilitychange', function() { if (!document.hidden && Date.now() - lastFetchAt > 10000) refresh(); });
     window.addEventListener('online', refresh);
   </script>
-  <script src="./streaming-diffusion.js"></script>
+  <script src="./streaming-diffusion.js?v=20261216b"></script>
 </body>
 </html>
 

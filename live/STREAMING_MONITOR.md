@@ -6,10 +6,10 @@ Only update `live/streaming-diffusion.json` for routine monitoring. The interfac
 
 ## Research and evidence
 
-- Monitor the **2026 MBC Gayo Daejejeon streaming ticket sold by Muniverse**. Other music shows, voting products and 2025 campaigns are not this campaign. After the show, reviews referring explicitly to the 2026 event remain relevant.
+- Monitor the **2026 MBC Gayo Daejejeon streaming ticket sold by Muniverse**. Only publish posts or conversations that explicitly mention Muniverse streaming, its ticket, or its purchase and viewing conditions. Event and lineup announcements without that connection are outside this monitor. Other music shows, voting products and 2025 campaigns are not this campaign. After the show, reviews must still identify this streaming product.
 - Search public communities and SNS in Korean, English, Japanese, simplified/traditional Chinese and Southeast Asian languages. Rotate Italian, French, Spanish and Portuguese searches as well. Include X, Reddit, Weibo/Sina, PTT, Dcard, Korean fan communities and accessible local sites. Do not claim to have read inaccessible or private groups.
 - Retrieve the original post or its public primary rendering before adding it as verified. Search snippets alone belong outside the published evidence. Collect existing opinions; do not post, contact users, solicit reviews or send messages.
-- Distinguish lineup-only information (`scope: lineup`) from a post or conversation mentioning Muniverse streaming (`scope: streaming`). A link to this page does not prove a purchase. Label purchase statements as self reports.
+- Exclude lineup-only and event-only information from `posts`, region groups, history counts and new-post counts. A link to this page does not prove a purchase. Label purchase statements as self reports.
 - Language and fanbase branding do not establish nationality. Preserve the registry's basis and country-count exclusions. Unknown-country and localized-guide records remain visible but are excluded from the region count. Do not promote a language-only guide into proof of local fan demand.
 - A conversation is one record. Keep supporting reply URLs in `supportingUrls`; use the original conversation key for deduplication. Canonicalize X/Twitter aliases, Reddit conversations and DC board/post IDs. Do not count official posts, cross-language duplicates or repost mirrors as new independent spread.
 - Record only publicly visible metrics. Use nonnegative numbers or `null`, never guessed values or string numbers. Keep an older metric and its original timestamp when it cannot be rechecked. Do not stamp a cached snippet's number as a newly observed current metric. A thread's root views do not prove the streaming reply was read.
@@ -24,8 +24,8 @@ Regions: unique stable `id`, `label`, `language`, `basis`, `counted`, `domestic`
 Posts: unique stable `id`, `eventYear`, `region`, `title`, `summary`, `author`, `platform`, `language`, HTTPS `url`, optional `conversationKey`, `publishedAt` or null, `publishedLabel`, `scope`, `kind`, `verification`, `sentiment`, `metrics`, `metricsCheckedAt`, `metricCheckLabel`, `note`, `supportingUrls`.
 
 - `verification: original` means the primary post was read. Unverified candidates must not be promoted to this value.
-- `scope`: `streaming` or `lineup`.
-- `kind`: `fan_post`, `community_post`, `question`, `guide`, `media_article`, `lineup`.
+- `scope`: `streaming` only.
+- `kind`: `fan_post`, `community_post`, `question`, `guide`, `media_article`.
 - `sentiment`: `info`, `criticism`, `purchase`, `question`, `anticipation`. Do not infer a population sentiment percentage from these selected records.
 - `metrics`: `views`, `reposts`, `likes`; each is a nonnegative finite number or null. Support exact timestamps or a date-only value when the original observation time is known only to the day.
 - `supportingUrls`: objects with `label` and HTTPS `url`.
@@ -35,7 +35,7 @@ Posts: unique stable `id`, `eventYear`, `region`, `title`, `summary`, `author`, 
 1. Read this file and the current JSON on the latest `main`. Retain the data file's current blob SHA.
 2. Search for new sources and recheck available metrics on the main existing posts. Preserve previously verified evidence when a source is temporarily unavailable; add a short availability note instead of inventing zeros.
 3. Compare canonical post/conversation keys with the previous JSON to calculate genuinely new records. Update `collection.lastAttemptAt`. Set `lastSuccessAt` only after actual research completes. `status` is `ok`, `partial`, or `failed`; describe coverage limits briefly in `collection.note`. On total research failure retain the prior last-success timestamp and data.
-4. Append one history record, keeping at most 168. Fields: `at`, `kind: research`, `totalPosts`, `streamingPosts`, `regionCount`, `knownViews`, `viewCoverage`, `newPosts`. Counts must match `derive()` in `streaming-diffusion.js`. Views cover verified streaming records only; lineup views are excluded. `newPosts` is new deduplicated records, not changes to existing metric values.
+4. Append one history record, keeping at most 168. Fields: `at`, `kind: research`, `totalPosts`, `streamingPosts`, `regionCount`, `knownViews`, `viewCoverage`, `newPosts`. Counts must match `derive()` in `streaming-diffusion.js`. `totalPosts` and `streamingPosts` are equal. `newPosts` counts new deduplicated streaming records, not event-only posts or changes to existing metric values. Earlier history entries before the `scope_change` record retain their original historical totals.
 5. Validate unique IDs, registry membership, HTTPS URLs, metrics, timestamps and counts. When a local checkout is available, run `node --test tests/streaming-diffusion.test.cjs`.
 6. Update only the JSON through the GitHub connector using its fresh blob SHA and a descriptive commit message. If the SHA conflicts, reread and merge the evidence into the new version. Never force a branch or overwrite unrelated edits.
 7. Read back the saved JSON, verify the commit and derived counts. Do not report a successful refresh if publishing failed. The browser reloads the JSON independently of the voting/sales server.

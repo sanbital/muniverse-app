@@ -13,14 +13,13 @@
 #streaming .diffusion-jumps button { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 8px 12px; border: 1px solid #dce4ef; border-radius: 9px; color: #344766; background: #fff; font-size: 13px; }
 #streaming .diffusion-jumps button:hover { border-color: #768bd2; background: #f3f5ff; }
 #streaming .diffusion-jumps b { color: #3656ca; font-variant-numeric: tabular-nums; }
-#streaming .diffusion-filters { display: grid; grid-template-columns: 1fr 1fr minmax(250px, 1.8fr); margin: 0; }
+#streaming .diffusion-filters { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(250px, 2fr); margin: 0; }
 #streaming .diffusion-filters input { min-width: 0; width: 100%; }
 #streaming .diffusion-country { scroll-margin-top: 24px; padding: 0; overflow: hidden; }
 #streaming .diffusion-country-head { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 18px 20px 0; }
 #streaming .diffusion-country-head h2 { margin: 0; font-size: 20px; }
 #streaming .diffusion-country-head > b { background: #eef2ff; color: #3656ca; border-radius: 7px; padding: 5px 9px; white-space: nowrap; font-size: 14px; }
-#streaming .diffusion-country > .muted { margin: 8px 20px; font-size: 13px; }
-#streaming .diffusion-country-count { margin: 0 20px 15px; color: #65748a; font-size: 12px; }
+#streaming .diffusion-country > .muted { margin: 8px 20px 15px; font-size: 13px; }
 #streaming .diffusion-posts { margin: 0; padding: 0; list-style: none; counter-reset: diffusion-post; }
 #streaming .diffusion-post { position: relative; border-top: 1px solid #e8edf4; counter-increment: diffusion-post; }
 #streaming .diffusion-post::before { content: counter(diffusion-post); position: absolute; left: 20px; top: 19px; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; color: #536886; background: #f0f3f8; font-size: 12px; font-weight: 700; pointer-events: none; }
@@ -37,7 +36,6 @@
 #streaming .diffusion-post-meta { color: #65748a; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
 #streaming .diffusion-post p { margin: 10px 0 13px; color: #34445d; font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; }
 #streaming .diffusion-badge { display: inline-block; padding: 3px 7px; margin: 0 5px 0 0; border-radius: 5px; background: #edf3f9; color: #496382; font-size: 11px; font-weight: 650; }
-#streaming .diffusion-badge.is-lineup { background: #f1f1f3; color: #676c78; }
 #streaming .diffusion-badge.opinion { background: #f1edfc; color: #6b50a5; }
 #streaming .diffusion-post-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px 16px; color: #52617b; font-size: 12px; }
 #streaming .diffusion-post-bottom small { font-size: 11px; }
@@ -52,13 +50,11 @@
   nav button[data-tab="streaming"] { font-size: 12px; line-height: 1.4; }
   #streaming .diffusion-heading { flex-direction: column; gap: 10px; }
   #streaming .diffusion-heading h2 { font-size: 22px; }
-  #streaming .diffusion-filters { grid-template-columns: 1fr 1fr; }
-  #streaming .diffusion-filters input { grid-column: 1 / -1; }
+  #streaming .diffusion-filters { grid-template-columns: 1fr; }
   #streaming .diffusion-country { padding: 0; scroll-margin-top: 80px; }
   #streaming .diffusion-country-head { padding: 16px 15px 0; }
   #streaming .diffusion-country-head h2 { font-size: 18px; }
   #streaming .diffusion-country > .muted { margin-left: 15px; margin-right: 15px; }
-  #streaming .diffusion-country-count { margin-left: 15px; margin-right: 15px; }
   #streaming .diffusion-post-summary { padding: 16px 15px 16px 45px; }
   #streaming .diffusion-post-content { padding: 0 15px 16px 45px; }
   #streaming .diffusion-post::before { left: 14px; top: 18px; }

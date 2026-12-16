@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T14:30:25+09:00",
+  "updatedAt": "2026-12-16T05:40:02.314Z",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 60,
     "status": "partial",
     "lastAttemptAt": "2026-12-16T14:22:34+09:00",
     "lastSuccessAt": "2026-12-16T14:30:25+09:00",
-    "note": "한·영·일·간체·번체·태국어·인니어 및 이탈리아어·프랑스어·스페인어·포르투갈어 검색. 신규 자료 5건(스트리밍 4·일정만 1), 새 확산 지역 0. 중국 본토·대만·홍콩·필리핀·말레이시아·싱가포르의 신규 스트리밍 원문은 미확보. X 원문·지표 재조회 및 PTT 원문 접근 제한, Dcard 일부 답글 미노출. 미러·자동 번역·검색 색인만의 자료는 신규 근거에서 제외. 기존 X 수치는 원래 시점 유지. 조회수 합계는 확인 시점이 다른 표시값의 합이며 고유 도달 인원이 아닙니다."
+    "note": "12/16 공개 원문 조사: 신규 스트리밍 글 4건, 새 확산 지역 0. X·PTT 일부 원문과 지표 재확인에 제한이 있습니다. 조회수는 확인 시점이 다른 공개 표시값의 합계이며 고유 열람자가 아닙니다."
   },
   "regions": [
     {
@@ -65,24 +65,6 @@
       "counted": true,
       "domestic": false,
       "note": "인도네시아어 매체 기사입니다. 팬 구매 후기는 아닙니다."
-    },
-    {
-      "id": "cn",
-      "label": "중국 본토",
-      "language": "중국어 간체",
-      "basis": "public_location",
-      "counted": false,
-      "domestic": false,
-      "note": "공개 게시 위치 광둥·허난 확인. 현재 자료는 출연진 소식만 포함합니다."
-    },
-    {
-      "id": "tw",
-      "label": "대만 커뮤니티",
-      "language": "중국어 번체",
-      "basis": "community",
-      "counted": false,
-      "domestic": false,
-      "note": "대만 커뮤니티 Dcard의 일정 게시글 기준. 작성자의 국적·거주국은 미확인. 현재 확인 자료에는 Muniverse 스트리밍 언급이 없어 확산 지역 수에서 제외합니다."
     },
     {
       "id": "br",
@@ -231,38 +213,34 @@
       "supportingUrls": []
     },
     {
-      "id": "E05",
+      "id": "E07",
       "eventYear": 2026,
       "region": "th",
-      "title": "CORTIS 팬 대화에서 Muniverse 시청 경로 안내",
-      "summary": "CORTIS 출연·과거 커버 무대 추억. 댓글에 시청 경로 질문·Muniverse 답변 존재",
+      "title": "태국 팬 대화의 Muniverse 시청 경로 답변",
+      "summary": "팬이 어디서 볼 수 있는지 묻자 MBC TV와 Muniverse로 볼 수 있다고 답변. 가격·구매 조건은 안내하지 않았습니다.",
       "author": "jkpp1997",
       "platform": "X",
       "language": "태국어",
-      "url": "https://x.com/jkpp1997/status/2132306158690165247",
+      "url": "https://x.com/jkpp1997/status/2132327081396826623",
       "conversationKey": "x:2132306158690165247",
-      "publishedAt": "2026-12-14T11:46:00+09:00",
-      "publishedLabel": "2026-12-14 11:46 KST",
+      "publishedAt": "2026-12-14",
+      "publishedLabel": "2026-12-14 · 게시 시각 미확인",
       "scope": "streaming",
       "kind": "fan_post",
       "verification": "original",
-      "sentiment": "anticipation",
+      "sentiment": "info",
       "metrics": {
-        "views": 8071,
-        "reposts": 301,
-        "likes": 462
+        "views": null,
+        "reposts": null,
+        "likes": null
       },
-      "metricsCheckedAt": "2026-12-16",
-      "metricCheckLabel": "2026-12-16 원문 확인 시",
-      "note": "본문은 스트리밍권 판매글이 아님. 본문 조회수를 Muniverse 구매정보 노출수로 계산하지 않음 / 2026-12-16 이번 조사에서 X 원문·실시간 반응 수치 재조회 제한. 이전 지표와 확인 시점 유지.",
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "안내 답글의 지표 미확인",
+      "note": "행사 소개 원글의 조회수·재게시 수는 Muniverse 안내 답글의 노출로 계산하지 않습니다. 같은 대화는 1건으로 집계합니다.",
       "supportingUrls": [
         {
           "label": "시청 경로 질문",
           "url": "https://x.com/Hyeong_77/status/2132324539724075350"
-        },
-        {
-          "label": "Muniverse 안내 답글",
-          "url": "https://x.com/jkpp1997/status/2132327081396826623"
         }
       ]
     },
@@ -618,60 +596,6 @@
       "supportingUrls": []
     },
     {
-      "id": "E13",
-      "eventYear": 2026,
-      "region": "cn",
-      "title": "tripleS 팬 계정의 출연진 공유",
-      "summary": "37팀 출연진·프로그램 취지·카운트다운 번역 공유",
-      "author": "tripleS_Energetic",
-      "platform": "Weibo/시나 재현",
-      "language": "중국어 간체",
-      "url": "https://www.sina.cn/news/detail/5375980837274321.html",
-      "conversationKey": null,
-      "publishedAt": "2026-12-14T10:59:00+08:00",
-      "publishedLabel": "2026-12-14 10:59 CST",
-      "scope": "lineup",
-      "kind": "lineup",
-      "verification": "original",
-      "sentiment": "info",
-      "metrics": {
-        "views": null,
-        "reposts": null,
-        "likes": null
-      },
-      "metricsCheckedAt": "2026-12-16",
-      "metricCheckLabel": "2026-12-16 웹 원문 확인",
-      "note": "본문에 Muniverse·판매 가격·포토카드 안내 없음. 관련 추천 글 지표를 원글 지표로 오인하지 않음",
-      "supportingUrls": []
-    },
-    {
-      "id": "E14",
-      "eventYear": 2026,
-      "region": "cn",
-      "title": "2026 가요대제전 출연진 공유",
-      "summary": "2026 가요대제전 출연진 공유",
-      "author": "娱香辣rose",
-      "platform": "Weibo/시나 재현",
-      "language": "중국어 간체",
-      "url": "https://www.sina.cn/news/detail/5375948490278347.html",
-      "conversationKey": null,
-      "publishedAt": "2026-12-14T08:51:00+08:00",
-      "publishedLabel": "2026-12-14 08:51 CST",
-      "scope": "lineup",
-      "kind": "lineup",
-      "verification": "original",
-      "sentiment": "info",
-      "metrics": {
-        "views": null,
-        "reposts": null,
-        "likes": null
-      },
-      "metricsCheckedAt": "2026-12-16",
-      "metricCheckLabel": "2026-12-16 웹 원문 확인",
-      "note": "현재 본문에 판매 정보 없음. 검색 색인의 HIMEKI 관련 추천글과 원글 구분",
-      "supportingUrls": []
-    },
-    {
       "eventYear": 2026,
       "region": "kr",
       "language": "한국어",
@@ -788,33 +712,6 @@
       "url": "https://k24n.com/blog/kpop-year-end-music-shows-2026",
       "publishedAt": "2026-12-15",
       "publishedLabel": "2026-12-15 · 게시 시각 미표시"
-    },
-    {
-      "eventYear": 2026,
-      "region": "tw",
-      "language": "중국어 번체",
-      "conversationKey": "dcard:262526613",
-      "scope": "lineup",
-      "kind": "lineup",
-      "verification": "original",
-      "sentiment": "info",
-      "metrics": {
-        "views": null,
-        "reposts": null,
-        "likes": null
-      },
-      "metricsCheckedAt": null,
-      "metricCheckLabel": "반응 수치 미확인",
-      "note": "원문 본문과 노출된 댓글 확인. 일부 답글은 펼치기 제한. 국가 구분은 대만 커뮤니티 기준이며 작성자 국적·거주지는 미확인. 스트리밍 글·조회수·확산 지역 수에서 제외. 검색 캐시의 반응 수치는 metrics에 입력하지 않았습니다.",
-      "supportingUrls": [],
-      "id": "dcard:262526613",
-      "title": "IVE 12월 일정에 가요대제전 추가 · 스트리밍 언급 없음",
-      "summary": "대만 커뮤니티 Dcard의 IVE 12월 일정에 12월 31일 MBC 가요대제전과 대만 시간을 안내합니다. 확인한 본문과 공개 댓글에는 Muniverse 스트리밍권 정보가 없어 출연 일정 자료로만 구분합니다.",
-      "author": "志垣泥的貓奴",
-      "platform": "Dcard IVE",
-      "url": "https://www.dcard.tw/f/ive/p/262526613",
-      "publishedAt": null,
-      "publishedLabel": "게시 시각 미확인 · 확인 가능한 댓글 12/1~12/14"
     }
   ],
   "history": [
@@ -836,12 +733,24 @@
       "regionCount": 6,
       "knownViews": 29710,
       "viewCoverage": 14,
-      "newPosts": 5
+      "newPosts": 5,
+      "newStreamingPosts": 4
+    },
+    {
+      "at": "2026-12-16T05:40:02.314Z",
+      "kind": "scope_change",
+      "totalPosts": 22,
+      "streamingPosts": 22,
+      "regionCount": 6,
+      "knownViews": 21639,
+      "viewCoverage": 13,
+      "newPosts": 0
     }
   ],
   "methodology": {
     "countryUnit": "계정 소개·게시 언어·공개 게시 위치를 구분한 지역·언어권",
-    "views": "공개된 게시글 조회수의 합계이며 중복 이용자를 포함합니다. 확인되지 않은 조회수는 0으로 추정하지 않습니다.",
-    "dedup": "같은 대화·공식 게시물·과거 행사·자동 번역 중복·원문 미검증 자료는 확산 집계에서 제외합니다."
+    "views": "Muniverse 스트리밍 언급 원문의 공개 조회수 합계이며 중복 이용자를 포함합니다. 행사 소개 원글의 조회수를 스트리밍 답글 노출로 계산하지 않고, 확인되지 않은 조회수는 0으로 추정하지 않습니다.",
+    "dedup": "같은 대화·공식 게시물·과거 행사·자동 번역 중복·원문 미검증 자료는 확산 집계에서 제외합니다.",
+    "scope": "Muniverse 스트리밍·시청권·구매 또는 시청 조건을 명시한 공개 원문만 포함합니다. 행사·출연진 소개만 있는 글은 제외합니다."
   }
 }
