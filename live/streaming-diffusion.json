@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T18:21:13.000+09:00",
+  "updatedAt": "2026-12-16T18:26:07.000+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T18:19:39.466+09:00",
-    "lastSuccessAt": "2026-12-16T18:21:13.000+09:00",
-    "note": "DC 내부 공개 검색과 국내외 SNS·커뮤니티·팬사이트·현지 매체 웹 검색에서 신규 2026 Muniverse 스트리밍권 원문 0건. 팬사이트 목록·세리에매니아 공개 조회수 96·202회와 리센느 팬 YouTube 게시글 좋아요 41개 재확인; 다른 지표·시점 보존. X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·Weibo/시나, 더쿠·MLBPARK·여시 공개 영역·인스티즈·DC·에펨코리아·네이트판·디미토리·아카라이브·네이버/다음 공개 영역·PTT·Dcard·LIHKG 등을 검색. 한·영·일·태·인니·베트남·말레이어·간체·번체·이·불·서·포 질의 및 중국 본토·대만·홍콩·마카오·필리핀·싱가포르 각각 확인. 행사·출연진 소개, 방청·투표·2025 상품, 공식 글·번역 미러·원문 미확인 후보 제외. SNS 내부 검색·댓글, 로그인/비공개 영역과 일부 원문은 로봇 차단·접근 제한으로 전수 확인 불가."
+    "lastAttemptAt": "2026-12-16T18:24:39.523+09:00",
+    "lastSuccessAt": "2026-12-16T18:26:07.000+09:00",
+    "note": "DC 내부 공개 검색과 국내외 SNS·커뮤니티·팬사이트·현지 매체 웹 검색에서 신규 2026 Muniverse 스트리밍권 원문 0건. 팬사이트 목록·세리에매니아 공개 조회수 97·202회와 리센느 팬 YouTube 게시글 좋아요 41개 재확인; 다른 지표·시점 보존. X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·Weibo/시나, 더쿠·MLBPARK·여시 공개 영역·인스티즈·DC·에펨코리아·네이트판·디미토리·아카라이브·네이버/다음 공개 영역·PTT·Dcard·LIHKG 등을 검색. 한·영·일·태·인니·베트남·말레이어·간체·번체·이·불·서·포 질의 및 중국 본토·대만·홍콩·마카오·필리핀·싱가포르 각각 확인. 행사·출연진 소개, 방청·투표·2025 상품, 공식 글·번역 미러·원문 미확인 후보 제외. SNS 내부 검색·댓글, 로그인/비공개 영역과 일부 원문은 로봇 차단·접근 제한으로 전수 확인 불가."
   },
   "regions": [
     {
@@ -582,12 +582,12 @@
       "verification": "original",
       "sentiment": "criticism",
       "metrics": {
-        "views": 96,
+        "views": 97,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T18:20:22+09:00",
-      "metricCheckLabel": "12/16 18:20 KST 공개 목록 표시값",
+      "metricsCheckedAt": "2026-12-16T18:25:18+09:00",
+      "metricCheckLabel": "12/16 18:25 KST 공개 목록 표시값",
       "note": "댓글5개 작성자는 원글 포함3명. 영어판은 자동 번역이며 별도 해외 반응 아님",
       "supportingUrls": []
     },
@@ -750,8 +750,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T18:20:22+09:00",
-      "metricCheckLabel": "12/16 18:20 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T18:25:18+09:00",
+      "metricCheckLabel": "12/16 18:25 KST 공개 원문 표시값",
       "note": "본문과 댓글을 직접 확인. 같은 작성자의 구매 고민 답글까지 한 대화로 집계. 한국어 커뮤니티 기준이며 이탈리아 축구 사이트라는 이유로 이탈리아 확산에 배정하지 않습니다.",
       "supportingUrls": [
         {
@@ -817,8 +817,8 @@
         "reposts": null,
         "likes": 41
       },
-      "metricsCheckedAt": "2026-12-16T18:20:23+09:00",
-      "metricCheckLabel": "12/16 18:20 KST YouTube 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T18:25:18+09:00",
+      "metricCheckLabel": "12/16 18:25 KST YouTube 공개 원문 표시값",
       "note": "공개 커뮤니티 게시물 직접 확인. 작성자 국가·거주지는 미확인입니다. 원문의 '1·2·3번 구매 시' 표기는 특전 선택 방식을 혼동시킬 수 있어 공식 조건으로 인용하지 않습니다. 조회수·재게시 수는 미표시.",
       "supportingUrls": []
     },
@@ -1528,6 +1528,17 @@
       "streamingPosts": 33,
       "regionCount": 6,
       "knownViews": 24094,
+      "viewCoverage": 20,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T18:26:07.000+09:00",
+      "kind": "research",
+      "totalPosts": 33,
+      "streamingPosts": 33,
+      "regionCount": 6,
+      "knownViews": 24095,
       "viewCoverage": 20,
       "newPosts": 0,
       "newStreamingPosts": 0
