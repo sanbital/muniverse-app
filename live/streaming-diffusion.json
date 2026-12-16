@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T16:26:28.277+09:00",
+  "updatedAt": "2026-12-16T16:31:57.367+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T16:24:37.657+09:00",
-    "lastSuccessAt": "2026-12-16T16:26:28.277+09:00",
-    "note": "DC 내부 공개 검색·팬사이트 공개 목록·원문 및 국내외 웹 검색에서 신규 2026 Muniverse 스트리밍 글 0건. 팬사이트 게시글의 공개 조회수 재확인. DC 원문은 모니터 방문이 조회수에 반영될 수 있어 재방문하지 않고 이전 값·시점을 보존. 더쿠·인스티즈·MLBPARK·에펨코리아·네이트판·디미토리·여성시대 공개 영역·네이버/다음 공개 카페·아카라이브, X·Threads·Instagram·TikTok·Facebook·YouTube·Reddit·공개 Telegram, Weibo/시나·PTT·Dcard·LIHKG와 현지 매체 검색. 한·영·일·태·인니·간체·번체 및 이·불·서·포 검색; 중국 본토·대만·홍콩·마카오 각각 확인. 방청 신청·투표·2025 행사·행사 소개·공식 글·자동 번역 미러·VPN 우회 안내·색인만의 결과 제외. Facebook·TikTok·Weibo·인스티즈·네이버 공개 카페 접근 차단, 더쿠 내부 검색 403, 비공개·로그인 영역과 일부 댓글·지표 확인 제한."
+    "lastAttemptAt": "2026-12-16T16:29:37.967+09:00",
+    "lastSuccessAt": "2026-12-16T16:31:57.367+09:00",
+    "note": "DC 내부 공개 검색·팬사이트 목록·원문 및 국내외 웹 검색에서 신규 2026 Muniverse 스트리밍 대화 0건. 더쿠 밤비 게시판의 동일 공식 공지 링크 재공유 원문을 확인해 관련 링크로 연결하고 중복 글·조회수로 합산하지 않음. 팬사이트 글 1건 조회수 재확인, DC 원문은 모니터 접속 영향으로 이전 지표·시점 보존. 더쿠·인스티즈·MLBPARK·세리에매니아·에펨코리아·네이트판·디미토리·여성시대 공개 영역·네이버/다음 공개 카페·아카라이브, X·Threads·Instagram·TikTok·Facebook·YouTube·Reddit·공개 Telegram, Weibo/시나·PTT·Dcard·LIHKG 및 현지 매체 검색. 한·영·일·태·인니·간체·번체 및 이·불·서·포 검색; 중국 본토·대만·홍콩·마카오 각각 확인. 행사 소개·방청 신청·투표·2025 행사·공식 글·자동 번역 미러·색인만의 결과 제외. Facebook·TikTok·Weibo·인스티즈·네이버 공개 카페/블로그 접근 차단, 더쿠 내부 검색 403, 비공개·로그인 영역과 일부 댓글·지표 확인 제한."
   },
   "regions": [
     {
@@ -586,8 +586,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:25:48+09:00",
-      "metricCheckLabel": "12/16 16:25 KST 팬사이트 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:30:58+09:00",
+      "metricCheckLabel": "12/16 16:30 KST 팬사이트 공개 원문 표시값",
       "note": "댓글5개 작성자는 원글 포함3명. 영어판은 자동 번역이며 별도 해외 반응 아님",
       "supportingUrls": []
     },
@@ -669,8 +669,13 @@
       },
       "metricsCheckedAt": "2026-12-16T14:27:57+09:00",
       "metricCheckLabel": "브라우저 공개 원문 표시값 재확인",
-      "note": "본문과 댓글 11개를 브라우저에서 확인. 과거 끊김을 회상하는 댓글은 2026 행사 시청 후기가 아닙니다. 댓글과 답글은 이 대화 1건에 포함하며 별도 글로 세지 않습니다.",
-      "supportingUrls": []
+      "note": "본문과 댓글 11개를 확인했습니다. 과거 끊김을 회상하는 댓글은 2026 행사 시청 후기가 아닙니다. 밤비 게시판의 동일 공식 공지 링크 재공유는 관련 링크로만 남기고 별도 확산 글·조회수로 합산하지 않습니다.",
+      "supportingUrls": [
+        {
+          "label": "같은 공식 판매 공지 링크를 재공유한 밤비 게시판",
+          "url": "https://theqoo.net/bamby/4436248748"
+        }
+      ]
     },
     {
       "eventYear": 2026,
@@ -1265,6 +1270,17 @@
     },
     {
       "at": "2026-12-16T16:26:28.277+09:00",
+      "kind": "research",
+      "totalPosts": 33,
+      "streamingPosts": 33,
+      "regionCount": 6,
+      "knownViews": 24089,
+      "viewCoverage": 20,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T16:31:57.367+09:00",
       "kind": "research",
       "totalPosts": 33,
       "streamingPosts": 33,
