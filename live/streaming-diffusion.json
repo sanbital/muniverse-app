@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-17T05:11:10.000+09:00",
+  "updatedAt": "2026-12-17T05:16:22.000+09:00",
   "researchDate": "2026-12-17",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-17T05:09:19.198+09:00",
-    "lastSuccessAt": "2026-12-17T05:11:10.000+09:00",
-    "note": "05:09~05:11 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색 11종(Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ)은 도구 접근 오류, 각 도메인별 웹 검색에서도 적격 신규 원문 확인 불가. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 752, 세리에매니아 205, DC 하츠투하츠 게시판 18, 이것도봐주마 115 조회수 재확인(변경 없음); X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. 투표·방청권 추첨·행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 신규 적격 글 1건: Re:Mining 팬 운영 일정표의 Muniverse 스트리밍 티켓·특전 안내(국가 미상·한국어권)."
+    "lastAttemptAt": "2026-12-17T05:14:19.363+09:00",
+    "lastSuccessAt": "2026-12-17T05:16:22.000+09:00",
+    "note": "05:14~05:16 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색 11종(Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ)은 도구 접근 오류, 각 도메인별 웹 검색에서도 적격 신규 원문 확인 불가. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 752, 세리에매니아 205, DC 하츠투하츠 게시판 18, 이것도봐주마 116 조회수 재확인(직전 115); X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. 투표·방청권 추첨·스트리밍 언급 없는 행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 신규 적격 글 2건: 케이돌뉴스·티스토리의 Muniverse 글로벌 시청 경로 안내(국가 미상·한국어권, 구매 반응 아님)."
   },
   "regions": [
     {
@@ -582,7 +582,7 @@
       "verification": "original",
       "sentiment": "criticism",
       "metrics": {
-        "views": 115,
+        "views": 116,
         "reposts": null,
         "likes": null
       },
@@ -1133,20 +1133,63 @@
           "url": "https://www.remine.ing/"
         }
       ]
+    },
+    {
+      "id": "kidolnews:2026-mbc-music-festival-shout-out-full-lineup-mcs-how-to-watch",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "케이돌뉴스의 Muniverse 글로벌 스트리밍 시청 경로 안내",
+      "summary": "12월 14일 오전 기준 해외 시청 경로를 Muniverse 글로벌 스트리밍으로 소개하고, 당시 일정·이용료·티켓 방식·특전은 미공개였다고 설명합니다.",
+      "author": "케이돌뉴스 편집부",
+      "platform": "케이돌뉴스",
+      "language": "한국어",
+      "url": "https://kidolnews.com/2026/12/14/2026-mbc-music-festival-shout-out-full-lineup-mcs-how-to-watch/",
+      "conversationKey": null,
+      "publishedAt": "2026-12-14",
+      "publishedLabel": "2026-12-14 10:29 원문 표기 · 시간대 미표시",
+      "scope": "streaming",
+      "kind": "media_article",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수 미표시",
+      "note": "판매 공지 이전 작성된 시청 경로 안내. 현재 판매 가격이나 혜택 정보로 해석 금지. 팬 구매·반응 자료가 아니며 한국어 사용만으로 발행자의 국가를 단정하지 않음.",
+      "supportingUrls": []
+    },
+    {
+      "id": "tistory:broadcastenterainment:mbc-gayo-daejejeon-2026-lineup-37",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "방송 연예 정보 모아의 Muniverse 글로벌 시청 안내",
+      "summary": "12월 15일 글의 시청 방법 부분에서 해외 시청자에게 Muniverse 글로벌 스트리밍 공지를 확인하라고 안내합니다. 당시 시청 방법과 특전은 추후 공지로 표기했습니다.",
+      "author": "방송 연예 정보 모아",
+      "platform": "티스토리",
+      "language": "한국어",
+      "url": "https://broadcastenterainment.tistory.com/entry/MBC-%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%9C%EC%A0%84-2026-%EB%9D%BC%EC%9D%B8%EC%97%85-37%ED%8C%80-12%EC%9B%94-31%EC%9D%BC-%EB%B0%A4-8%EC%8B%9C-50%EB%B6%84%C2%B7KBS%EC%99%80-%EA%B2%B9%EC%B9%98%EB%8A%94-15%ED%8C%80?category=1331412",
+      "conversationKey": null,
+      "publishedAt": "2026-12-15",
+      "publishedLabel": "2026-12-15 원문 표기 · 시각 미표시",
+      "scope": "streaming",
+      "kind": "guide",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수 미표시",
+      "note": "행사 기사 중 Muniverse 글로벌 스트리밍 시청 방법 부분만 집계 근거로 확인. 판매 공지를 반영하지 않은 추후 안내 문구이므로 현재 상품 조건을 나타내지 않음. 팬 구매 반응이 아니며 국가는 미상.",
+      "supportingUrls": []
     }
   ],
   "history": [
-    {
-      "at": "2026-12-16T14:52:05+09:00",
-      "kind": "research",
-      "totalPosts": 23,
-      "streamingPosts": 23,
-      "regionCount": 6,
-      "knownViews": 21639,
-      "viewCoverage": 13,
-      "newPosts": 1,
-      "newStreamingPosts": 1
-    },
     {
       "at": "2026-12-16T15:17:26+09:00",
       "kind": "research",
@@ -2983,6 +3026,17 @@
       "viewCoverage": 21,
       "newPosts": 1,
       "newStreamingPosts": 1
+    },
+    {
+      "at": "2026-12-17T05:16:22.000+09:00",
+      "kind": "research",
+      "totalPosts": 37,
+      "streamingPosts": 37,
+      "regionCount": 6,
+      "knownViews": 24188,
+      "viewCoverage": 21,
+      "newPosts": 2,
+      "newStreamingPosts": 2
     }
   ],
   "methodology": {
