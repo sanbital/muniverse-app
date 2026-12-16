@@ -100,10 +100,11 @@
       if (!dataset) { text = networkError ? '확산 자료 조회 실패 · 다시 새로고침해 주세요' : '스트리밍권 확산 자료를 불러오는 중'; mode = networkError ? 'bad' : ''; }
       else if (networkError) { text = '새 자료 조회 실패 · 마지막으로 확인한 자료 표시 중'; mode = 'bad'; }
       else if (dataset.collection && dataset.collection.status === 'failed') { text = '이번 확산 조사 실패 · 마지막 확인 자료 표시 중'; mode = 'bad'; }
-      else if (!dataset.collection || !dataset.collection.lastSuccessAt) { text = '기존 조사 자료 반영 · 매시간 정기 조사 대기'; }
+      else if (!dataset.collection || !dataset.collection.lastSuccessAt) { text = '기존 조사 자료 반영 · 30분 정기 조사 대기'; }
       else {
-        var stamp = Date.parse(dataset.collection.lastSuccessAt), stale = !Number.isFinite(stamp) || Date.now() - stamp > 90 * 60000;
-        text = '확산 조사 ' + displayTime(dataset.collection.lastSuccessAt) + ' KST · ' + (stale ? '정기 조사 지연' : dataset.collection.status === 'partial' ? '일부 확인 제한 · 매시간 갱신' : '매시간 갱신');
+        var interval = Number(dataset.collection.intervalMinutes) || 30;
+        var stamp = Date.parse(dataset.collection.lastSuccessAt), stale = !Number.isFinite(stamp) || Date.now() - stamp > (interval * 2 + 15) * 60000;
+        text = '확산 조사 ' + displayTime(dataset.collection.lastSuccessAt) + ' KST · ' + (stale ? '정기 조사 지연' : dataset.collection.status === 'partial' ? '일부 확인 제한 · 30분마다 갱신' : '30분마다 갱신');
         mode = stale ? 'bad' : 'ok';
       }
       $('status').textContent = text;

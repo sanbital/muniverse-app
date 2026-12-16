@@ -50,6 +50,7 @@ test('source groups preserve every original URL once', () => {
 test('published data meets the public-data contract and history matches derived counts', () => {
   const data = JSON.parse(fs.readFileSync(path.join(__dirname, '../live/streaming-diffusion.json'), 'utf8'));
   assert.ok(api.validData(data));
+  assert.equal(data.collection.intervalMinutes, 30);
   assert.equal(new Set(data.regions.map(r => r.id)).size, data.regions.length);
   assert.equal(new Set(data.posts.map(p => p.id)).size, data.posts.length);
   const registry = new Set(data.regions.map(r => r.id));
@@ -72,6 +73,7 @@ test('all original dashboard tabs and source controls remain and the streaming a
   for (const id of ['dashboard', 'votes', 'sales', 'streaming', 'refresh', 'source-times', 'vote-search', 'sale-search']) assert.match(html, new RegExp('id="' + id + '"'));
   assert.ok(html.indexOf('streaming-diffusion.css') > html.indexOf('</style>'));
   assert.match(html, /'dashboard', 'votes', 'sales', 'streaming'/);
+  assert.match(html, /30분마다 조사 · 갱신/);
   assert.match(html, /src="\.\/streaming-diffusion\.js\?v=/);
 });
 test('the view renders country groups, filters posts, keeps links and preserves the last data on refresh failure', async () => {

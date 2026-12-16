@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T05:40:02.314Z",
+  "updatedAt": "2026-12-16T05:46:35.418Z",
   "researchDate": "2026-12-16",
   "collection": {
-    "intervalMinutes": 60,
+    "intervalMinutes": 30,
     "status": "partial",
     "lastAttemptAt": "2026-12-16T14:22:34+09:00",
     "lastSuccessAt": "2026-12-16T14:30:25+09:00",
