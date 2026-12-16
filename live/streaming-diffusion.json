@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T06:17:26.000Z",
+  "updatedAt": "2026-12-16T06:23:39.952Z",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T15:14:36+09:00",
-    "lastSuccessAt": "2026-12-16T15:17:26+09:00",
-    "note": "15:17 공개 웹색인 점검: Facebook·Instagram·TikTok·Weibo/시나·X·Threads·YouTube·Reddit·더쿠·MLBPARK·인스티즈·여시 공개면·PTT·Dcard·LIHKG, 한/영/일/태/인니/간체·번체 및 중화권 4지역. 신규 적격 Muniverse 스트리밍 원문 0건. 더쿠 투표 글·시나 원문 미검증 추천 문구 제외. Facebook·TikTok·Weibo·인스티즈 및 일부 원문·지표 접근 제한; 플랫폼 내부 전수 검색은 미완료. 조회수 합계는 고유 열람자가 아닙니다."
+    "lastAttemptAt": "2026-12-16T15:19:37+09:00",
+    "lastSuccessAt": "2026-12-16T15:23:39.952+09:00",
+    "note": "15:23 공개 원문·웹색인 점검: YouTube 커뮤니티에서 신규 Muniverse 스트리밍 안내 1건 확인. Facebook·Instagram·TikTok·Weibo/시나·X·Threads·Reddit·Telegram 공개면, 더쿠·MLBPARK·인스티즈·DC·여시 공개면·PTT·Dcard·LIHKG 등 검색. 한/영/일/태/인니/간체·번체·이/불/서/포 검색 및 중국 본토·대만·홍콩·마카오 각각 확인. 행사 소개·투표·자동 번역·원문 미검증 검색 결과 제외. Facebook·TikTok·Weibo·인스티즈와 일부 SNS 원문·댓글·지표는 접근 제한; 내부 전체 검색은 미완료. 조회수는 고유 열람자 수가 아닙니다."
   },
   "regions": [
     {
@@ -142,6 +142,15 @@
       "counted": false,
       "domestic": false,
       "note": "영어 사용·사이트 이름만으로 작성자의 국적이나 독자 국가를 배정하지 않습니다."
+    },
+    {
+      "id": "ko_unknown",
+      "label": "국가 미상 · 한국어권",
+      "language": "한국어",
+      "basis": "unknown",
+      "counted": false,
+      "domestic": false,
+      "note": "한국어 사용과 팬 영상 채널 이름만으로 작성자의 국적·거주국을 판정하지 않습니다."
     }
   ],
   "posts": [
@@ -780,6 +789,33 @@
       "url": "https://k24n.com/blog/kpop-year-end-music-shows-2026",
       "publishedAt": "2026-12-15",
       "publishedLabel": "2026-12-15 · 게시 시각 미표시"
+    },
+    {
+      "id": "youtube:UgkxoZ4PEVatnOrKbHZpL9W9r1fVu8Ic0fL-",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "리센느 팬 채널의 Muniverse 스트리밍권·특전 안내",
+      "summary": "리센느 출연 일정과 함께 Muniverse 스트리밍 티켓 가격 25,000원, 판매 기간, 포토카드 등 선택 특전을 소개하고 결제 후 시청을 권유합니다. 팬 채널의 정보 공유이며 구매 완료 후기는 아닙니다.",
+      "author": "REC 축제직캠",
+      "platform": "YouTube 커뮤니티",
+      "language": "한국어",
+      "url": "https://www.youtube.com/post/UgkxoZ4PEVatnOrKbHZpL9W9r1fVu8Ic0fL-",
+      "conversationKey": "youtube:UgkxoZ4PEVatnOrKbHZpL9W9r1fVu8Ic0fL-",
+      "publishedAt": null,
+      "publishedLabel": "2026-12-16 확인 시 '1일 전(수정됨)' 표시",
+      "scope": "streaming",
+      "kind": "fan_post",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": 39
+      },
+      "metricsCheckedAt": "2026-12-16",
+      "metricCheckLabel": "2026-12-16 YouTube 공개 원문 표시값",
+      "note": "공개 커뮤니티 게시물 직접 확인. 작성자 국가·거주지는 미확인입니다. 원문의 '1·2·3번 구매 시' 표기는 특전 선택 방식을 혼동시킬 수 있어 공식 조건으로 인용하지 않습니다. 조회수·재게시 수는 미표시.",
+      "supportingUrls": []
     }
   ],
   "history": [
@@ -835,6 +871,17 @@
       "viewCoverage": 13,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T15:23:39.952+09:00",
+      "kind": "research",
+      "totalPosts": 24,
+      "streamingPosts": 24,
+      "regionCount": 6,
+      "knownViews": 21639,
+      "viewCoverage": 13,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
