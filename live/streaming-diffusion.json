@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T19:37:47.000+09:00",
+  "updatedAt": "2026-12-16T19:41:18.000+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T19:34:10.638+09:00",
-    "lastSuccessAt": "2026-12-16T19:37:47.000+09:00",
-    "note": "19:34~19:37 KST 공개 조사: 한국 커뮤니티(DC·더쿠·인스티즈·MLBPARK·에펨코리아·네이버/다음 공개 카페·네이트판·디미토리·아카라이브), X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·팬사이트 및 현지 매체 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의. 중국 본토·대만·홍콩·마카오 각각 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·바이두 티에바·토우탸오·위챗 공개 글/영상호·QQ의 공개 검색 URL 접근 시도와 각 도메인 웹 검색 병행: Weibo는 robots 차단, 나머지 직접 검색 URL은 도구 접근 오류, 빌리빌리 색인은 관련 투표 글만 확인; 새 스트리밍권 원문 없음. 홍콩 신규 행사 소개 기사에는 Muniverse 경로만 언급되어 제외. 더쿠 원문 조회 746 재확인. DC 검색 URL은 403으로 원문 재확인 실패해 기존 수치·시점 보존. Facebook·TikTok robots, SNS 로그인·비공개 글/댓글 전수 확인 제한. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-16T19:39:10.806+09:00",
+    "lastSuccessAt": "2026-12-16T19:41:18.000+09:00",
+    "note": "19:39~19:41 KST 공개 조사: 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국 커뮤니티(DC·더쿠·인스티즈·MLBPARK·여성시대 공개 부분·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브), X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·현지 팬사이트/매체 검색. 중국 본토·대만·홍콩·마카오 각각 검색했고 Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ의 직접 공개 검색 URL과 도메인별 웹 검색을 시도함. 직접 검색 URL은 이 도구에서 모두 접근 오류, Weibo 웹 색인은 robots 차단, 나머지 도메인은 새 스트리밍권 원문 검색 결과 없음. Facebook·Instagram·TikTok과 일부 국내 커뮤니티는 robots·로그인·비공개 범위 제약; SNS 댓글 전수 확인 불가. 검색의 행사 소개·공식 글·투표·2025 상품·미러 제외. 주요 X 원문 지표 직접 재확인 실패와 더쿠 검색 색인 값 지연으로 이전 실측 수치·시점 보존. 신규 적격 원문 0건."
   },
   "regions": [
     {
@@ -1677,6 +1677,17 @@
     },
     {
       "at": "2026-12-16T19:37:47.000+09:00",
+      "kind": "research",
+      "totalPosts": 33,
+      "streamingPosts": 33,
+      "regionCount": 6,
+      "knownViews": 24145,
+      "viewCoverage": 20,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T19:41:18.000+09:00",
       "kind": "research",
       "totalPosts": 33,
       "streamingPosts": 33,
