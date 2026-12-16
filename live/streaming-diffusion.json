@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T16:56:20.782+09:00",
+  "updatedAt": "2026-12-16T17:01:04.656+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T16:54:38.165+09:00",
-    "lastSuccessAt": "2026-12-16T16:56:20.782+09:00",
-    "note": "DC 내부 공개 검색·팬사이트 목록/원문과 국내외 커뮤니티·SNS·매체 웹 검색에서 신규 2026 Muniverse 스트리밍 원문 0건. 팬사이트 공개 조회수 92회 재확인, 다른 지표·시점 보존. X·Threads·Instagram·TikTok·Facebook·YouTube·Reddit·공개 Telegram·Weibo/시나, 더쿠·MLBPARK·인스티즈·DC·에펨코리아·네이트판·디미토리·아카라이브·네이버/다음 공개 영역·PTT·Dcard·LIHKG·현지 팬 커뮤니티 검색. 한·영·일·태·인니·베트남·간체·번체·이·불·서·포 질의와 중국 본토·대만·홍콩·마카오 각각 확인. 행사·출연진·방청·투표·2025 상품, 공식 글·번역 미러·원문 미확인 후보 제외. SNS 내부 검색·댓글, 비공개/로그인 영역 및 일부 원문 접근 제한으로 전수 확인은 불가."
+    "lastAttemptAt": "2026-12-16T16:59:38.278+09:00",
+    "lastSuccessAt": "2026-12-16T17:01:04.656+09:00",
+    "note": "DC 내부 공개 검색·팬사이트 목록/원문과 국내외 SNS·커뮤니티·매체 웹 검색에서 신규 2026 Muniverse 스트리밍 원문 0건. 팬사이트·세리에매니아 원문 2건의 공개 조회수 92·202회 재확인; 다른 지표·시점 보존. X·Threads·Instagram·TikTok·Facebook·YouTube·Reddit·공개 Telegram·Weibo/시나, 더쿠·MLBPARK·인스티즈·DC·에펨코리아·네이트판·디미토리·아카라이브·네이버/다음 공개 영역·PTT·Dcard·LIHKG 등 검색. 한·영·일·태·인니·베트남·간체·번체·이·불·서·포 질의와 중국 본토·대만·홍콩·마카오 각각 확인. 행사·출연진·방청·투표·2025 상품, 공식 글·번역 미러·원문 미확인 후보 제외. SNS 내부 검색·댓글과 비공개/로그인 영역 및 일부 원문 접근 제한으로 전수 확인은 불가."
   },
   "regions": [
     {
@@ -586,8 +586,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:55:01+09:00",
-      "metricCheckLabel": "12/16 16:55 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:59:59+09:00",
+      "metricCheckLabel": "12/16 16:59 KST 공개 원문 표시값",
       "note": "댓글5개 작성자는 원글 포함3명. 영어판은 자동 번역이며 별도 해외 반응 아님",
       "supportingUrls": []
     },
@@ -750,8 +750,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:50:53+09:00",
-      "metricCheckLabel": "12/16 16:50 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T17:00:42+09:00",
+      "metricCheckLabel": "12/16 17:00 KST 공개 원문 표시값",
       "note": "본문과 댓글을 직접 확인. 같은 작성자의 구매 고민 답글까지 한 대화로 집계. 한국어 커뮤니티 기준이며 이탈리아 축구 사이트라는 이유로 이탈리아 확산에 배정하지 않습니다.",
       "supportingUrls": [
         {
@@ -1336,6 +1336,17 @@
     },
     {
       "at": "2026-12-16T16:56:20.782+09:00",
+      "kind": "research",
+      "totalPosts": 33,
+      "streamingPosts": 33,
+      "regionCount": 6,
+      "knownViews": 24090,
+      "viewCoverage": 20,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T17:01:04.656+09:00",
       "kind": "research",
       "totalPosts": 33,
       "streamingPosts": 33,
