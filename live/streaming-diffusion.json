@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T06:23:39.952Z",
+  "updatedAt": "2026-12-16T06:26:36.860Z",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T15:19:37+09:00",
-    "lastSuccessAt": "2026-12-16T15:23:39.952+09:00",
-    "note": "15:23 공개 원문·웹색인 점검: YouTube 커뮤니티에서 신규 Muniverse 스트리밍 안내 1건 확인. Facebook·Instagram·TikTok·Weibo/시나·X·Threads·Reddit·Telegram 공개면, 더쿠·MLBPARK·인스티즈·DC·여시 공개면·PTT·Dcard·LIHKG 등 검색. 한/영/일/태/인니/간체·번체·이/불/서/포 검색 및 중국 본토·대만·홍콩·마카오 각각 확인. 행사 소개·투표·자동 번역·원문 미검증 검색 결과 제외. Facebook·TikTok·Weibo·인스티즈와 일부 SNS 원문·댓글·지표는 접근 제한; 내부 전체 검색은 미완료. 조회수는 고유 열람자 수가 아닙니다."
+    "lastAttemptAt": "2026-12-16T15:24:37+09:00",
+    "lastSuccessAt": "2026-12-16T15:26:36.860+09:00",
+    "note": "15:26 공개 검색: Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·Weibo/시나, 더쿠·DC·MLBPARK·인스티즈·여시 공개면·팬플러스·PTT·Dcard·LIHKG 등 점검. 한국어·영어·일본어·태국어·인도네시아어·베트남어·간체·번체·이탈리아어·프랑스어·스페인어·포르투갈어 검색, 중국 본토·대만·홍콩·마카오 각각 확인. 신규 적격 Muniverse 스트리밍 원문 0건. 팬플러스의 자동 번역은 한국어 원글과 중복이며 행사 중심 글이어서 제외. 공식 게시물·투표·과거 행사·원문 미검증 색인도 제외. Facebook·TikTok·Weibo·인스티즈 및 일부 SNS 원문·댓글·실시간 지표 접근 제한, 플랫폼 내부 전수 검색 미완료. 주요 기존 글의 지표 재확인 실패로 이전 값·확인 시점 보존. 조회수는 고유 열람자 수가 아닙니다."
   },
   "regions": [
     {
@@ -882,6 +882,17 @@
       "viewCoverage": 13,
       "newPosts": 1,
       "newStreamingPosts": 1
+    },
+    {
+      "at": "2026-12-16T15:26:36.860+09:00",
+      "kind": "research",
+      "totalPosts": 24,
+      "streamingPosts": 24,
+      "regionCount": 6,
+      "knownViews": 21639,
+      "viewCoverage": 13,
+      "newPosts": 0,
+      "newStreamingPosts": 0
     }
   ],
   "methodology": {
