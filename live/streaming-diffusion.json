@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T05:46:35.418Z",
+  "updatedAt": "2026-12-16T05:48:48.153Z",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 30,
@@ -65,6 +65,46 @@
       "counted": true,
       "domestic": false,
       "note": "인도네시아어 매체 기사입니다. 팬 구매 후기는 아닙니다."
+    },
+    {
+      "id": "cn",
+      "label": "중국 본토",
+      "language": "중국어 간체",
+      "basis": "monitoring_target",
+      "counted": false,
+      "domestic": false,
+      "monitored": true,
+      "note": "Muniverse 스트리밍 언급 공개 원문 미확보. 확산 확인 지역 수에서 제외합니다."
+    },
+    {
+      "id": "tw",
+      "label": "대만",
+      "language": "중국어 번체",
+      "basis": "monitoring_target",
+      "counted": false,
+      "domestic": false,
+      "monitored": true,
+      "note": "Muniverse 스트리밍 언급 공개 원문 미확보. 확산 확인 지역 수에서 제외합니다."
+    },
+    {
+      "id": "hk",
+      "label": "홍콩",
+      "language": "중국어 번체",
+      "basis": "monitoring_target",
+      "counted": false,
+      "domestic": false,
+      "monitored": true,
+      "note": "Muniverse 스트리밍 언급 공개 원문 미확보. 확산 확인 지역 수에서 제외합니다."
+    },
+    {
+      "id": "mo",
+      "label": "마카오",
+      "language": "중국어 번체",
+      "basis": "monitoring_target",
+      "counted": false,
+      "domestic": false,
+      "monitored": true,
+      "note": "Muniverse 스트리밍 언급 공개 원문 미확보. 확산 확인 지역 수에서 제외합니다."
     },
     {
       "id": "br",

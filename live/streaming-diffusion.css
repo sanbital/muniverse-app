@@ -13,6 +13,13 @@
 #streaming .diffusion-jumps button { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 8px 12px; border: 1px solid #dce4ef; border-radius: 9px; color: #344766; background: #fff; font-size: 13px; }
 #streaming .diffusion-jumps button:hover { border-color: #768bd2; background: #f3f5ff; }
 #streaming .diffusion-jumps b { color: #3656ca; font-variant-numeric: tabular-nums; }
+#streaming .diffusion-monitoring { margin-top: 18px; padding-top: 16px; border-top: 1px solid #e8edf4; }
+#streaming .diffusion-monitoring[hidden] { display: none; }
+#streaming .diffusion-monitoring h3 { margin: 0 0 10px; color: #344766; font-size: 14px; }
+#streaming .diffusion-monitoring-regions { display: flex; flex-wrap: wrap; gap: 8px; }
+#streaming .diffusion-monitoring-region { display: inline-flex; align-items: center; gap: 7px; padding: 7px 10px; border: 1px solid #e0e5ed; border-radius: 8px; color: #57677e; background: #f7f9fc; font-size: 13px; }
+#streaming .diffusion-monitoring-region b { font-variant-numeric: tabular-nums; }
+#streaming .diffusion-monitoring p { margin: 10px 0 0; color: #6b788a; font-size: 12px; line-height: 1.5; }
 #streaming .diffusion-filters { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(250px, 2fr); margin: 0; }
 #streaming .diffusion-filters input { min-width: 0; width: 100%; }
 #streaming .diffusion-country { scroll-margin-top: 24px; padding: 0; overflow: hidden; }

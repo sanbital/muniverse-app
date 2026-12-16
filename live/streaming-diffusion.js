@@ -128,6 +128,10 @@
       $('diffusion-region-filter').innerHTML = '<option value="">모든 국가·지역</option>' + groupPosts(dataset, stats.posts).map(function (g) { return '<option value="' + esc(g.region.id) + '">' + esc(g.region.label) + ' (' + g.posts.length + ')</option>'; }).join('');
       $('diffusion-region-filter').value = current;
       $('diffusion-region-jumps').innerHTML = groupPosts(dataset, stats.posts).map(function (g) { return '<button type="button" data-diffusion-jump="' + esc(g.region.id) + '">' + esc(g.region.label) + ' <b>' + g.posts.length + '</b></button>'; }).join('');
+      var activeRegions = new Set(stats.posts.map(function (p) { return p.region; }));
+      var pendingRegions = (dataset.regions || []).filter(function (r) { return r.monitored === true && !activeRegions.has(r.id); });
+      $('diffusion-monitoring').hidden = pendingRegions.length === 0;
+      $('diffusion-monitoring-regions').innerHTML = pendingRegions.map(function (r) { return '<span class="diffusion-monitoring-region">' + esc(r.label) + ' <b>0건</b></span>'; }).join('');
       renderPosts();
       updateStatus();
     }

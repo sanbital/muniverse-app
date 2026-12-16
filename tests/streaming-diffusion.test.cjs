@@ -39,8 +39,8 @@ test('old events, official posts, unverified snippets, unsafe links and duplicat
   assert.equal(api.safeUrl('https://example.com/article'), 'https://example.com/article');
 });
 test('region aliases share one counting key and unsafe unknown bases cannot be promoted by a flag', () => {
-  const aliases = [{ id: 'a', countKey: 'jp', counted: true, basis: 'language' }, { id: 'b', countKey: 'jp', counted: true, basis: 'fanbase' }, { id: 'c', counted: true, basis: 'unknown' }];
-  assert.equal(api.derive({ regions: aliases, posts: [post('1', { region: 'a' }), post('2', { region: 'b' }), post('3', { region: 'c' })] }).regionCount, 1);
+  const aliases = [{ id: 'a', countKey: 'jp', counted: true, basis: 'language' }, { id: 'b', countKey: 'jp', counted: true, basis: 'fanbase' }, { id: 'c', counted: true, basis: 'unknown' }, { id: 'd', counted: true, basis: 'monitoring_target' }];
+  assert.equal(api.derive({ regions: aliases, posts: [post('1', { region: 'a' }), post('2', { region: 'b' }), post('3', { region: 'c' }), post('4', { region: 'd' })] }).regionCount, 1);
 });
 test('source groups preserve every original URL once', () => {
   const posts = [post('1'), post('2', { region: 'kr' }), post('3', { region: 'missing' })];
@@ -91,6 +91,9 @@ test('the view renders country groups, filters posts, keeps links and preserves 
   const view = api.mount(doc, win);
   await view.refresh(true);
   assert.equal((element('diffusion-country-list').innerHTML.match(/class="diffusion-post"/g) || []).length, stats.totalPosts);
+  const pending = data.regions.filter(r => r.monitored && !stats.posts.some(p => p.region === r.id));
+  assert.equal(element('diffusion-monitoring').hidden, pending.length === 0);
+  for (const region of pending) assert.ok(element('diffusion-monitoring-regions').innerHTML.includes(region.label));
   assert.equal((element('diffusion-country-list').innerHTML.match(/<details class="diffusion-post-details">/g) || []).length, stats.totalPosts);
   assert.match(element('diffusion-country-list').innerHTML, /<summary class="diffusion-post-summary"><span class="diffusion-post-title">[^<]+<\/span><\/summary><div class="diffusion-post-content">/);
   assert.ok(element('diffusion-country-list').innerHTML.includes('rel="noopener noreferrer"'));
