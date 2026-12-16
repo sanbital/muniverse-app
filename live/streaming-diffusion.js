@@ -67,12 +67,33 @@
       regionCount: counted.size, domesticRegions: domestic,
       foreignRegions: counted.size - domestic, knownViews: knownViews, viewCoverage: covered, reposts: reposts };
   }
+  function publishedOrder(post) {
+    var value = post && post.publishedAt;
+    if (!value) return -Infinity;
+    var stamp = Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(value) ? value + 'T00:00:00+09:00' : value);
+    return Number.isFinite(stamp) ? stamp : -Infinity;
+  }
+  function newestFirst(a, b) {
+    var aTime = publishedOrder(a), bTime = publishedOrder(b);
+    return aTime === bTime ? 0 : bTime > aTime ? 1 : -1;
+  }
   function groupPosts(data, posts) {
-    var groups = (data.regions || []).map(function (region) { return { region: region, posts: posts.filter(function (p) { return p.region === region.id; }) }; });
+    var ordered = posts.slice().sort(newestFirst);
+    var groups = (data.regions || []).map(function (region) { return { region: region, posts: ordered.filter(function (p) { return p.region === region.id; }) }; });
     var known = new Set((data.regions || []).map(function (r) { return r.id; }));
-    var extra = posts.filter(function (p) { return !known.has(p.region); });
+    var extra = ordered.filter(function (p) { return !known.has(p.region); });
     if (extra.length) groups.push({ region: { id: 'unassigned', label: '국가·지역 미상', note: '국가를 확인할 근거가 부족한 글입니다.' }, posts: extra });
-    return groups.filter(function (g) { return g.posts.length; });
+    return groups.filter(function (g) { return g.posts.length; }).sort(function (a, b) { return newestFirst(a.posts[0], b.posts[0]); });
+  }
+  function displayPostTime(value) {
+    if (!value) return '게시일시 미확인';
+    if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return value.replaceAll('-', '.') + ' · 시간 미확인';
+    var stamp = Date.parse(value);
+    if (!Number.isFinite(stamp)) return '게시일시 미확인';
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(stamp);
+    var values = {};
+    parts.forEach(function (part) { values[part.type] = part.value; });
+    return values.year + '.' + values.month + '.' + values.day + ' ' + values.hour + ':' + values.minute + ' KST';
   }
   function displayTime(value) {
     if (!value) return '미확인';
@@ -147,7 +168,8 @@
       var sources = (p.supportingUrls || []).filter(function (s) { return !!safeUrl(s.url); }).map(function (s) { return '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + ' ↗</a>'; }).join('');
       var counts = views === null ? '조회수 미확인' : '조회 ' + number(views) + '회';
       if (repost !== null) counts += ' · 재게시 ' + number(repost) + '회';
-      return '<li class="diffusion-post"><details class="diffusion-post-details"><summary class="diffusion-post-summary"><span class="diffusion-post-title">' + esc(p.title) + '</span></summary><div class="diffusion-post-content"><div class="diffusion-post-badges">' + badge + '</div>' +
+      var published = p.publishedAt ? '<time class="diffusion-post-time" datetime="' + esc(p.publishedAt) + '">' + esc(displayPostTime(p.publishedAt)) + '</time>' : '<span class="diffusion-post-time">게시일시 미확인</span>';
+      return '<li class="diffusion-post"><details class="diffusion-post-details"><summary class="diffusion-post-summary"><span class="diffusion-post-summary-main"><span class="diffusion-post-title">' + esc(p.title) + '</span>' + published + '</span></summary><div class="diffusion-post-content"><div class="diffusion-post-badges">' + badge + '</div>' +
         '<div class="diffusion-post-meta">' + esc(p.platform) + ' · ' + esc(p.language || '언어 미확인') + ' · ' + esc(p.author) + ' · ' + esc(p.publishedAt ? displayTime(p.publishedAt) : '게시일 미확인') + '</div>' +
         '<p>' + esc(p.summary) + '</p><div class="diffusion-post-bottom"><span>' + esc(counts) + (views !== null ? ' <small>(지표 ' + esc(displayTime(p.metricsCheckedAt)) + ' 기준)</small>' : '') + '</span><div><a class="diffusion-open" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><button type="button" class="diffusion-copy" data-copy-url="' + esc(href) + '">링크 복사</button></div></div>' +
         (sources ? '<div class="diffusion-evidence">' + sources + '</div>' : '') + '</div></details></li>';
@@ -159,7 +181,7 @@
         return (!region || p.region === region) && (!query || [p.title, p.summary, p.author, p.platform, p.language].join(' ').toLowerCase().includes(query));
       });
       var groups = groupPosts(dataset, list);
-      $('diffusion-list-summary').textContent = '표시 ' + list.length + '건 · ' + groups.length + '개 국가·지역 묶음 / 전체 스트리밍 자료 ' + stats.totalPosts + '건';
+      $('diffusion-list-summary').textContent = '표시 ' + list.length + '건 · 최신순 · ' + groups.length + '개 국가·지역 묶음 / 전체 스트리밍 자료 ' + stats.totalPosts + '건';
       var selected = (dataset.regions || []).find(function (r) { return r.id === region; });
       var emptyMessage = selected && selected.monitored ? selected.label + '의 Muniverse 스트리밍 공개 원문을 아직 확보하지 못했습니다.' : '조건에 맞는 게시글이 없습니다.';
       $('diffusion-country-list').innerHTML = groups.length ? groups.map(function (g) {
@@ -205,5 +227,5 @@
     refresh(true);
     return { refresh: refresh, activate: function () { refresh(); updateStatus(); } };
   }
-  return { safeUrl: safeUrl, canonicalKey: canonicalKey, metric: metric, eligible: eligible, uniquePosts: uniquePosts, derive: derive, groupPosts: groupPosts, displayTime: displayTime, validData: validData, mount: mount };
+  return { safeUrl: safeUrl, canonicalKey: canonicalKey, metric: metric, eligible: eligible, uniquePosts: uniquePosts, derive: derive, groupPosts: groupPosts, displayTime: displayTime, displayPostTime: displayPostTime, validData: validData, mount: mount };
 }));
