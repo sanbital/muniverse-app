@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T06:09:48.000Z",
+  "updatedAt": "2026-12-16T06:17:26.000Z",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T14:47:59+09:00",
-    "lastSuccessAt": "2026-12-16T14:52:05+09:00",
-    "note": "12/16 추가 조사: 중국어 Muniverse 해외 중계 안내 원문 1건 확보. 공개 게시 위치가 한국이므로 한국 묶음에 넣었고 중국 본토·대만·홍콩·마카오의 확산 확인 건수는 여전히 0건입니다. 일부 SNS·커뮤니티 원문은 로그인·접근 제한으로 확인이 제한됩니다. 조회수는 확인 시점이 다른 공개 표시값의 합계이며 고유 열람자가 아닙니다."
+    "lastAttemptAt": "2026-12-16T15:14:36+09:00",
+    "lastSuccessAt": "2026-12-16T15:17:26+09:00",
+    "note": "15:17 공개 웹색인 점검: Facebook·Instagram·TikTok·Weibo/시나·X·Threads·YouTube·Reddit·더쿠·MLBPARK·인스티즈·여시 공개면·PTT·Dcard·LIHKG, 한/영/일/태/인니/간체·번체 및 중화권 4지역. 신규 적격 Muniverse 스트리밍 원문 0건. 더쿠 투표 글·시나 원문 미검증 추천 문구 제외. Facebook·TikTok·Weibo·인스티즈 및 일부 원문·지표 접근 제한; 플랫폼 내부 전수 검색은 미완료. 조회수 합계는 고유 열람자가 아닙니다."
   },
   "regions": [
     {
@@ -824,6 +824,17 @@
       "viewCoverage": 13,
       "newPosts": 1,
       "newStreamingPosts": 1
+    },
+    {
+      "at": "2026-12-16T15:17:26+09:00",
+      "kind": "research",
+      "totalPosts": 23,
+      "streamingPosts": 23,
+      "regionCount": 6,
+      "knownViews": 21639,
+      "viewCoverage": 13,
+      "newPosts": 0,
+      "newStreamingPosts": 0
     }
   ],
   "methodology": {
