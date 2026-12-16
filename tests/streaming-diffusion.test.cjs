@@ -84,6 +84,8 @@ test('the view renders country groups, filters posts, keeps links and preserves 
   const view = api.mount(doc, win);
   await view.refresh(true);
   assert.equal((element('diffusion-country-list').innerHTML.match(/class="diffusion-post"/g) || []).length, stats.totalPosts);
+  assert.equal((element('diffusion-country-list').innerHTML.match(/<details class="diffusion-post-details">/g) || []).length, stats.totalPosts);
+  assert.match(element('diffusion-country-list').innerHTML, /<summary class="diffusion-post-summary"><span class="diffusion-post-title">[^<]+<\/span><\/summary><div class="diffusion-post-content">/);
   assert.ok(element('diffusion-country-list').innerHTML.includes('rel="noopener noreferrer"'));
   assert.ok(element('diffusion-metrics').innerHTML.includes('첫 집계'));
   element('diffusion-region-filter').value = 'jp';

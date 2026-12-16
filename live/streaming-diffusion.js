@@ -141,10 +141,10 @@
       var sources = (p.supportingUrls || []).filter(function (s) { return !!safeUrl(s.url); }).map(function (s) { return '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + ' ↗</a>'; }).join('');
       var counts = views === null ? '조회수 미확인' : '조회 ' + number(views) + '회';
       if (repost !== null) counts += ' · 재게시 ' + number(repost) + '회';
-      return '<li class="diffusion-post"><div class="diffusion-post-top"><div>' + badge + '<h3><a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(p.title) + ' ↗</a></h3></div></div>' +
+      return '<li class="diffusion-post"><details class="diffusion-post-details"><summary class="diffusion-post-summary"><span class="diffusion-post-title">' + esc(p.title) + '</span></summary><div class="diffusion-post-content"><div class="diffusion-post-badges">' + badge + '</div>' +
         '<div class="diffusion-post-meta">' + esc(p.platform) + ' · ' + esc(p.author) + ' · ' + esc(p.publishedAt ? displayTime(p.publishedAt) : '게시일 미확인') + '</div>' +
         '<p>' + esc(p.summary) + '</p><div class="diffusion-post-bottom"><span>' + esc(counts) + (views !== null ? ' <small>(지표 ' + esc(displayTime(p.metricsCheckedAt)) + ' 기준)</small>' : '') + '</span><div><a class="diffusion-open" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><button type="button" class="diffusion-copy" data-copy-url="' + esc(href) + '">링크 복사</button></div></div>' +
-        (sources ? '<div class="diffusion-evidence">' + sources + '</div>' : '') + '</li>';
+        (sources ? '<div class="diffusion-evidence">' + sources + '</div>' : '') + '</div></details></li>';
     }
     function renderPosts() {
       if (!dataset) return;
