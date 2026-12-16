@@ -115,9 +115,10 @@
       .sale-status { display: inline-block; margin-top: 7px; }
     }
   </style>
+  <link rel="stylesheet" href="./streaming-diffusion.css">
 </head>
 <body>
-  <header><div><b>MUNIVERSE</b><h1>실시간 운영 현황</h1><small>대시보드 캡처 · 진행 중 투표 · 판매 중 상품</small></div><small>운영 현황</small></header>
+  <header><div><b>MUNIVERSE</b><h1>실시간 운영 현황</h1><small>대시보드 · 투표 · 판매 · 스트리밍권 확산</small></div><small>운영 현황</small></header>
   <main>
     <div class="top"><div class="status" role="status" aria-live="polite"><i id="dot" class="dot"></i><span id="status">데이터를 불러오는 중</span></div><button id="refresh" class="refresh" type="button">지금 새로고침</button></div>
     <div id="source-times" class="source-times" aria-label="항목별 실제 수집 시각"></div>
@@ -125,6 +126,7 @@
       <button id="tab-dashboard" role="tab" aria-controls="dashboard" aria-selected="true" data-tab="dashboard" class="on" type="button">대시보드</button>
       <button id="tab-votes" role="tab" aria-controls="votes" aria-selected="false" data-tab="votes" type="button">투표</button>
       <button id="tab-sales" role="tab" aria-controls="sales" aria-selected="false" data-tab="sales" type="button">판매</button>
+      <button id="tab-streaming" role="tab" aria-controls="streaming" aria-selected="false" data-tab="streaming" type="button">스트리밍권 확산 현황</button>
     </nav>
     <section id="dashboard" class="on" role="tabpanel" aria-labelledby="tab-dashboard">
       <div id="metrics" class="metrics"></div>
@@ -147,6 +149,15 @@
         <div id="sale-cards" class="sale-cards"></div>
       </div>
     </section>
+    <section id="streaming" role="tabpanel" aria-labelledby="tab-streaming">
+      <div class="diffusion-heading"><div><div class="diffusion-kicker">2026 MBC 가요대제전</div><h2>스트리밍권 확산 현황</h2><p id="diffusion-updated" class="muted">조사 자료를 불러오는 중</p></div><span class="diffusion-cadence">매시간 조사 · 갱신</span></div>
+      <div id="diffusion-metrics" class="metrics" aria-label="스트리밍권 확산 대시보드"></div>
+      <p class="diffusion-method">국가·지역은 계정 소개·게시 언어·공개 게시 위치 기준이며 실제 국적·거주국과 다를 수 있습니다. 국가 미상과 현지화 기사는 지역 수에 포함하지 않습니다. 조회수는 확인한 글의 표시값 합계로, 중복 이용자를 포함하며 실제 구매 전환이나 고유 도달 인원이 아닙니다.</p>
+      <div class="card"><h2>국가·지역별 바로 보기</h2><div id="diffusion-region-jumps" class="diffusion-jumps"></div><p id="diffusion-health" class="diffusion-health"></p></div>
+      <div class="card"><div class="controls diffusion-filters"><select id="diffusion-region-filter" aria-label="확산 국가·지역 선택"><option value="">모든 국가·지역</option></select><select id="diffusion-scope-filter" aria-label="게시글 구분"><option value="">모든 게시글</option><option value="streaming">스트리밍 언급</option><option value="lineup">출연진 소식만</option></select><input id="diffusion-search" type="search" aria-label="확산 게시글 검색" placeholder="아티스트·커뮤니티·내용 검색"></div></div>
+      <p id="diffusion-list-summary" class="muted diffusion-list-summary" aria-live="polite"></p>
+      <div id="diffusion-country-list"><div class="empty">국가·지역별 자료를 불러오는 중입니다.</div></div>
+    </section>
   </main>
   <script>
     var state = null;
@@ -163,6 +174,7 @@
       return Date.parse(/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(value) ? value.replace(' ', 'T') + '+09:00' : value);
     }
     function sourceStatus() {
+      if (location.hash.slice(1) === 'streaming') return;
       if (!state) return;
       var sources = [['대시보드', state.capturedAt], ['투표', state.voteCheckedAt], ['판매', state.salesCheckedAt]];
       var stale = sources.filter(function(s) { return !Number.isFinite(parsedTime(s[1])) || Date.now() - parsedTime(s[1]) > 120000; });
@@ -173,9 +185,12 @@
       status(stale.length ? stale.map(function(s) { return s[0]; }).join('·') + ' 수집 지연' : '1분 자동 갱신 중', stale.length ? 'bad' : 'ok');
     }
     function activateTab(id) {
-      if (!['dashboard', 'votes', 'sales'].includes(id)) id = 'dashboard';
+      if (!['dashboard', 'votes', 'sales', 'streaming'].includes(id)) id = 'dashboard';
       document.querySelectorAll('nav button').forEach(function(b) { var on = b.dataset.tab === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', String(on)); });
       document.querySelectorAll('main section').forEach(function(s) { s.classList.toggle('on', s.id === id); });
+      document.getElementById('source-times').hidden = id === 'streaming';
+      if (id === 'streaming' && window.streamingDiffusionView) window.streamingDiffusionView.activate();
+      else if (id !== 'streaming' && state) sourceStatus();
     }
     document.querySelectorAll('nav button').forEach(function(b) { b.onclick = function() { location.hash = b.dataset.tab; activateTab(b.dataset.tab); }; });
     window.addEventListener('hashchange', function() { activateTab(location.hash.slice(1)); });
@@ -227,6 +242,7 @@
       }).join('') : '<div class="empty">표시할 검증된 판매 데이터가 없습니다.</div>';
     }
     async function refresh() {
+      if (location.hash.slice(1) === 'streaming' && window.streamingDiffusionView) { window.streamingDiffusionView.refresh(); return; }
       if (refreshing) return;
       refreshing = true;
       var button = document.getElementById('refresh');
@@ -239,10 +255,10 @@
         lastFetchAt = Date.now();
         dashboard(); votes(); sales();
         sourceStatus();
-      } catch (e) { status('조회 실패 · 잠시 후 다시 시도합니다', 'bad'); }
+      } catch (e) { if (location.hash.slice(1) !== 'streaming') status('조회 실패 · 잠시 후 다시 시도합니다', 'bad'); }
       finally { refreshing = false; button.disabled = false; button.textContent = '지금 새로고침'; }
     }
-    document.getElementById('refresh').onclick = refresh;
+    document.getElementById('refresh').onclick = function () { if (location.hash.slice(1) === 'streaming' && window.streamingDiffusionView) window.streamingDiffusionView.refresh(true); else refresh(); };
     ['category', 'vote-search', 'sale-search', 'sale-sort'].forEach(function(id) {
       document.getElementById(id).addEventListener(id === 'category' || id === 'sale-sort' ? 'change' : 'input', function() { if (state) (id === 'category' || id === 'vote-search' ? votes : sales)(); });
     });
@@ -252,6 +268,6 @@
     document.addEventListener('visibilitychange', function() { if (!document.hidden && Date.now() - lastFetchAt > 10000) refresh(); });
     window.addEventListener('online', refresh);
   </script>
+  <script src="./streaming-diffusion.js"></script>
 </body>
 </html>
-
