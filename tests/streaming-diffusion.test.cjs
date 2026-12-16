@@ -59,6 +59,15 @@ test('published data meets the public-data contract and history matches derived 
   assert.match(thaiReply.url, /2132327081396826623/);
   assert.equal(thaiReply.metrics.views, null);
   assert.ok(!data.posts.some(p => p.id === 'E05'));
+  const chinesePost = data.posts.find(p => p.id === 'sina:5371239818068417');
+  assert.equal(chinesePost.region, 'kr');
+  assert.equal(chinesePost.language, '중국어 간체');
+  for (const id of ['cn', 'tw', 'hk', 'mo']) {
+    const region = data.regions.find(r => r.id === id);
+    assert.equal(region.monitored, true);
+    assert.equal(region.counted, false);
+    assert.ok(!data.posts.some(p => p.region === id));
+  }
   for (const p of data.posts) {
     assert.equal(p.scope, 'streaming', p.id + ' is outside the Muniverse streaming scope');
     assert.ok(registry.has(p.region), p.id + ' region missing');
@@ -93,7 +102,10 @@ test('the view renders country groups, filters posts, keeps links and preserves 
   assert.equal((element('diffusion-country-list').innerHTML.match(/class="diffusion-post"/g) || []).length, stats.totalPosts);
   const pending = data.regions.filter(r => r.monitored && !stats.posts.some(p => p.region === r.id));
   assert.equal(element('diffusion-monitoring').hidden, pending.length === 0);
-  for (const region of pending) assert.ok(element('diffusion-monitoring-regions').innerHTML.includes(region.label));
+  for (const region of pending) {
+    assert.ok(element('diffusion-monitoring-regions').innerHTML.includes(region.label));
+    assert.ok(element('diffusion-region-filter').innerHTML.includes(region.label + ' (0 · 수집 중)'));
+  }
   assert.equal((element('diffusion-country-list').innerHTML.match(/<details class="diffusion-post-details">/g) || []).length, stats.totalPosts);
   assert.match(element('diffusion-country-list').innerHTML, /<summary class="diffusion-post-summary"><span class="diffusion-post-title">[^<]+<\/span><\/summary><div class="diffusion-post-content">/);
   assert.ok(element('diffusion-country-list').innerHTML.includes('rel="noopener noreferrer"'));
@@ -101,6 +113,9 @@ test('the view renders country groups, filters posts, keeps links and preserves 
   element('diffusion-region-filter').value = 'jp';
   element('diffusion-region-filter').listeners.change();
   assert.equal((element('diffusion-country-list').innerHTML.match(/class="diffusion-post"/g) || []).length, stats.posts.filter(p => p.region === 'jp').length);
+  element('diffusion-region-filter').value = 'cn';
+  element('diffusion-region-filter').listeners.change();
+  assert.match(element('diffusion-country-list').innerHTML, /중국 본토의 Muniverse 스트리밍 공개 원문을 아직 확보하지 못했습니다/);
   element('diffusion-region-filter').value = '';
   element('diffusion-search').value = 'KiiiKiii 포토카드 구매 글';
   element('diffusion-search').listeners.input();

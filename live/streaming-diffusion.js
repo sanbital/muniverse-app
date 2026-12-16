@@ -125,11 +125,11 @@
       $('diffusion-updated').textContent = last ? '최근 조사 ' + displayTime(last) + ' KST · 자료 반영 ' + displayTime(dataset.updatedAt) + ' KST' : '기존 조사 ' + esc(dataset.researchDate || '') + ' 기준 · 정기 조사 대기';
       $('diffusion-health').textContent = dataset.collection && dataset.collection.note || '';
       var current = $('diffusion-region-filter').value;
-      $('diffusion-region-filter').innerHTML = '<option value="">모든 국가·지역</option>' + groupPosts(dataset, stats.posts).map(function (g) { return '<option value="' + esc(g.region.id) + '">' + esc(g.region.label) + ' (' + g.posts.length + ')</option>'; }).join('');
-      $('diffusion-region-filter').value = current;
-      $('diffusion-region-jumps').innerHTML = groupPosts(dataset, stats.posts).map(function (g) { return '<button type="button" data-diffusion-jump="' + esc(g.region.id) + '">' + esc(g.region.label) + ' <b>' + g.posts.length + '</b></button>'; }).join('');
       var activeRegions = new Set(stats.posts.map(function (p) { return p.region; }));
       var pendingRegions = (dataset.regions || []).filter(function (r) { return r.monitored === true && !activeRegions.has(r.id); });
+      $('diffusion-region-filter').innerHTML = '<option value="">모든 국가·지역</option>' + groupPosts(dataset, stats.posts).map(function (g) { return '<option value="' + esc(g.region.id) + '">' + esc(g.region.label) + ' (' + g.posts.length + ')</option>'; }).join('') + pendingRegions.map(function (r) { return '<option value="' + esc(r.id) + '">' + esc(r.label) + ' (0 · 수집 중)</option>'; }).join('');
+      $('diffusion-region-filter').value = current;
+      $('diffusion-region-jumps').innerHTML = groupPosts(dataset, stats.posts).map(function (g) { return '<button type="button" data-diffusion-jump="' + esc(g.region.id) + '">' + esc(g.region.label) + ' <b>' + g.posts.length + '</b></button>'; }).join('');
       $('diffusion-monitoring').hidden = pendingRegions.length === 0;
       $('diffusion-monitoring-regions').innerHTML = pendingRegions.map(function (r) { return '<span class="diffusion-monitoring-region">' + esc(r.label) + ' <b>0건</b></span>'; }).join('');
       renderPosts();
@@ -144,7 +144,7 @@
       var counts = views === null ? '조회수 미확인' : '조회 ' + number(views) + '회';
       if (repost !== null) counts += ' · 재게시 ' + number(repost) + '회';
       return '<li class="diffusion-post"><details class="diffusion-post-details"><summary class="diffusion-post-summary"><span class="diffusion-post-title">' + esc(p.title) + '</span></summary><div class="diffusion-post-content"><div class="diffusion-post-badges">' + badge + '</div>' +
-        '<div class="diffusion-post-meta">' + esc(p.platform) + ' · ' + esc(p.author) + ' · ' + esc(p.publishedAt ? displayTime(p.publishedAt) : '게시일 미확인') + '</div>' +
+        '<div class="diffusion-post-meta">' + esc(p.platform) + ' · ' + esc(p.language || '언어 미확인') + ' · ' + esc(p.author) + ' · ' + esc(p.publishedAt ? displayTime(p.publishedAt) : '게시일 미확인') + '</div>' +
         '<p>' + esc(p.summary) + '</p><div class="diffusion-post-bottom"><span>' + esc(counts) + (views !== null ? ' <small>(지표 ' + esc(displayTime(p.metricsCheckedAt)) + ' 기준)</small>' : '') + '</span><div><a class="diffusion-open" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><button type="button" class="diffusion-copy" data-copy-url="' + esc(href) + '">링크 복사</button></div></div>' +
         (sources ? '<div class="diffusion-evidence">' + sources + '</div>' : '') + '</div></details></li>';
     }
@@ -156,9 +156,11 @@
       });
       var groups = groupPosts(dataset, list);
       $('diffusion-list-summary').textContent = '표시 ' + list.length + '건 · ' + groups.length + '개 국가·지역 묶음 / 전체 스트리밍 자료 ' + stats.totalPosts + '건';
+      var selected = (dataset.regions || []).find(function (r) { return r.id === region; });
+      var emptyMessage = selected && selected.monitored ? selected.label + '의 Muniverse 스트리밍 공개 원문을 아직 확보하지 못했습니다.' : '조건에 맞는 게시글이 없습니다.';
       $('diffusion-country-list').innerHTML = groups.length ? groups.map(function (g) {
         return '<article class="card diffusion-country" id="diffusion-region-' + slug(g.region.id) + '"><div class="diffusion-country-head"><h2>' + esc(g.region.label) + '</h2><b>' + g.posts.length + '건</b></div><p class="muted">' + esc(g.region.note || '') + '</p><ol class="diffusion-posts">' + g.posts.map(postHtml).join('') + '</ol></article>';
-      }).join('') : '<div class="empty">조건에 맞는 게시글이 없습니다.</div>';
+      }).join('') : '<div class="empty">' + esc(emptyMessage) + '</div>';
     }
     async function refresh(force) {
       if (loading) return loading;

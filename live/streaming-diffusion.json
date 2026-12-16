@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T05:48:48.153Z",
+  "updatedAt": "2026-12-16T05:52:05.000Z",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 30,
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T14:22:34+09:00",
-    "lastSuccessAt": "2026-12-16T14:30:25+09:00",
-    "note": "12/16 공개 원문 조사: 신규 스트리밍 글 4건, 새 확산 지역 0. X·PTT 일부 원문과 지표 재확인에 제한이 있습니다. 조회수는 확인 시점이 다른 공개 표시값의 합계이며 고유 열람자가 아닙니다."
+    "lastAttemptAt": "2026-12-16T14:47:59+09:00",
+    "lastSuccessAt": "2026-12-16T14:52:05+09:00",
+    "note": "12/16 추가 조사: 중국어 Muniverse 해외 중계 안내 원문 1건 확보. 공개 게시 위치가 한국이므로 한국 묶음에 넣었고 중국 본토·대만·홍콩·마카오의 확산 확인 건수는 여전히 0건입니다. 일부 SNS·커뮤니티 원문은 로그인·접근 제한으로 확인이 제한됩니다. 조회수는 확인 시점이 다른 공개 표시값의 합계이며 고유 열람자가 아닙니다."
   },
   "regions": [
     {
@@ -19,7 +19,7 @@
       "basis": "community",
       "counted": true,
       "domestic": true,
-      "note": "국내 커뮤니티 기준. 개별 작성자의 국적은 미확인입니다."
+      "note": "국내 커뮤니티 또는 공개 게시 위치가 한국인 글 기준. 개별 작성자의 국적은 미확인입니다."
     },
     {
       "id": "jp",
@@ -144,6 +144,33 @@
     }
   ],
   "posts": [
+    {
+      "id": "sina:5371239818068417",
+      "eventYear": 2026,
+      "region": "kr",
+      "title": "중국어 일정표의 Muniverse 해외 중계 안내",
+      "summary": "TUIDE 12월 일정표에서 12월 31일 MBC 가요대제전의 해외 생중계 경로를 MBC Muniverse로 명시합니다. 원문에 표시된 게시 위치는 한국입니다. 시청권 가격·특전·구매 링크는 없습니다.",
+      "author": "asifthestarshadaligned",
+      "platform": "웨이보·시나 공개 원문",
+      "language": "중국어 간체",
+      "url": "https://www.sina.cn/news/detail/5371239818068417.html",
+      "conversationKey": null,
+      "publishedAt": "2026-12-01T09:00:00+08:00",
+      "publishedLabel": "2026-12-01 09:00 중국 표준시",
+      "scope": "streaming",
+      "kind": "fan_post",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 지표 미표시",
+      "note": "시나 공개 원문에는 게시 위치가 한국으로 표시됩니다. 작성자 국적·실제 독자 지역은 확인되지 않습니다. 중국 본토 확산으로 배정하지 않습니다.",
+      "supportingUrls": []
+    },
     {
       "id": "E08",
       "eventYear": 2026,
@@ -785,6 +812,17 @@
       "knownViews": 21639,
       "viewCoverage": 13,
       "newPosts": 0
+    },
+    {
+      "at": "2026-12-16T14:52:05+09:00",
+      "kind": "research",
+      "totalPosts": 23,
+      "streamingPosts": 23,
+      "regionCount": 6,
+      "knownViews": 21639,
+      "viewCoverage": 13,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
