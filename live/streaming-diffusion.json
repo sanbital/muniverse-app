@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T19:51:16.000+09:00",
+  "updatedAt": "2026-12-16T19:56:07.000+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T19:49:10.880+09:00",
-    "lastSuccessAt": "2026-12-16T19:51:16.000+09:00",
-    "note": "19:49~19:51 KST 공개 조사: 한국 커뮤니티(DC·더쿠·인스티즈·MLBPARK·여성시대 공개 부분·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브), X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·Dcard·PTT·팬사이트·현지 매체 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의, 중국 본토·대만·홍콩·마카오 및 필리핀·말레이시아·싱가포르·중남미 별도 검색. 중국 플랫폼 공개 검색 URL 직접 시도: Weibo 도구 접근 오류/웹 robots 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 도구 접근 오류/도메인 검색 적격 원문 0. Facebook·TikTok·네이버 카페/블로그·인스티즈 robots/로그인 제약, 비공개 글·SNS 댓글 전수 확인 불가. 더쿠 밤비의 공식 링크만 있는 동일 공지 재게시 제외. 이것도봐주마 원문 재표시 조회 86은 직전 실측 100보다 낮아 이전 수치·시점 보존. 행사 소개·투표·2025 상품 제외. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-16T19:54:10.900+09:00",
+    "lastSuccessAt": "2026-12-16T19:56:07.000+09:00",
+    "note": "19:54~19:56 KST 공개 조사: DC 색인·더쿠·인스티즈·MLBPARK·여성시대 공개 부분·네이버/다음 공개 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각, 필리핀·말레이시아·싱가포르·중남미도 별도 검색. Weibo 공개 검색 직접 URL 도구 오류/도메인 검색 robots 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 직접 URL 도구 오류/도메인 검색 적격 원문 0. Facebook·TikTok·네이버 카페/블로그·인스티즈 robots 또는 로그인 제약, 비공개 글·SNS 댓글 전수 확인 불가. 세리에매니아 원문 조회 202 재확인(변동 없음). 행사 소개·투표·2025 상품·공식 글 단순 공유 제외. 신규 적격 글 0건."
   },
   "regions": [
     {
@@ -1710,6 +1710,17 @@
     },
     {
       "at": "2026-12-16T19:51:16.000+09:00",
+      "kind": "research",
+      "totalPosts": 33,
+      "streamingPosts": 33,
+      "regionCount": 6,
+      "knownViews": 24145,
+      "viewCoverage": 20,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T19:56:07.000+09:00",
       "kind": "research",
       "totalPosts": 33,
       "streamingPosts": 33,
