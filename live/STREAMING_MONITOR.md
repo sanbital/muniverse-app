@@ -41,4 +41,4 @@ Posts: unique stable `id`, `eventYear`, `region`, `title`, `summary`, `author`, 
 6. Update only the JSON through the GitHub connector using its fresh blob SHA and a descriptive commit message. If the SHA conflicts, reread and merge the evidence into the new version. Never force a branch or overwrite unrelated edits.
 7. Read back the saved JSON, verify the commit and derived counts. Do not report a successful refresh if publishing failed. The browser reloads the JSON independently of the voting/sales server.
 
-The initial history entry is an import of earlier research, not a new scheduled research run. Its `lastSuccessAt` is deliberately empty. The 30-minute monitor must replace that pending state only after performing research.
+The initial history entry is an import of earlier research, not a new scheduled research run. Its `lastSuccessAt` is deliberately empty. The 5-minute monitor must replace that pending state only after performing research.
