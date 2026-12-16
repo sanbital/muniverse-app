@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T14:00:42+09:00",
+  "updatedAt": "2026-12-16T14:30:25+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 60,
-    "status": "seeded",
-    "lastAttemptAt": null,
-    "lastSuccessAt": null,
-    "note": "기존 조사 자료 20건을 반영했습니다. 정기 조사에서는 신규 글과 확인 가능한 반응 수치를 갱신합니다."
+    "status": "partial",
+    "lastAttemptAt": "2026-12-16T14:22:34+09:00",
+    "lastSuccessAt": "2026-12-16T14:30:25+09:00",
+    "note": "한·영·일·간체·번체·태국어·인니어 및 이탈리아어·프랑스어·스페인어·포르투갈어 검색. 신규 자료 5건(스트리밍 4·일정만 1), 새 확산 지역 0. 중국 본토·대만·홍콩·필리핀·말레이시아·싱가포르의 신규 스트리밍 원문은 미확보. X 원문·지표 재조회 및 PTT 원문 접근 제한, Dcard 일부 답글 미노출. 미러·자동 번역·검색 색인만의 자료는 신규 근거에서 제외. 기존 X 수치는 원래 시점 유지. 조회수 합계는 확인 시점이 다른 표시값의 합이며 고유 도달 인원이 아닙니다."
   },
   "regions": [
     {
@@ -74,6 +74,15 @@
       "counted": false,
       "domestic": false,
       "note": "공개 게시 위치 광둥·허난 확인. 현재 자료는 출연진 소식만 포함합니다."
+    },
+    {
+      "id": "tw",
+      "label": "대만 커뮤니티",
+      "language": "중국어 번체",
+      "basis": "community",
+      "counted": false,
+      "domestic": false,
+      "note": "대만 커뮤니티 Dcard의 일정 게시글 기준. 작성자의 국적·거주국은 미확인. 현재 확인 자료에는 Muniverse 스트리밍 언급이 없어 확산 지역 수에서 제외합니다."
     },
     {
       "id": "br",
@@ -245,7 +254,7 @@
       },
       "metricsCheckedAt": "2026-12-16",
       "metricCheckLabel": "2026-12-16 원문 확인 시",
-      "note": "본문은 스트리밍권 판매글이 아님. 본문 조회수를 Muniverse 구매정보 노출수로 계산하지 않음",
+      "note": "본문은 스트리밍권 판매글이 아님. 본문 조회수를 Muniverse 구매정보 노출수로 계산하지 않음 / 2026-12-16 이번 조사에서 X 원문·실시간 반응 수치 재조회 제한. 이전 지표와 확인 시점 유지.",
       "supportingUrls": [
         {
           "label": "시청 경로 질문",
@@ -281,7 +290,7 @@
       },
       "metricsCheckedAt": "2026-12-16T09:40:00+09:00",
       "metricCheckLabel": "2026-12-16 약09:40 KST",
-      "note": "팬베이스 표방 국가. 구매 링크·가격·특전 없음",
+      "note": "팬베이스 표방 국가. 구매 링크·가격·특전 없음 / 2026-12-16 이번 조사에서 X 원문·실시간 반응 수치 재조회 제한. 이전 지표와 확인 시점 유지.",
       "supportingUrls": []
     },
     {
@@ -362,7 +371,7 @@
       },
       "metricsCheckedAt": "2026-12-16T09:40:00+09:00",
       "metricCheckLabel": "2026-12-16 약09:40 KST",
-      "note": "가격·특전·구매 후기 확산 증거와 구분",
+      "note": "가격·특전·구매 후기 확산 증거와 구분 / 2026-12-16 이번 조사에서 X 원문·실시간 반응 수치 재조회 제한. 이전 지표와 확인 시점 유지.",
       "supportingUrls": []
     },
     {
@@ -545,12 +554,12 @@
       "verification": "original",
       "sentiment": "purchase",
       "metrics": {
-        "views": 139,
+        "views": 143,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-15",
-      "metricCheckLabel": "2026-12-15 밤 확인",
+      "metricsCheckedAt": "2026-12-16T14:27:39+09:00",
+      "metricCheckLabel": "브라우저 공개 원문 표시값 재확인",
       "note": "댓글3. 결제 영수증 검증 아님. 최신 조회수 아님",
       "supportingUrls": []
     },
@@ -572,12 +581,12 @@
       "verification": "original",
       "sentiment": "purchase",
       "metrics": {
-        "views": 64,
+        "views": 74,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-15",
-      "metricCheckLabel": "기존 조사 원문 확인 시",
+      "metricsCheckedAt": "2026-12-16T14:27:46+09:00",
+      "metricCheckLabel": "브라우저 공개 원문 표시값 재확인",
       "note": "최신 조회수 아님. 외국인 구매 증거로 사용 금지",
       "supportingUrls": []
     },
@@ -586,7 +595,7 @@
       "eventYear": 2026,
       "region": "kr",
       "title": "PLAVE 팬 게시판의 판매 정보 공유",
-      "summary": "스트리밍 티켓 판매·포토카드·25,000원 안내",
+      "summary": "25,000원 스트리밍권·포토카드 판매 공유. 댓글에 작년 특전을 떠올린 구매 반응, 아티스트 지정·리워드 선택 질문, 서버 접속과 과거 끊김에 대한 우려가 함께 있습니다.",
       "author": "익명",
       "platform": "더쿠 PLAVE",
       "language": "한국어",
@@ -599,13 +608,13 @@
       "verification": "original",
       "sentiment": "info",
       "metrics": {
-        "views": 735,
+        "views": 740,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-15",
-      "metricCheckLabel": "2026-12-15 밤 확인",
-      "note": "댓글11개 존재만 확인. 댓글을 긍정·부정으로 분류하지 않음",
+      "metricsCheckedAt": "2026-12-16T14:27:57+09:00",
+      "metricCheckLabel": "브라우저 공개 원문 표시값 재확인",
+      "note": "본문과 댓글 11개를 브라우저에서 확인. 과거 끊김을 회상하는 댓글은 2026 행사 시청 후기가 아닙니다. 댓글과 답글은 이 대화 1건에 포함하며 별도 글로 세지 않습니다.",
       "supportingUrls": []
     },
     {
@@ -661,6 +670,151 @@
       "metricCheckLabel": "2026-12-16 웹 원문 확인",
       "note": "현재 본문에 판매 정보 없음. 검색 색인의 HIMEKI 관련 추천글과 원글 구분",
       "supportingUrls": []
+    },
+    {
+      "eventYear": 2026,
+      "region": "kr",
+      "language": "한국어",
+      "conversationKey": "dc:rescene1:1169104",
+      "scope": "streaming",
+      "kind": "community_post",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": 460,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": "2026-12-16",
+      "metricCheckLabel": "12/16 브라우저 공개 원문 표시값",
+      "note": "제목·공식 판매 공지 링크·댓글 11개 확인. 댓글의 미공개 포카 표현은 팬의 해석이며 공식 상품 사양으로 확정하지 않습니다. 추천 5는 좋아요 지표로 전환하지 않았습니다.",
+      "supportingUrls": [
+        {
+          "label": "본문에 공유된 공식 판매 공지",
+          "url": "https://x.com/muniverse_io/status/2132348747556475300"
+        }
+      ],
+      "id": "dc:rescene1:1169104",
+      "title": "리센느 팬 게시판의 스트리밍권 판매 공유와 특전 반응",
+      "summary": "Muniverse 공식 판매 공지를 공유한 글. 댓글에서는 TV로 볼 수 있는 방송을 유료로 파는 이유와 25,000원 포토카드 구성에 질문이 나왔습니다. 특전 구성이 구매를 유도한다는 반응과 아티스트에게 도움이 되는지에 대한 의문이 함께 있습니다.",
+      "author": "필승얼굴리브",
+      "platform": "DC 리센느",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=rescene1&no=1169104&page=1",
+      "publishedAt": "2026-12-14T14:49:12+09:00",
+      "publishedLabel": "2026-12-14 14:49:12 KST"
+    },
+    {
+      "eventYear": 2026,
+      "region": "kr",
+      "language": "한국어",
+      "conversationKey": "dc:rescene1:1169512",
+      "scope": "streaming",
+      "kind": "community_post",
+      "verification": "original",
+      "sentiment": "question",
+      "metrics": {
+        "views": 286,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": "2026-12-16",
+      "metricCheckLabel": "12/16 브라우저 공개 원문 표시값",
+      "note": "본문과 댓글 14개 확인. 2.8만원은 댓글 작성자의 설명이며 모든 배송지의 확정 결제 금액으로 해석하지 않습니다. 구매 의향과 구매 완료는 구분합니다.",
+      "supportingUrls": [],
+      "id": "dc:rescene1:1169512",
+      "title": "리센느 추가 포토카드 수량·배송비·랜덤 구성 질문",
+      "summary": "선택 아티스트 카드와 리센느 추가 카드가 합계 2장인지 묻는 글. 실제 댓글에서 Muniverse 라이브티켓을 명시하며 단체 카드와 랜덤 멤버 카드를 구분합니다. 배송비 포함 2.8만원이라는 댓글과 구성이 확인되자 사고 싶다는 반응이 있습니다.",
+      "author": "큣걸미나미",
+      "platform": "DC 리센느",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=rescene1&no=1169512&page=1",
+      "publishedAt": "2026-12-14T15:35:06+09:00",
+      "publishedLabel": "2026-12-14 15:35:06 KST"
+    },
+    {
+      "eventYear": 2026,
+      "region": "kr",
+      "language": "한국어",
+      "conversationKey": "serieamania:freetalk:22945725",
+      "scope": "streaming",
+      "kind": "community_post",
+      "verification": "original",
+      "sentiment": "question",
+      "metrics": {
+        "views": 197,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": "2026-12-16T14:28:31+09:00",
+      "metricCheckLabel": "브라우저 공개 원문 표시값",
+      "note": "본문과 댓글을 직접 확인. 같은 작성자의 구매 고민 답글까지 한 대화로 집계. 한국어 커뮤니티 기준이며 이탈리아 축구 사이트라는 이유로 이탈리아 확산에 배정하지 않습니다.",
+      "supportingUrls": [
+        {
+          "label": "본문에 공유된 공식 판매 공지",
+          "url": "https://x.com/muniverse_io/status/2132348747556475300"
+        }
+      ],
+      "id": "serieamania:freetalk:22945725",
+      "title": "단체 포토카드 구성 때문에 구매를 재고하는 반응",
+      "summary": "가요대제전 스트리밍권과 선택 아티스트 카드·리센느 랜덤 카드를 소개한 글. 구매를 고려하던 작성자는 멤버별 여러 장이 아니라 단체 카드 1장으로 이해한 뒤 고민이 필요하다고 했습니다. 댓글에서도 특전 수량이 구매 판단 기준으로 나타납니다.",
+      "author": "ONLY대경은",
+      "platform": "세리에매니아",
+      "url": "https://serieamania.com/g2/bbs/board.php?bo_table=freetalk&wr_id=22945725",
+      "publishedAt": "2026-12-15T02:04:48+09:00",
+      "publishedLabel": "2026-12-15 02:04:48 KST"
+    },
+    {
+      "eventYear": 2026,
+      "region": "unknown",
+      "language": "영어",
+      "conversationKey": null,
+      "scope": "streaming",
+      "kind": "media_article",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "반응 수치 미확인",
+      "note": "공개 원문 본문 확인. 안내에 특전·참여 방법 추후 발표라는 오래된 정보가 남아 있습니다. 영어·미국 시간표만으로 미국 또는 영국 확산에 배정하지 않습니다. 조회수 미표시.",
+      "supportingUrls": [],
+      "id": "k24n:kpop-year-end-music-shows-2026",
+      "title": "영어 연말 음악방송 가이드의 Muniverse 스트리밍 안내",
+      "summary": "2026년 3사 연말 음악방송을 비교하며 MBC 가요대제전의 글로벌 라이브 플랫폼을 Muniverse로 안내합니다. 판매 가격·포토카드·직접 구매 링크까지 전달되지는 않았고 팬의 구매 후기도 아닙니다.",
+      "author": "K24N Editorial",
+      "platform": "K24N",
+      "url": "https://k24n.com/blog/kpop-year-end-music-shows-2026",
+      "publishedAt": "2026-12-15",
+      "publishedLabel": "2026-12-15 · 게시 시각 미표시"
+    },
+    {
+      "eventYear": 2026,
+      "region": "tw",
+      "language": "중국어 번체",
+      "conversationKey": "dcard:262526613",
+      "scope": "lineup",
+      "kind": "lineup",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "반응 수치 미확인",
+      "note": "원문 본문과 노출된 댓글 확인. 일부 답글은 펼치기 제한. 국가 구분은 대만 커뮤니티 기준이며 작성자 국적·거주지는 미확인. 스트리밍 글·조회수·확산 지역 수에서 제외. 검색 캐시의 반응 수치는 metrics에 입력하지 않았습니다.",
+      "supportingUrls": [],
+      "id": "dcard:262526613",
+      "title": "IVE 12월 일정에 가요대제전 추가 · 스트리밍 언급 없음",
+      "summary": "대만 커뮤니티 Dcard의 IVE 12월 일정에 12월 31일 MBC 가요대제전과 대만 시간을 안내합니다. 확인한 본문과 공개 댓글에는 Muniverse 스트리밍권 정보가 없어 출연 일정 자료로만 구분합니다.",
+      "author": "志垣泥的貓奴",
+      "platform": "Dcard IVE",
+      "url": "https://www.dcard.tw/f/ive/p/262526613",
+      "publishedAt": null,
+      "publishedLabel": "게시 시각 미확인 · 확인 가능한 댓글 12/1~12/14"
     }
   ],
   "history": [
@@ -673,6 +827,16 @@
       "knownViews": 28748,
       "viewCoverage": 11,
       "newPosts": 0
+    },
+    {
+      "at": "2026-12-16T14:30:25+09:00",
+      "kind": "research",
+      "totalPosts": 25,
+      "streamingPosts": 22,
+      "regionCount": 6,
+      "knownViews": 29710,
+      "viewCoverage": 14,
+      "newPosts": 5
     }
   ],
   "methodology": {
