@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-17T05:04:59.000+09:00",
+  "updatedAt": "2026-12-17T05:11:10.000+09:00",
   "researchDate": "2026-12-17",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-17T05:04:19.419+09:00",
-    "lastSuccessAt": "2026-12-17T05:04:59.000+09:00",
-    "note": "05:04 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색 11종(Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ)은 도구 접근 오류, 각 도메인별 웹 검색에서도 적격 신규 원문 확인 불가. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 752, 세리에매니아 205, DC 하츠투하츠 게시판 18, 이것도봐주마 115 조회수 재확인(변경 없음); X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. 투표·방청권 추첨·행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-17T05:09:19.198+09:00",
+    "lastSuccessAt": "2026-12-17T05:11:10.000+09:00",
+    "note": "05:09~05:11 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색 11종(Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ)은 도구 접근 오류, 각 도메인별 웹 검색에서도 적격 신규 원문 확인 불가. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 752, 세리에매니아 205, DC 하츠투하츠 게시판 18, 이것도봐주마 115 조회수 재확인(변경 없음); X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. 투표·방청권 추첨·행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 신규 적격 글 1건: Re:Mining 팬 운영 일정표의 Muniverse 스트리밍 티켓·특전 안내(국가 미상·한국어권)."
   },
   "regions": [
     {
@@ -1101,19 +1101,41 @@
         "likes": null
       },
       "note": "한국어 팬 커뮤니티 게시 위치 기준으로 분류하며 작성자 국적은 미확인. 판매 공지를 인용했지만 해당 팬덤의 포토카드 특전 제외와 시청권 조건을 자체 정리한 별도 게시글. 구매 의향이나 구매 자가 보고는 아님."
+    },
+    {
+      "id": "remine:schedule:2026-mbc-gayo-streaming",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "리센느 팬페이지의 뮤니버스 스트리밍 티켓·포토카드 안내",
+      "summary": "팬 운영 일정표가 2026 MBC 가요대제전 Muniverse 스트리밍 티켓 25,000원과 포토월 세트 선택 시 리센느 랜덤 포토카드 추가 증정을 안내합니다.",
+      "author": "Re:Mining",
+      "platform": "리센느 팬사이트",
+      "language": "한국어",
+      "url": "https://www.remine.ing/schedule",
+      "conversationKey": null,
+      "publishedAt": "2026-12-16",
+      "publishedLabel": "홈 새 소식 2026-12-16 표시 · 게시 시각 미표시",
+      "scope": "streaming",
+      "kind": "guide",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 반응 수치 미표시",
+      "note": "팬 운영 비공식 일정표의 공개 원문 확인. 12-16은 홈 새 소식 표시일이며 최초 게시일은 미확인. 한국어와 국내 일정만으로 운영자 국적을 단정하지 않아 국가 미상으로 분류. 구매 후기나 독립 구매자 수는 아님.",
+      "supportingUrls": [
+        {
+          "label": "홈 새 소식 날짜 표시",
+          "url": "https://www.remine.ing/"
+        }
+      ]
     }
   ],
   "history": [
-    {
-      "at": "2026-12-16T05:40:02.314Z",
-      "kind": "scope_change",
-      "totalPosts": 22,
-      "streamingPosts": 22,
-      "regionCount": 6,
-      "knownViews": 21639,
-      "viewCoverage": 13,
-      "newPosts": 0
-    },
     {
       "at": "2026-12-16T14:52:05+09:00",
       "kind": "research",
@@ -2950,6 +2972,17 @@
       "viewCoverage": 21,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-17T05:11:10.000+09:00",
+      "kind": "research",
+      "totalPosts": 35,
+      "streamingPosts": 35,
+      "regionCount": 6,
+      "knownViews": 24187,
+      "viewCoverage": 21,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
