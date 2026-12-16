@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T16:02:32.003+09:00",
+  "updatedAt": "2026-12-16T16:06:40.076+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T15:59:37.398+09:00",
-    "lastSuccessAt": "2026-12-16T16:02:32.003+09:00",
-    "note": "DC 내부 검색과 공개 팬사이트 목록·원문, 국내외 웹 검색에서 신규 2026 Muniverse 스트리밍 원문 0건. 기존 DC 글 11건·팬사이트 글 1건·커뮤니티 글 1건 조회수 재확인. 국내 더쿠·MLBPARK·인스티즈·네이버 공개 카페, SNS X·Threads·Instagram·TikTok·Facebook·YouTube·Reddit·공개 Telegram, Weibo/시나·PTT·Dcard·LIHKG와 현지 매체 점검. 한·영·일·태·인니·베트남·간체·번체 및 이·불·서·포 검색; 중국 본토·대만·홍콩·마카오 각각 확인. 방청 신청·출연진 소개·과거 BIGC·2025 행사·투표·공식 글·자동 번역 미러·색인만의 결과 제외. Facebook·TikTok·Weibo·인스티즈·네이버 공개 카페 검색 차단, 더쿠 내부 검색 403, 비공개·로그인 영역과 일부 댓글·지표 확인 제한. 조회수는 고유 열람자가 아닙니다."
+    "lastAttemptAt": "2026-12-16T16:04:37.437+09:00",
+    "lastSuccessAt": "2026-12-16T16:06:40.076+09:00",
+    "note": "DC 내부 공개 검색·팬사이트 목록·웹 검색에서 신규 2026 Muniverse 스트리밍 원문 0건. 기존 DC 글 11건·팬사이트와 커뮤니티 글 각 1건의 조회수 재확인. 더쿠·인스티즈·MLBPARK·에펨코리아·네이트판·디미토리, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·공개 Telegram, Weibo/시나·PTT·Dcard·LIHKG 및 현지 매체 검색. 한·영·일·태·인니·간체·번체 검색, 중국 본토·대만·홍콩·마카오 각각 확인. 행사·출연진·방청 신청·투표·2025 행사·다른 상품·VPN 시청 안내·자동 번역 미러·색인만의 결과 제외. Facebook·TikTok·인스티즈·Weibo 공개 검색/원문 차단, 더쿠 내부 검색 403, 비공개·로그인 영역과 일부 댓글·지표 확인 제한. DC 원문 재확인 요청 자체가 표시 조회수를 늘릴 수 있습니다."
   },
   "regions": [
     {
@@ -586,8 +586,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:52+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:48+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "댓글5개 작성자는 원글 포함3명. 영어판은 자동 번역이며 별도 해외 반응 아님",
       "supportingUrls": []
     },
@@ -609,12 +609,12 @@
       "verification": "original",
       "sentiment": "purchase",
       "metrics": {
-        "views": 148,
+        "views": 149,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:51+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:47+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "댓글3. 결제 영수증 검증 아님. 최신 조회수 아님",
       "supportingUrls": []
     },
@@ -636,12 +636,12 @@
       "verification": "original",
       "sentiment": "purchase",
       "metrics": {
-        "views": 79,
+        "views": 80,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:52+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:47+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "최신 조회수 아님. 외국인 구매 증거로 사용 금지",
       "supportingUrls": []
     },
@@ -682,12 +682,12 @@
       "verification": "original",
       "sentiment": "info",
       "metrics": {
-        "views": 465,
+        "views": 466,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:50+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:46+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "제목·공식 판매 공지 링크·댓글 11개 확인. 댓글의 미공개 포카 표현은 팬의 해석이며 공식 상품 사양으로 확정하지 않습니다. 추천 5는 좋아요 지표로 전환하지 않았습니다.",
       "supportingUrls": [
         {
@@ -714,12 +714,12 @@
       "verification": "original",
       "sentiment": "question",
       "metrics": {
-        "views": 291,
+        "views": 292,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:50+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:46+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "본문과 댓글 14개 확인. 2.8만원은 댓글 작성자의 설명이며 모든 배송지의 확정 결제 금액으로 해석하지 않습니다. 구매 의향과 구매 완료는 구분합니다.",
       "supportingUrls": [],
       "id": "dc:rescene1:1169512",
@@ -745,8 +745,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:52+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:48+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "본문과 댓글을 직접 확인. 같은 작성자의 구매 고민 답글까지 한 대화로 집계. 한국어 커뮤니티 기준이며 이탈리아 축구 사이트라는 이유로 이탈리아 확산에 배정하지 않습니다.",
       "supportingUrls": [
         {
@@ -824,8 +824,8 @@
       "scope": "streaming",
       "kind": "community_post",
       "verification": "original",
-      "metricsCheckedAt": "2026-12-16T16:01:51+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:46+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "supportingUrls": [
         {
           "label": "본문에 공유된 공식 판매 공지",
@@ -843,7 +843,7 @@
       "publishedLabel": "2026-12-14 19:31:51 KST",
       "sentiment": "info",
       "metrics": {
-        "views": 246,
+        "views": 247,
         "reposts": null,
         "likes": null
       },
@@ -856,8 +856,8 @@
       "scope": "streaming",
       "kind": "community_post",
       "verification": "original",
-      "metricsCheckedAt": "2026-12-16T16:01:51+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:47+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "supportingUrls": [],
       "id": "dc:kpopcontent:290203",
       "conversationKey": "dc:kpopcontent:290203",
@@ -870,7 +870,7 @@
       "publishedLabel": "2026-12-14 20:25:09 KST",
       "sentiment": "criticism",
       "metrics": {
-        "views": 1158,
+        "views": 1159,
         "reposts": null,
         "likes": null
       },
@@ -883,8 +883,8 @@
       "scope": "streaming",
       "kind": "community_post",
       "verification": "original",
-      "metricsCheckedAt": "2026-12-16T16:01:50+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:46+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "supportingUrls": [],
       "id": "dc:rescene1:1169320",
       "conversationKey": "dc:rescene1:1169320",
@@ -897,7 +897,7 @@
       "publishedLabel": "2026-12-14 15:12:23 KST",
       "sentiment": "question",
       "metrics": {
-        "views": 202,
+        "views": 203,
         "reposts": null,
         "likes": null
       },
@@ -922,12 +922,12 @@
       "publishedLabel": "2026-12-14 22:11:03 KST",
       "sentiment": "anticipation",
       "metrics": {
-        "views": 200,
+        "views": 201,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:51+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:47+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "공개 상품 링크·본문과 댓글 1개 확인. 구매 의향이며 결제 증빙 아님. 추천 수를 좋아요로 전환하지 않음. 작성자 국적 미확인."
     },
     {
@@ -949,12 +949,12 @@
       "publishedLabel": "2026-12-14 16:37:48 KST",
       "sentiment": "purchase",
       "metrics": {
-        "views": 183,
+        "views": 184,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:51+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:47+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "'아까 샀음'은 댓글 작성자의 자가 보고이며 영수증 확인은 아님. 원글 작성자의 비구매 반응과 분리해 설명. 댓글 6개는 이 대화 1건에 포함. 작성자 국적 미확인."
     },
     {
@@ -1021,12 +1021,12 @@
       "verification": "original",
       "sentiment": "question",
       "metrics": {
-        "views": 244,
+        "views": 245,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:52+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:48+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "본문은 Muniverse 포토카드와 티켓 구성을 묻고 작성자의 공개 답글에서 2026 가요대제전 상품임을 확인했습니다. 댓글의 구매 완료 표현은 팬의 자가 보고이며 실제 결제 확인이 아닙니다. 추천 수는 좋아요로 전환하지 않았고 작성자 국적은 미확인입니다.",
       "supportingUrls": [],
       "id": "dc:rescene1:1182034",
@@ -1048,12 +1048,12 @@
       "verification": "original",
       "sentiment": "question",
       "metrics": {
-        "views": 157,
+        "views": 158,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-16T16:01:52+09:00",
-      "metricCheckLabel": "12/16 16:01 KST 공개 원문 표시값",
+      "metricsCheckedAt": "2026-12-16T16:05:48+09:00",
+      "metricCheckLabel": "12/16 16:05 KST 공개 원문 표시값",
       "note": "제목의 '가요대제전 라이브티켓'은 현재 판매 중인 2026 Muniverse 상품명과 일치하고 공개 댓글도 리센느 포토카드 구성·구매를 논의합니다. 구매 완료 표현은 팬의 자가 보고이며 실제 결제 확인이 아닙니다. 작성자 국적 미확인, 추천 수는 좋아요 지표로 전환하지 않았습니다.",
       "supportingUrls": [],
       "id": "dc:rescene1:1170214",
@@ -1218,11 +1218,22 @@
       "viewCoverage": 20,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T16:06:40.076+09:00",
+      "kind": "research",
+      "totalPosts": 33,
+      "streamingPosts": 33,
+      "regionCount": 6,
+      "knownViews": 24089,
+      "viewCoverage": 20,
+      "newPosts": 0,
+      "newStreamingPosts": 0
     }
   ],
   "methodology": {
     "countryUnit": "계정 소개·게시 언어·공개 게시 위치를 구분한 지역·언어권",
-    "views": "Muniverse 스트리밍 언급 원문의 공개 조회수 합계이며 중복 이용자를 포함합니다. 행사 소개 원글의 조회수를 스트리밍 답글 노출로 계산하지 않고, 확인되지 않은 조회수는 0으로 추정하지 않습니다.",
+    "views": "Muniverse 스트리밍 언급 원문의 공개 조회수 합계이며 중복 이용자를 포함합니다. 행사 소개 원글의 조회수를 스트리밍 답글 노출로 계산하지 않고, 확인되지 않은 조회수는 0으로 추정하지 않습니다. 일부 플랫폼에서는 모니터링을 위한 원문 확인도 조회수에 포함될 수 있습니다.",
     "dedup": "같은 대화·공식 게시물·과거 행사·자동 번역 중복·원문 미검증 자료는 확산 집계에서 제외합니다.",
     "scope": "Muniverse 스트리밍·시청권·구매 또는 시청 조건을 명시한 공개 원문만 포함합니다. 행사·출연진 소개만 있는 글은 제외합니다."
   }
