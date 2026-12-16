@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T06:26:36.860Z",
+  "updatedAt": "2026-12-16T06:33:30.932Z",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T15:24:37+09:00",
-    "lastSuccessAt": "2026-12-16T15:26:36.860+09:00",
-    "note": "15:26 공개 검색: Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·Weibo/시나, 더쿠·DC·MLBPARK·인스티즈·여시 공개면·팬플러스·PTT·Dcard·LIHKG 등 점검. 한국어·영어·일본어·태국어·인도네시아어·베트남어·간체·번체·이탈리아어·프랑스어·스페인어·포르투갈어 검색, 중국 본토·대만·홍콩·마카오 각각 확인. 신규 적격 Muniverse 스트리밍 원문 0건. 팬플러스의 자동 번역은 한국어 원글과 중복이며 행사 중심 글이어서 제외. 공식 게시물·투표·과거 행사·원문 미검증 색인도 제외. Facebook·TikTok·Weibo·인스티즈 및 일부 SNS 원문·댓글·실시간 지표 접근 제한, 플랫폼 내부 전수 검색 미완료. 주요 기존 글의 지표 재확인 실패로 이전 값·확인 시점 보존. 조회수는 고유 열람자 수가 아닙니다."
+    "lastAttemptAt": "2026-12-16T15:29:37+09:00",
+    "lastSuccessAt": "2026-12-16T15:33:30.932+09:00",
+    "note": "15:33 디시 공개 검색·원문 확인으로 Muniverse 스트리밍권 관련 팬 대화 3건 추가(가격·배송비·특전 구성·구매 의향). 웹에서 Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·Weibo/시나, 국내 더쿠·MLBPARK·인스티즈·DC·네이버·다음 공개면·PTT·Dcard·LIHKG 등 검색. 한/영/일/태/인니/베트남어·간체·번체 검색 및 중국 본토·대만·홍콩·마카오 각각 확인. 공식 글·투표·과거 행사·자동 번역·원문 미검증 자료 제외. Facebook·TikTok·Weibo·인스티즈·네이버와 일부 SNS 댓글·지표 접근 제한, 플랫폼 내부 전수 검색 미완료. 조회수는 고유 열람자가 아닙니다."
   },
   "regions": [
     {
@@ -816,6 +816,92 @@
       "metricCheckLabel": "2026-12-16 YouTube 공개 원문 표시값",
       "note": "공개 커뮤니티 게시물 직접 확인. 작성자 국가·거주지는 미확인입니다. 원문의 '1·2·3번 구매 시' 표기는 특전 선택 방식을 혼동시킬 수 있어 공식 조건으로 인용하지 않습니다. 조회수·재게시 수는 미표시.",
       "supportingUrls": []
+    },
+    {
+      "eventYear": 2026,
+      "region": "kr",
+      "language": "한국어",
+      "scope": "streaming",
+      "kind": "community_post",
+      "verification": "original",
+      "metricsCheckedAt": "2026-12-16",
+      "metricCheckLabel": "2026-12-16 디시 공개 원문 표시값",
+      "supportingUrls": [
+        {
+          "label": "본문에 공유된 공식 판매 공지",
+          "url": "https://x.com/muniverse_io/status/2132348747556475300"
+        }
+      ],
+      "id": "dc:kpopcontent:290064",
+      "conversationKey": "dc:kpopcontent:290064",
+      "title": "스트리밍권 가격·포토카드·배송비를 정리한 팬 게시글",
+      "summary": "Muniverse 2026 가요대제전 스트리밍권 25,000원과 리워드 1 선택 시 포토카드 구성, 배송비 3,000원 및 배송 예정일을 정리합니다. 댓글에서는 카드 수와 선택 옵션을 묻고 확인합니다.",
+      "author": "ㅇㅇ",
+      "platform": "DC 아이돌 컨텐츠",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=kpopcontent&no=290064",
+      "publishedAt": "2026-12-14T19:31:51+09:00",
+      "publishedLabel": "2026-12-14 19:31:51 KST",
+      "sentiment": "info",
+      "metrics": {
+        "views": 241,
+        "reposts": null,
+        "likes": null
+      },
+      "note": "한국어 커뮤니티 기준으로 분류하며 작성자 국적은 미확인. 추천 4는 좋아요 지표로 전환하지 않음. 본문 가격·배송비 설명은 게시글의 안내이며 구매 후기 아님."
+    },
+    {
+      "eventYear": 2026,
+      "region": "kr",
+      "language": "한국어",
+      "scope": "streaming",
+      "kind": "community_post",
+      "verification": "original",
+      "metricsCheckedAt": "2026-12-16",
+      "metricCheckLabel": "2026-12-16 디시 공개 원문 표시값",
+      "supportingUrls": [],
+      "id": "dc:kpopcontent:290203",
+      "conversationKey": "dc:kpopcontent:290203",
+      "title": "리센느 추가 포토카드가 타 아티스트 팬 구매에 미칠 영향 논의",
+      "summary": "25,000원 스트리밍권 구매자 모두에게 리센느 포토카드를 추가 증정하는 구성을 두고, 작성자는 타 아티스트 팬이 구매를 주저할 수 있다고 예상합니다. 댓글에는 의아함과 긍정 반응이 함께 있습니다.",
+      "author": "오렌지게임",
+      "platform": "DC 아이돌 컨텐츠",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=kpopcontent&no=290203",
+      "publishedAt": "2026-12-14T20:25:09+09:00",
+      "publishedLabel": "2026-12-14 20:25:09 KST",
+      "sentiment": "criticism",
+      "metrics": {
+        "views": 1153,
+        "reposts": null,
+        "likes": null
+      },
+      "note": "작성자의 예상은 실제 구매 감소 수치가 아닙니다. 댓글 12개를 같은 대화 1건으로 집계. 한국어 커뮤니티 기준이며 작성자 국적 미확인. 추천 42는 좋아요 지표로 전환하지 않음."
+    },
+    {
+      "eventYear": 2026,
+      "region": "kr",
+      "language": "한국어",
+      "scope": "streaming",
+      "kind": "community_post",
+      "verification": "original",
+      "metricsCheckedAt": "2026-12-16",
+      "metricCheckLabel": "2026-12-16 디시 공개 원문 표시값",
+      "supportingUrls": [],
+      "id": "dc:rescene1:1169320",
+      "conversationKey": "dc:rescene1:1169320",
+      "title": "스트리밍 특전 포토카드 수량·배송비 질문",
+      "summary": "가요대제전 스트리밍권의 기본·추가 포토카드가 합계 2장인지 질문합니다. 댓글에는 25,000원과 홀더, 배송비를 합산하면 28,000원이라는 설명 및 구매 의향이 나옵니다.",
+      "author": "개옹",
+      "platform": "DC 리센느",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=rescene1&no=1169320",
+      "publishedAt": "2026-12-14T15:12:23+09:00",
+      "publishedLabel": "2026-12-14 15:12:23 KST",
+      "sentiment": "question",
+      "metrics": {
+        "views": 197,
+        "reposts": null,
+        "likes": null
+      },
+      "note": "댓글의 '사야겠다'는 구매 의향이며 구매 완료 증거가 아닙니다. 같은 댓글 5개는 대화 1건에 포함. 한국어 커뮤니티 기준이며 작성자 국적 미확인."
     }
   ],
   "history": [
@@ -893,6 +979,17 @@
       "viewCoverage": 13,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T15:33:30.932+09:00",
+      "kind": "research",
+      "totalPosts": 27,
+      "streamingPosts": 27,
+      "regionCount": 6,
+      "knownViews": 23230,
+      "viewCoverage": 16,
+      "newPosts": 3,
+      "newStreamingPosts": 3
     }
   ],
   "methodology": {
