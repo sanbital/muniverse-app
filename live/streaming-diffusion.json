@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T23:45:48.000+09:00",
+  "updatedAt": "2026-12-16T23:52:28.000+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T23:44:14.479+09:00",
-    "lastSuccessAt": "2026-12-16T23:45:48.000+09:00",
-    "note": "23:44~23:46 KST 공개 조사: 국내 DC·더쿠·인스티즈·MLBPARK·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 별도 검색. 중국 내부 공개 검색 11종(Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ)은 도구 접근 오류; Weibo 웹 robots 차단, 나머지 도메인 검색에서 확인 가능한 신규 적격 원문 0. Facebook·TikTok·네이버 카페/블로그 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 주요 X 원문 직접 재조회 실패, 더쿠·세리에매니아 원문 표시값 변화 없음; 이전 실측 지표·시점 보존. 공식 글 재게시·행사/출연진 소개·다국어 미러/현지화 가이드·투표·2025 상품 제외. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-16T23:49:14.447+09:00",
+    "lastSuccessAt": "2026-12-16T23:52:28.000+09:00",
+    "note": "23:49~23:52 KST 공개 조사: 국내 DC·더쿠·인스티즈·MLBPARK·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색 11종(Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ)은 도구 접근 오류; Weibo 웹 robots 차단, 각 도메인 웹 색인은 새 원문 확인 불가. Facebook·TikTok·네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. DC 하츠투하츠 팬 게시판 원문 1건 확인(판매 조건·포토카드 대상 설명); X 주요 원문 직접 재조회 실패, 더쿠·세리에매니아 조회수 변화 없음. 공식 재게시·행사/출연진 소개·다국어 미러/현지화 가이드·투표·2025 상품 제외. 신규 적격 글 1건, 신규 지역 0."
   },
   "regions": [
     {
@@ -1069,6 +1069,38 @@
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=rescene1&no=1170214",
       "publishedAt": "2026-12-14T17:39:32+09:00",
       "publishedLabel": "2026-12-14 17:39:32 KST"
+    },
+    {
+      "eventYear": 2026,
+      "region": "kr",
+      "language": "한국어",
+      "scope": "streaming",
+      "kind": "community_post",
+      "verification": "original",
+      "metricsCheckedAt": "2026-12-16",
+      "metricCheckLabel": "2026-12-16 공개 원문 조회수 확인",
+      "supportingUrls": [
+        {
+          "label": "게시글이 인용한 공식 스트리밍권 판매 공지",
+          "url": "https://x.com/muniverse_io/status/2132348747556475300"
+        }
+      ],
+      "id": "dc:h2hinfo:362",
+      "conversationKey": "dc:h2hinfo:362",
+      "title": "하츠투하츠 팬 게시판의 Muniverse 스트리밍권·특전 안내",
+      "summary": "팬 게시판에서 2026 가요대제전 Muniverse 유료 스트리밍권 25,000원과 리워드·배송비를 정리하고, 하츠투하츠는 포토카드 참여 대상이 아니라고 설명합니다.",
+      "author": "쮸러스",
+      "platform": "DC 하츠투하츠 정보",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=h2hinfo&no=362&page=1",
+      "publishedAt": "2026-12-16T10:58:29+09:00",
+      "publishedLabel": "2026-12-16 10:58:29 KST",
+      "sentiment": "info",
+      "metrics": {
+        "views": 17,
+        "reposts": null,
+        "likes": null
+      },
+      "note": "한국어 팬 커뮤니티 게시 위치 기준으로 분류하며 작성자 국적은 미확인. 판매 공지를 인용했지만 해당 팬덤의 포토카드 특전 제외와 시청권 조건을 자체 정리한 별도 게시글. 구매 의향이나 구매 자가 보고는 아님."
     }
   ],
   "history": [
@@ -2235,6 +2267,17 @@
       "viewCoverage": 20,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-16T23:52:28.000+09:00",
+      "kind": "research",
+      "totalPosts": 34,
+      "streamingPosts": 34,
+      "regionCount": 6,
+      "knownViews": 24165,
+      "viewCoverage": 21,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
