@@ -110,6 +110,9 @@ test('the view renders country groups, filters posts, keeps links and preserves 
   assert.match(element('diffusion-country-list').innerHTML, /<summary class="diffusion-post-summary"><span class="diffusion-post-title">[^<]+<\/span><\/summary><div class="diffusion-post-content">/);
   assert.ok(element('diffusion-country-list').innerHTML.includes('rel="noopener noreferrer"'));
   assert.ok(element('diffusion-metrics').innerHTML.includes('첫 집계'));
+  data.collection = { intervalMinutes: 5, status: 'partial', lastSuccessAt: new Date(Date.now() - 3600000).toISOString(), cadenceStartedAt: new Date().toISOString() };
+  await view.refresh(true);
+  assert.match(element('status').textContent, /5분 간격 조사 시작 · 기존 자료 표시/);
   element('diffusion-region-filter').value = 'jp';
   element('diffusion-region-filter').listeners.change();
   assert.equal((element('diffusion-country-list').innerHTML.match(/class="diffusion-post"/g) || []).length, stats.posts.filter(p => p.region === 'jp').length);

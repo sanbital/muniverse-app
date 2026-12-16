@@ -104,8 +104,11 @@
       else if (dataset.collection && dataset.collection.status === 'failed') { text = '이번 확산 조사 실패 · 마지막 확인 자료 표시 중'; mode = 'bad'; }
       else if (!dataset.collection || !dataset.collection.lastSuccessAt) { text = '기존 조사 자료 반영 · ' + cadence + ' 대기'; }
       else {
-        var stamp = Date.parse(dataset.collection.lastSuccessAt), stale = !Number.isFinite(stamp) || Date.now() - stamp > Math.max(interval * 2 + 5, 15) * 60000;
-        text = '확산 조사 ' + displayTime(dataset.collection.lastSuccessAt) + ' KST · ' + (stale ? '정기 조사 지연' : dataset.collection.status === 'partial' ? '일부 확인 제한 · ' + cadence : cadence);
+        var stamp = Date.parse(dataset.collection.lastSuccessAt), started = Date.parse(dataset.collection.cadenceStartedAt);
+        var awaitingFirstRun = Number.isFinite(started) && started > stamp;
+        var freshnessBase = awaitingFirstRun ? started : stamp;
+        var stale = !Number.isFinite(freshnessBase) || Date.now() - freshnessBase > Math.max(interval * 2 + 5, 15) * 60000;
+        text = '확산 조사 ' + displayTime(dataset.collection.lastSuccessAt) + ' KST · ' + (stale ? '정기 조사 지연' : awaitingFirstRun ? cadence + ' 시작 · 기존 자료 표시' : dataset.collection.status === 'partial' ? '일부 확인 제한 · ' + cadence : cadence);
         mode = stale ? 'bad' : 'ok';
       }
       $('status').textContent = text;

@@ -20,6 +20,8 @@ Only update `live/streaming-diffusion.json` for routine monitoring. The interfac
 
 Top level: `schemaVersion: 1`, `eventYear: 2026`, `campaign`, `updatedAt`, `researchDate`, `collection`, `regions`, `posts`, `history`, `methodology`.
 
+Collection: `intervalMinutes` is the scheduled cadence. `cadenceStartedAt` marks a cadence change so the page can distinguish a new schedule awaiting its first run from an overdue existing schedule. Keep `lastSuccessAt` tied only to completed research.
+
 Regions: unique stable `id`, `label`, `language`, `basis`, `counted`, `domestic`, `note`. Allowed countable bases: `community`, `language`, `fanbase`, `public_location`, `self_reported`. `unknown`, `localized_guide` and `monitoring_target` must not be counted. Reuse existing region IDs; use `countKey` to avoid counting aliases of the same regional unit twice. A region with `monitored: true` and no qualifying post is shown as a collection target with 0 verified streaming posts, outside the confirmed spread total. Keep mainland China, Taiwan, Hong Kong and Macau visible this way until qualifying public originals are confirmed.
 
 Posts: unique stable `id`, `eventYear`, `region`, `title`, `summary`, `author`, `platform`, `language`, HTTPS `url`, optional `conversationKey`, `publishedAt` or null, `publishedLabel`, `scope`, `kind`, `verification`, `sentiment`, `metrics`, `metricsCheckedAt`, `metricCheckLabel`, `note`, `supportingUrls`.
