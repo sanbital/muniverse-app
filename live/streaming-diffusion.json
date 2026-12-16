@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-16T06:38:12.472Z",
+  "updatedAt": "2026-12-16T15:42:51.784+09:00",
   "researchDate": "2026-12-16",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-16T15:34:37+09:00",
-    "lastSuccessAt": "2026-12-16T15:38:12.472+09:00",
-    "note": "15:38 디시 내부 검색에서 Muniverse 스트리밍권 구매 의향·비구매·구매 자가 보고·포토카드/가격 질문 대화 4건 원문 확인. 답글에만 상품 정보가 있는 2건은 답글 링크로 기록하고 원글 조회수 제외. 웹에서 Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·Weibo/시나, 국내 더쿠·DC 등과 PTT·Dcard·LIHKG를 검색. 한/영/일/태/인니/간체·번체·이/불/서/포 검색, 중국 본토·대만·홍콩·마카오 각각 확인. 공식 글·투표·자동 번역·과거 행사 제외. Facebook·TikTok·Weibo 등 공개 원문·댓글·지표 접근 제한, 전 플랫폼 내부 전수 검색 미완료. 조회수는 고유 열람자가 아닙니다."
+    "lastAttemptAt": "2026-12-16T15:39:36.976+09:00",
+    "lastSuccessAt": "2026-12-16T15:42:51.784+09:00",
+    "note": "공개 웹·사이트 검색: 더쿠·인스티즈·MLBPARK·DC, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit, Weibo/시나·PTT·Dcard·LIHKG, 팬사이트·매체를 점검. 한·영·일·태·인니·간체·번체와 이·불·서·포 검색. 중국 본토·대만·홍콩·마카오 각각 확인. 이번 검색에서 신규 Muniverse 스트리밍 원문 0건. 공식 글·행사 소개·2025 글·자동 번역 미러·검색 색인만의 결과 제외. DC·더쿠 내부 공개 검색은 도구 접근 실패, Facebook·인스티즈·TikTok·Weibo 원문 또는 검색이 차단되고 비공개·로그인 영역과 공개 댓글·지표 전수 확인은 제한. 기존 조회수는 재확인되지 않아 시점과 값을 보존. 조회수는 고유 열람자가 아닙니다."
   },
   "regions": [
     {
@@ -1109,6 +1109,17 @@
       "viewCoverage": 18,
       "newPosts": 4,
       "newStreamingPosts": 4
+    },
+    {
+      "at": "2026-12-16T15:42:51.784+09:00",
+      "kind": "research",
+      "totalPosts": 31,
+      "streamingPosts": 31,
+      "regionCount": 6,
+      "knownViews": 23602,
+      "viewCoverage": 18,
+      "newPosts": 0,
+      "newStreamingPosts": 0
     }
   ],
   "methodology": {
