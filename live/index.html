@@ -68,10 +68,18 @@
     th, td { padding: 10px; border-bottom: 1px solid #e9edf3; font-size: 14px; text-align: left; }
     th { background: #f7f9fc; color: #52617b; }
     td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .sale-group-row td { background: #eaf0ff; border-top: 2px solid #c6d4f6; font-weight: 700; }
+    .sale-group-row td:first-child { color: #1e3c93; }
+    .sale-group-row small { display: block; color: #52617b; font-size: 12px; font-weight: 500; margin-top: 3px; }
+    .sale-product-row td:first-child { padding-left: 26px; }
     .option td { background: #fafbfe; color: #5e6c81; }
-    .option td:first-child { padding-left: 28px; }
+    .option td:first-child { padding-left: 44px; }
     .sale-cards { display: none; }
     .sale-card { border: 1px solid #dce4ef; border-radius: 13px; padding: 16px; margin-bottom: 12px; background: #fff; }
+    .sale-group-card { border: 1px solid #c6d4f6; border-radius: 13px; padding: 16px; margin-bottom: 12px; background: #f4f7ff; }
+    .sale-group-card h3 { margin: 0 0 5px; font-size: 17px; color: #1e3c93; overflow-wrap: anywhere; }
+    .sale-group-card .sale-card { margin: 10px 0 0; border-color: #d5dfef; }
+    .group-products { margin-top: 14px; border-top: 1px solid #d5dff0; padding-top: 4px; }
     .sale-card h3 { font-size: 16px; line-height: 1.4; margin: 0; overflow-wrap: anywhere; }
     .sale-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
     .sale-status { font-size: 13px; font-weight: 700; color: #3c5872; background: #edf3f9; border-radius: 8px; padding: 5px 8px; white-space: nowrap; }
@@ -229,16 +237,63 @@
       }).join('') : '<div class="empty">표시할 검증된 투표 데이터가 없습니다.</div>';
     }
     function statRow(x) { return '<div class="stat-row"><div class="stat"><span>국내</span><strong>' + fmt(x.domestic) + '</strong></div><div class="stat"><span>해외</span><strong>' + fmt(x.overseas) + '</strong></div><div class="stat"><span>계</span><strong>' + fmt(x.total) + '</strong></div></div>'; }
+    function saleFamily(s) {
+      var name = s.name || '';
+      if (/^\[빨간나무 리워드 Rewards [123]\]/.test(name)) return '빨간나무 리워드 · 2026 MBC 가요대제전 LIVE TICKET';
+      if (/HYERI SENSE Magazine September 2026/i.test(name)) return 'HYERI SENSE Magazine September 2026';
+      if (/From Street to STAGE Viewing Pass/i.test(name)) return 'From Street to STAGE Viewing Pass';
+      if (/^아이돌 펌프왕 키캡 키링/.test(name)) return '아이돌 펌프왕 키캡 키링';
+      return null;
+    }
+    function saleGroups(all, sort) {
+      var groups = new Map();
+      all.forEach(function(s) {
+        var family = saleFamily(s), key = family || s.name;
+        if (!groups.has(key)) groups.set(key, { name: key, items: [], domestic: 0, overseas: 0, total: 0 });
+        var group = groups.get(key);
+        group.items.push(s);
+        group.domestic += s.domestic || 0;
+        group.overseas += s.overseas || 0;
+        group.total += s.total || 0;
+      });
+      return Array.from(groups.values()).map(function(group) {
+        group.items.sort(function(a, b) {
+          if (group.name.startsWith('빨간나무 리워드')) {
+            var reward = function(s) { var m = (s.name || '').match(/Rewards ([123])/); return m ? Number(m[1]) : 99; };
+            return reward(a) - reward(b);
+          }
+          return (b.total || 0) - (a.total || 0) || (a.name || '').localeCompare(b.name || '', 'ko');
+        });
+        return group;
+      }).sort(function(a, b) {
+        return sort === 'name' ? a.name.localeCompare(b.name, 'ko') :
+          (b[sort] || 0) - (a[sort] || 0) || a.name.localeCompare(b.name, 'ko');
+      });
+    }
+    function saleProductRow(s, grouped) {
+      return '<tr' + (grouped ? ' class="sale-product-row"' : '') + '><td>' + (grouped ? '↳ ' : '') + esc(s.name) + '</td><td>' + esc(s.status || '판매중') + '</td><td class="num">' + fmt(s.domestic) + '</td><td class="num">' + fmt(s.overseas) + '</td><td class="num">' + fmt(s.total) + '</td><td class="num">' + fmt(s.orders) + '</td></tr>' +
+        (s.options || []).map(function(o) { return '<tr class="option"><td>↳ ' + esc(o.name) + '</td><td></td><td class="num">' + fmt(o.domestic) + '</td><td class="num">' + fmt(o.overseas) + '</td><td class="num">' + fmt(o.total) + '</td><td></td></tr>'; }).join('');
+    }
+    function saleProductCard(s) {
+      return '<article class="sale-card"><div class="sale-card-head"><h3>' + esc(s.name) + '</h3><span class="sale-status">' + esc(s.status || '판매중') + '</span></div><div class="orders">결제완료 주문 ' + fmt(s.orders) + '건</div>' + statRow(s) + ((s.options || []).length ? '<div class="option-list"><h4>옵션별 판매</h4>' + s.options.map(function(o) { return '<div class="option-item"><div class="option-name">' + esc(o.name) + '</div>' + statRow(o) + '</div>'; }).join('') + '</div>' : '') + '</article>';
+    }
     function sales() {
       var all = state.sales || [], q = document.getElementById('sale-search').value.toLowerCase(), sort = document.getElementById('sale-sort').value;
-      var list = all.filter(function(s) { return (s.name || '').toLowerCase().includes(q) || (s.options || []).some(function(o) { return (o.name || '').toLowerCase().includes(q); }); }).slice();
-      list.sort(function(a, b) { return sort === 'name' ? (a.name || '').localeCompare(b.name || '', 'ko') : (b[sort] || 0) - (a[sort] || 0); });
-      document.getElementById('sale-summary').textContent = '상품 ' + fmt(all.length) + '건 · 표시 ' + fmt(list.length) + '건 · 결제완료 수량' + (state.saleScope ? ' · ' + state.saleScope : '');
-      document.getElementById('sale-body').innerHTML = list.length ? list.map(function(s) {
-        return '<tr><td>' + esc(s.name) + '</td><td>' + esc(s.status || '판매중') + '</td><td class="num">' + fmt(s.domestic) + '</td><td class="num">' + fmt(s.overseas) + '</td><td class="num">' + fmt(s.total) + '</td><td class="num">' + fmt(s.orders) + '</td></tr>' + (s.options || []).map(function(o) { return '<tr class="option"><td>↳ ' + esc(o.name) + '</td><td></td><td class="num">' + fmt(o.domestic) + '</td><td class="num">' + fmt(o.overseas) + '</td><td class="num">' + fmt(o.total) + '</td><td></td></tr>'; }).join('');
+      var groups = saleGroups(all, sort).filter(function(g) {
+        return !q || g.name.toLowerCase().includes(q) || g.items.some(function(s) {
+          return (s.name || '').toLowerCase().includes(q) || (s.options || []).some(function(o) { return (o.name || '').toLowerCase().includes(q); });
+        });
+      });
+      var shown = groups.reduce(function(n, g) { return n + g.items.length; }, 0);
+      document.getElementById('sale-summary').textContent = '상품 ' + fmt(all.length) + '건 · 표시 ' + fmt(shown) + '건 · 결제완료 수량' + (state.saleScope ? ' · ' + state.saleScope : '');
+      document.getElementById('sale-body').innerHTML = groups.length ? groups.map(function(g) {
+        if (g.items.length === 1) return saleProductRow(g.items[0], false);
+        return '<tr class="sale-group-row"><td>' + esc(g.name) + '<small>상품군 전체 합계 · ' + fmt(g.items.length) + '개 상품</small></td><td>상품군 합계</td><td class="num">' + fmt(g.domestic) + '</td><td class="num">' + fmt(g.overseas) + '</td><td class="num">' + fmt(g.total) + '</td><td class="num">—</td></tr>' +
+          g.items.map(function(s) { return saleProductRow(s, true); }).join('');
       }).join('') : '<tr><td colspan="6" class="muted">표시할 검증된 판매 데이터가 없습니다.</td></tr>';
-      document.getElementById('sale-cards').innerHTML = list.length ? list.map(function(s) {
-        return '<article class="sale-card"><div class="sale-card-head"><h3>' + esc(s.name) + '</h3><span class="sale-status">' + esc(s.status || '판매중') + '</span></div><div class="orders">결제완료 주문 ' + fmt(s.orders) + '건</div>' + statRow(s) + ((s.options || []).length ? '<div class="option-list"><h4>옵션별 판매</h4>' + s.options.map(function(o) { return '<div class="option-item"><div class="option-name">' + esc(o.name) + '</div>' + statRow(o) + '</div>'; }).join('') + '</div>' : '') + '</article>';
+      document.getElementById('sale-cards').innerHTML = groups.length ? groups.map(function(g) {
+        if (g.items.length === 1) return saleProductCard(g.items[0]);
+        return '<div class="sale-group-card"><h3>' + esc(g.name) + '</h3><p class="muted">상품군 전체 합계 · ' + fmt(g.items.length) + '개 상품</p>' + statRow(g) + '<div class="group-products">' + g.items.map(saleProductCard).join('') + '</div></div>';
       }).join('') : '<div class="empty">표시할 검증된 판매 데이터가 없습니다.</div>';
     }
     async function refresh() {
@@ -271,3 +326,5 @@
   <script src="./streaming-diffusion.js"></script>
 </body>
 </html>
+
+
