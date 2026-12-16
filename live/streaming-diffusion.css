@@ -32,11 +32,13 @@
 #streaming .diffusion-post::before { content: counter(diffusion-post); position: absolute; left: 20px; top: 19px; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; color: #536886; background: #f0f3f8; font-size: 12px; font-weight: 700; pointer-events: none; }
 #streaming .diffusion-post-summary { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 15px 20px 15px 53px; color: #243858; cursor: pointer; list-style: none; }
 #streaming .diffusion-post-summary::-webkit-details-marker { display: none; }
-#streaming .diffusion-post-summary::after { content: '⌄'; margin-left: auto; color: #6b7b94; font-size: 22px; line-height: 1; transition: transform .18s ease; }
+#streaming .diffusion-post-summary::after { content: '⌄'; margin-left: 0; color: #6b7b94; font-size: 22px; line-height: 1; transition: transform .18s ease; }
 #streaming .diffusion-post-details[open] > .diffusion-post-summary::after { transform: rotate(180deg); }
 #streaming .diffusion-post-summary:hover { background: #f7f9fd; }
 #streaming .diffusion-post-summary:focus-visible { outline: 2px solid #3656ca; outline-offset: -3px; }
-#streaming .diffusion-post-title { font-size: 16px; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; }
+#streaming .diffusion-post-summary-main { display: flex; flex: 1; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; min-width: 0; }
+#streaming .diffusion-post-time { flex: 0 0 auto; color: #65748a; font-size: 12px; font-weight: 500; white-space: nowrap; }
+#streaming .diffusion-post-title { flex: 1 1 240px; min-width: 0; font-size: 16px; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; }
 #streaming .diffusion-post-content { padding: 0 20px 18px 53px; }
 #streaming .diffusion-post-badges { margin: 4px 0 8px; }
 #streaming a { color: #3154c2; text-underline-offset: 3px; }
