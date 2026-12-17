@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-18T03:30:32.000+09:00",
+  "updatedAt": "2026-12-18T03:37:11.000+09:00",
   "researchDate": "2026-12-18",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-18T03:29:39.329+09:00",
-    "lastSuccessAt": "2026-12-18T03:30:32.000+09:00",
-    "note": "03:30 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 웹 검색: Weibo robots 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 결과 없음. 중국 플랫폼 신규 원문 확인 0건. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 759, 세리에매니아 205, DC 하츠투하츠 게시판 21 조회수 재확인(변경 없음), 이것도봐주마 공개 원문 178 조회수 재확인(변경 없음); X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. 투표·방청권 추첨·스트리밍 언급 없는 행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 새 검색에서 기존 원문·행사 일정표·현지화 가이드·다국어 미러와 X 미러 색인(원문 미확인)만 확인. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-18T03:34:39.288+09:00",
+    "lastSuccessAt": "2026-12-18T03:37:11.000+09:00",
+    "note": "03:37 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체 검색. 한·영·일·간체·번체·태·인니·베트남·이탈리아·프랑스·스페인·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 웹 검색: Weibo robots 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 결과 없음. 중국 플랫폼 신규 원문 확인 0건. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 759, 세리에매니아 205, DC 하츠투하츠 게시판 21 조회수 재확인(변경 없음), 이것도봐주마 공개 원문 178 조회수 재확인(변경 없음); X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. 투표·방청권 추첨·스트리밍 언급 없는 행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 인도네시아 CORTIS 팬베이스의 Muniverse 글로벌 중계 안내 원문 1건과 라이브 시청 문의 답글을 공개 대체 표시에서 확인. 원글 조회수 24,224는 크롤러 세부 시각 미상인 공개 표시값입니다. 다른 검색 결과는 기존 원문·행사 소개·현지화 가이드·다국어 미러·투표 자료로 제외. 신규 적격 글 1건."
   },
   "regions": [
     {
@@ -65,7 +65,7 @@
       "basis": "language",
       "counted": true,
       "domestic": false,
-      "note": "인도네시아어 매체 기사입니다. 팬 구매 후기는 아닙니다."
+      "note": "인도네시아어 매체 기사와 인도네시아 팬베이스를 표방한 공개 게시글 기준. 작성자 국적·실제 시청자 지역은 미확인이며 구매 후기는 아닙니다."
     },
     {
       "id": "cn",
@@ -1278,20 +1278,45 @@
           "url": "https://www.kpopscope.com/articol/mbc-gayo-daejejeon-2026-shout-out-live-muniverse-31-decembrie"
         }
       ]
+    },
+    {
+      "id": "x:2132285238596563308",
+      "eventYear": 2026,
+      "region": "id",
+      "title": "인도네시아 CORTIS 팬베이스의 Muniverse 글로벌 중계 안내",
+      "summary": "인도네시아 팬베이스가 12월 31일 18:50 WIB 시청 경로를 한국 MBC TV·해외 Muniverse로 안내했고, 답글에서 라이브 시청 가능 여부를 질문했습니다. 스트리밍권 가격·구매 경험은 언급하지 않았습니다.",
+      "author": "CORTIS INDONESIA | FANBASE",
+      "platform": "X",
+      "language": "인도네시아어",
+      "url": "https://x.com/CORTISINDONESIA/status/2132285238596563308",
+      "conversationKey": "x:2132285238596563308",
+      "publishedAt": "2026-12-14T10:23:00+09:00",
+      "publishedLabel": "2026-12-14 10:23 KST (공개 대체 표시에 01:23 UTC)",
+      "scope": "streaming",
+      "kind": "fan_post",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": 24224,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": "2026-12-18",
+      "metricCheckLabel": "2026-12-18 X 게시물 공개 대체 표시(크롤러 세부 시각 미상)",
+      "note": "계정이 인도네시아 팬베이스라고 표방하며 글은 인도네시아어입니다. 작성자의 국적·실제 시청자 지역은 미확인입니다. X 직접 조회는 접근 오류였고 해당 게시물의 공개 대체 표시에서 본문·답글·조회수를 확인했습니다. 원글에 Muniverse 글로벌 중계 경로가 명시되어 있어 원글 표시 조회수를 집계했으며, 고유 도달·구매자 수는 아닙니다.",
+      "supportingUrls": [
+        {
+          "label": "게시물 공개 대체 표시",
+          "url": "https://www.nitter.gq/CORTISINDONESIA/status/2132285238596563308"
+        },
+        {
+          "label": "라이브 시청 가능 여부 질문 답글",
+          "url": "https://x.com/viooneeds/status/2132335228496879838"
+        }
+      ]
     }
   ],
   "history": [
-    {
-      "at": "2026-12-17T13:35:35.000+09:00",
-      "kind": "research",
-      "totalPosts": 40,
-      "streamingPosts": 40,
-      "regionCount": 6,
-      "knownViews": 24216,
-      "viewCoverage": 21,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-17T13:40:21.000+09:00",
       "kind": "research",
@@ -3128,6 +3153,17 @@
       "viewCoverage": 21,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-18T03:37:11.000+09:00",
+      "kind": "research",
+      "totalPosts": 41,
+      "streamingPosts": 41,
+      "regionCount": 6,
+      "knownViews": 48484,
+      "viewCoverage": 22,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
