@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-18T06:35:51.000+09:00",
+  "updatedAt": "2026-12-18T06:43:09.000+09:00",
   "researchDate": "2026-12-18",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-18T06:34:41.988+09:00",
-    "lastSuccessAt": "2026-12-18T06:35:51.000+09:00",
-    "note": "06:35 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 웹 검색: Weibo robots 차단, 나머지 중국 플랫폼 각각 신규 원문 없음. 중국 플랫폼 신규 원문 확인 0건. Facebook·TikTok 웹 검색 robots 차단; Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 주요 조회수 더쿠 PLAVE 759·세리에매니아 205 변경 없음. DC 주요 원문·X 재조회 실패로 기존 수치·시점 보존; 이것도봐주마 187은 이번 회차 미재조회로 이전 표시 유지. 새 검색 결과는 기존 원문·공식 재게시·행사/라인업 소개·다국어 미러·투표·2025 상품이어서 제외. 중국·번체 검색 결과는 다른 행사·판매 전 안내·별도 방송 안내여서 제외. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-18T06:39:42.070+09:00",
+    "lastSuccessAt": "2026-12-18T06:43:09.000+09:00",
+    "note": "06:43 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 웹 검색: Weibo robots 차단, 나머지 중국 플랫폼 각각 신규 원문 없음. 중국 플랫폼 신규 원문 확인 0건. Facebook·TikTok 웹 검색 robots 차단; Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 주요 조회수 더쿠 PLAVE 759·세리에매니아 205·DC 하츠투하츠 게시판 23 변경 없음. 다른 DC 주요 원문·X 직접 조회 실패로 이전 수치·시점 보존; 이것도봐주마 187은 이번 회차 미재조회. X 공개 대체 표시에서 12/14 작성된 서로 다른 팬 인용 글 2건(현장 대신 중계 시청 반응·리센느 랜덤 포카 구성 질문)을 확인했고, 한국어권·국가 미상으로 분류했습니다. 표시 조회수 193·177 확인. 다른 검색 결과는 공식 재게시·행사/라인업 소개·다국어 미러·투표·2025 상품·별도 방송 안내로 제외. 신규 적격 글 2건, 신규 확산 지역 0."
   },
   "regions": [
     {
@@ -1413,20 +1413,81 @@
       "metricCheckLabel": "공개 조회수·재게시·좋아요 미표시",
       "note": "2026 Muniverse 스트리밍권을 중심으로 구매·시청 조건을 다룬 공개 원문입니다. 외부 가이드의 상품 조건 설명이며 공식 공지를 대체하지 않습니다. 한국어 사용과 해외 시청 안내만으로 발행자 국가·독자 지역을 판정하지 않습니다.",
       "supportingUrls": []
+    },
+    {
+      "id": "x:2132350860751687957",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "현장에 못 가도 Muniverse 중계를 볼 수 있다는 반응",
+      "summary": "2026 MBC 가요대제전 Muniverse 스트리밍권 판매 공지를 인용해 현장 관람이 어려워도 중계로 볼 수 있다는 반응을 남겼습니다. 구매 완료 진술은 아닙니다.",
+      "author": "아셀 (@aselien8)",
+      "platform": "X",
+      "language": "한국어",
+      "url": "https://x.com/aselien8/status/2132350860751687957",
+      "conversationKey": null,
+      "publishedAt": "2026-12-14T14:43:57.023+09:00",
+      "publishedLabel": "2026-12-14 14:43 KST",
+      "scope": "streaming",
+      "kind": "fan_post",
+      "verification": "original",
+      "sentiment": "anticipation",
+      "metrics": {
+        "views": 193,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": "2026-12-18",
+      "metricCheckLabel": "2026-12-18 X 게시물 공개 대체 표시(크롤러 세부 시각 미상)",
+      "note": "X 직접 접근 오류로 공개 대체 표시에서 작성자 원문·인용한 공식 판매 글·게시 시각·표시 조회수를 확인했습니다. 한국어 사용만 확인되며 작성자 국적·거주국은 미확인입니다. 같은 공식 원문을 인용한 별도 팬 게시글입니다.",
+      "supportingUrls": [
+        {
+          "label": "게시물 공개 대체 표시",
+          "url": "https://teapawt.net/aselien8/status/2132350860751687957"
+        },
+        {
+          "label": "인용한 공식 스트리밍권 판매 공지",
+          "url": "https://x.com/muniverse_io/status/2132348747556475300"
+        }
+      ]
+    },
+    {
+      "id": "x:2132350778908250483",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "리센느 랜덤 포토카드 여러 장 구매 시 구성 질문",
+      "summary": "2026 MBC 가요대제전 Muniverse 스트리밍권 판매 공지의 리센느 멤버별 랜덤 포토카드 특전을 보고, 여러 장 구매하면 모든 멤버의 카드를 받는지 질문했습니다. 실제 구매나 구성 보장은 확인되지 않았습니다.",
+      "author": "아셀 (@aselien8)",
+      "platform": "X",
+      "language": "한국어",
+      "url": "https://x.com/aselien8/status/2132350778908250483",
+      "conversationKey": null,
+      "publishedAt": "2026-12-14T14:43:37.510+09:00",
+      "publishedLabel": "2026-12-14 14:43 KST",
+      "scope": "streaming",
+      "kind": "question",
+      "verification": "original",
+      "sentiment": "question",
+      "metrics": {
+        "views": 177,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": "2026-12-18",
+      "metricCheckLabel": "2026-12-18 X 게시물 공개 대체 표시(크롤러 세부 시각 미상)",
+      "note": "X 직접 접근 오류로 공개 대체 표시에서 작성자 원문·인용한 공식 판매 글·게시 시각·표시 조회수를 확인했습니다. 한국어 사용만 확인되며 작성자 국적·거주국은 미확인입니다. 여러 장 구매 시 멤버별 수령을 보장한다는 근거는 없습니다.",
+      "supportingUrls": [
+        {
+          "label": "게시물 공개 대체 표시",
+          "url": "https://teapawt.net/aselien8/status/2132350778908250483"
+        },
+        {
+          "label": "인용한 공식 스트리밍권 판매 공지",
+          "url": "https://x.com/muniverse_io/status/2132348747556475300"
+        }
+      ]
     }
   ],
   "history": [
-    {
-      "at": "2026-12-17T16:40:23.000+09:00",
-      "kind": "research",
-      "totalPosts": 40,
-      "streamingPosts": 40,
-      "regionCount": 6,
-      "knownViews": 24227,
-      "viewCoverage": 21,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-17T16:45:40.000+09:00",
       "kind": "research",
@@ -3263,6 +3324,17 @@
       "viewCoverage": 25,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-18T06:43:09.000+09:00",
+      "kind": "research",
+      "totalPosts": 46,
+      "streamingPosts": 46,
+      "regionCount": 6,
+      "knownViews": 58880,
+      "viewCoverage": 27,
+      "newPosts": 2,
+      "newStreamingPosts": 2
     }
   ],
   "methodology": {
