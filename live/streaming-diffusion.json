@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-18T03:43:01.000+09:00",
+  "updatedAt": "2026-12-18T03:47:39.000+09:00",
   "researchDate": "2026-12-18",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-18T03:39:39.488+09:00",
-    "lastSuccessAt": "2026-12-18T03:43:01.000+09:00",
-    "note": "03:42 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 웹 검색: Weibo robots 차단; 나머지 중국 플랫폼 각각 신규 원문 없음. 중국 플랫폼 신규 원문 확인 0건. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 이것도봐주마 공개 원문 조회수 178→180 재확인, 더쿠 PLAVE 759·세리에매니아 205·DC 하츠투하츠 게시판 21 재확인. 다른 X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. PLAVE 팬 계정의 Muniverse 스트리밍권 가격·포토카드 공유 원문 1건을 공개 대체 표시에서 확인(조회수 6,227; 크롤러 세부 시각 미상). 한국어만으로 국가를 배정하지 않음. 투표·방청권 추첨·스트리밍 언급 없는 행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 신규 적격 글 1건."
+    "lastAttemptAt": "2026-12-18T03:44:39.616+09:00",
+    "lastSuccessAt": "2026-12-18T03:47:39.000+09:00",
+    "note": "03:48 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 웹 검색: Weibo robots 차단; 나머지 중국 플랫폼 각각 신규 원문 없음. 중국 플랫폼 신규 원문 확인 0건. Facebook·Instagram·TikTok·Threads·X·YouTube·PTT·Dcard 내부 검색은 도구 접근 오류, Reddit 공개 검색만 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 이것도봐주마 180·더쿠 PLAVE 759·세리에매니아 205·DC 하츠투하츠 게시판 21 조회수 재확인(변경 없음); X 주요 원문 직접 조회 실패로 기존 수치·시점 보존. PLAVE 팬의 스트리밍권 공지 연결 답글 1건(답글 표시 조회수 3,644)과 티켓 조건 중심 외부 가이드 1건을 공개 원문에서 확인. 행사 소개 원글·공식 인용글의 조회수는 제외. 투표·방청권 추첨·스트리밍 언급 없는 행사 소개·공식 재게시·다국어 미러/현지화 가이드·2025 상품 제외. 신규 적격 글 2건."
   },
   "regions": [
     {
@@ -1346,20 +1346,72 @@
           "url": "https://nitter.gq/sum_mer_blue/status/2132358497081970943"
         }
       ]
+    },
+    {
+      "id": "x:2132356031582007428",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "플레이브 팬 일정 글의 Muniverse 스트리밍권 공지 연결",
+      "summary": "PLAVE 팬 계정이 가요대제전 일정 글의 답글에 Muniverse 스트리밍권 판매 공지를 연결했습니다. 구매 후기나 특전 평가는 없습니다.",
+      "author": "𝘑𝘪𝘴𝘰𝘰 (@love_is_cherry)",
+      "platform": "X",
+      "language": "한국어",
+      "url": "https://x.com/love_is_cherry/status/2132356031582007428",
+      "conversationKey": "x:2132285368909332898",
+      "publishedAt": "2026-12-14T15:04:00+09:00",
+      "publishedLabel": "2026-12-14 15:04 KST (공개 대체 표시에 06:04 UTC)",
+      "scope": "streaming",
+      "kind": "fan_post",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": 3644,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": "2026-12-18",
+      "metricCheckLabel": "2026-12-18 X 답글 공개 대체 표시(크롤러 세부 시각 미상)",
+      "note": "원글은 행사·출연진 일정 소개만 있어 집계하지 않습니다. Muniverse 스트리밍권 판매 공지를 연결한 답글만 대표 원문으로 기록하고, 답글 표시 조회수 3,644만 합산합니다. 원글·인용된 공식 글 조회수는 제외합니다. 한국어만으로 작성자의 국적·거주국을 판정하지 않습니다. X 직접 조회는 접근 오류였습니다.",
+      "supportingUrls": [
+        {
+          "label": "답글 공개 대체 표시",
+          "url": "https://nitter.gq/love_is_cherry/status/2132356031582007428"
+        },
+        {
+          "label": "같은 대화의 행사 일정 원글(조회수 제외)",
+          "url": "https://x.com/love_is_cherry/status/2132285368909332898"
+        }
+      ]
+    },
+    {
+      "id": "make2t:2026-mbc-gayo-global-streaming-ticket",
+      "eventYear": 2026,
+      "region": "ko_unknown",
+      "title": "Muniverse 스트리밍권의 가격·시청 조건·특전 안내",
+      "summary": "해외 시청 가이드가 2026 MBC 가요대제전 Muniverse 스트리밍권의 25,000원 가격, 판매 마감, 일본 시청 제한, 포토카드·배송과 다시보기 조건을 설명합니다. 구매 경험이나 팬 반응은 아닙니다.",
+      "author": "Maket",
+      "platform": "make2t",
+      "language": "한국어",
+      "url": "https://korea.make2t.kr/2026-mbc-gayo-global-streaming-ticket/",
+      "conversationKey": null,
+      "publishedAt": "2026-12-15",
+      "publishedLabel": "2026-12-15 · 게시 시각 미표시",
+      "scope": "streaming",
+      "kind": "guide",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수·재게시·좋아요 미표시",
+      "note": "2026 Muniverse 스트리밍권을 중심으로 구매·시청 조건을 다룬 공개 원문입니다. 외부 가이드의 상품 조건 설명이며 공식 공지를 대체하지 않습니다. 한국어 사용과 해외 시청 안내만으로 발행자 국가·독자 지역을 판정하지 않습니다.",
+      "supportingUrls": []
     }
   ],
   "history": [
-    {
-      "at": "2026-12-17T13:45:21.000+09:00",
-      "kind": "research",
-      "totalPosts": 40,
-      "streamingPosts": 40,
-      "regionCount": 6,
-      "knownViews": 24216,
-      "viewCoverage": 21,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-17T13:50:24.000+09:00",
       "kind": "research",
@@ -3196,6 +3248,17 @@
       "viewCoverage": 23,
       "newPosts": 1,
       "newStreamingPosts": 1
+    },
+    {
+      "at": "2026-12-18T03:47:39.000+09:00",
+      "kind": "research",
+      "totalPosts": 44,
+      "streamingPosts": 44,
+      "regionCount": 6,
+      "knownViews": 58357,
+      "viewCoverage": 24,
+      "newPosts": 2,
+      "newStreamingPosts": 2
     }
   ],
   "methodology": {
