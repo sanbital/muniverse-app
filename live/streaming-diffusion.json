@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-19T13:26:26.000+09:00",
+  "updatedAt": "2026-12-19T13:32:49.000+09:00",
   "researchDate": "2026-12-19",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-19T13:25:09.755+09:00",
-    "lastSuccessAt": "2026-12-19T13:26:26.000+09:00",
-    "note": "13:25 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 검색: Weibo robots 차단, 다른 중국 플랫폼 신규 스트리밍 원문 0건. Facebook·TikTok 웹 검색 robots 차단; Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색은 도구 접근 오류, YouTube 검색 페이지 결과 본문 미표시, Reddit 공개 검색 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 762·세리에매니아 208·이것도봐주마 259·DC 아이돌 컨텐츠 290064 286는 공개 원문에서 재확인. CORTIS 인도네시아 팬베이스 24,514는 X 공개 대체 표시로 재확인; X 원문 직접 조회 제한. 다른 과거 조회수는 기존 값·확인 시점 보존. K‑POP SCOPE 간체·한국어 번역판·KoreanKorea 일본어 일반 방송 가이드·Kpopguidebook 인도네시아 현지화 가이드·공식 계정 대체 표시·KPOP LIVES 행사 소개는 중복 또는 상품 내용 미흡으로 제외. 중국 본토·대만·홍콩·마카오 신규 검증 원문 없음. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-19T13:30:09.799+09:00",
+    "lastSuccessAt": "2026-12-19T13:32:49.000+09:00",
+    "note": "13:30 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 검색: Weibo robots 차단, 다른 중국 플랫폼 신규 스트리밍 원문 0건. Facebook·TikTok 웹 검색 robots 차단; Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색은 도구 접근 오류, YouTube 검색 페이지 결과 본문 미표시, Reddit 공개 검색 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 762·세리에매니아 208·이것도봐주마 259·DC 아이돌 컨텐츠 290064 286는 공개 원문에서 재확인. CORTIS 인도네시아 팬베이스 24,514는 X 공개 대체 표시로 재확인; X 원문 직접 조회 제한. 다른 과거 조회수는 기존 값·확인 시점 보존. K‑POP SCOPE 간체·한국어 번역판·KoreanKorea 일본어 일반 방송 가이드·Kpopguidebook 인도네시아 현지화 가이드·공식 계정 대체 표시·KPOP LIVES 행사 소개는 중복 또는 상품 내용 미흡으로 제외. 香港01 공개 원문에서 홍콩 현지 시간과 Muniverse 해외 중계 안내 확인: 홍콩 매체 노출 1건이며 팬 구매·반응 아님. 중국 본토·대만·마카오 신규 검증 원문 없음. 신규 적격 글 1건."
   },
   "regions": [
     {
@@ -91,11 +91,11 @@
       "id": "hk",
       "label": "홍콩",
       "language": "중국어 번체",
-      "basis": "monitoring_target",
-      "counted": false,
+      "basis": "public_location",
+      "counted": true,
       "domestic": false,
       "monitored": true,
-      "note": "Muniverse 스트리밍 언급 공개 원문 미확보. 확산 확인 지역 수에서 제외합니다."
+      "note": "홍콩 매체 香港01의 공개 기사에 홍콩 현지 시각과 Muniverse 해외 시청 경로가 함께 제시됩니다. 매체 노출이며 현지 팬의 구매·반응을 뜻하지 않습니다."
     },
     {
       "id": "mo",
@@ -1512,20 +1512,36 @@
       "metricCheckLabel": "반응 수치 미표시",
       "note": "공개 원문의 해외 시청 방법 단락에서 Muniverse 글로벌 생중계를 확인. 상품 일정·특전 추후 공지라는 발매 전 정보가 남아 있어 현재 판매 조건으로 사용하지 않습니다. 행사 출연진·현장 관람 설명은 확산 근거에서 제외하며, 영어 기사와 발행자 이름만으로 국가를 배정하지 않습니다. 팬 구매 반응 아님.",
       "supportingUrls": []
+    },
+    {
+      "id": "hk01:60422438",
+      "eventYear": 2026,
+      "region": "hk",
+      "title": "홍콩 香港01의 Muniverse 해외 시청 경로 안내",
+      "summary": "홍콩 매체의 2026 가요대제전 라이브 안내에서 해외 시청 경로로 Muniverse를 명시하고 홍콩 방송 시각을 제시합니다. 티켓 가격·특전·팬 구매 반응은 없습니다.",
+      "author": "朱加曦",
+      "platform": "香港01",
+      "language": "중국어 번체",
+      "url": "https://www.hk01.com/%E7%9F%A5%E6%80%A7%E5%A5%B3%E7%94%9F/60422438/mbc%E6%AD%8C%E8%AC%A0%E5%A4%A7%E7%A5%AD%E5%85%B82026%E9%99%A4%E5%A4%95%E7%9B%B4%E6%92%AD%E6%87%B6%E4%BA%BA%E5%8C%85-karina%E7%8F%89%E8%B1%AA%E6%90%AD%E6%AA%94-37%E7%B5%84%E6%BC%94%E5%87%BA",
+      "conversationKey": null,
+      "publishedAt": "2026-12-16T13:49:00+08:00",
+      "publishedLabel": "2026-12-16 13:49 HKT · 16:05 갱신",
+      "scope": "streaming",
+      "kind": "media_article",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수 미표시",
+      "note": "홍콩 소재 매체와 기사 내 홍콩 시각을 지역 근거로 사용합니다. 작성자나 독자의 국적·실제 구매 또는 시청 여부는 확인되지 않습니다. 기사에 티켓 가격·시청 조건은 없습니다.",
+      "supportingUrls": []
     }
   ],
   "history": [
-    {
-      "at": "2026-12-18T23:30:43.000+09:00",
-      "kind": "research",
-      "totalPosts": 46,
-      "streamingPosts": 46,
-      "regionCount": 6,
-      "knownViews": 58926,
-      "viewCoverage": 27,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-18T23:35:37.000+09:00",
       "kind": "research",
@@ -3362,6 +3378,17 @@
       "viewCoverage": 27,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-19T13:32:49.000+09:00",
+      "kind": "research",
+      "totalPosts": 48,
+      "streamingPosts": 48,
+      "regionCount": 7,
+      "knownViews": 59282,
+      "viewCoverage": 27,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
