@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-19T12:06:14.000+09:00",
+  "updatedAt": "2026-12-19T12:12:40.000+09:00",
   "researchDate": "2026-12-19",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-19T12:05:08.763+09:00",
-    "lastSuccessAt": "2026-12-19T12:06:14.000+09:00",
-    "note": "12:05 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 검색: Weibo robots 차단, 다른 중국 플랫폼 신규 스트리밍 원문 0건. Facebook·TikTok 웹 검색 robots 차단; Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색은 도구 접근 오류, YouTube 검색 페이지 결과 본문 미표시, Reddit 공개 검색 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 762·세리에매니아 208·이것도봐주마 254·DC 아이돌 컨텐츠 290064 284는 공개 원문에서 재확인. CORTIS 인도네시아 팬베이스 24,514는 X 공개 대체 표시로 재확인; X 원문 직접 조회 제한. 다른 과거 조회수는 기존 값·확인 시점 보존. K‑POP SCOPE 한국어판·KoreanKorea 일본어 일반 방송 가이드·Kpopguidebook 인도네시아 현지화 가이드·공식 계정 대체 표시·KPOP LIVES 행사 소개는 중복 또는 상품 내용 미흡으로 제외. 중국 본토·대만·홍콩·마카오 신규 검증 원문 없음. 신규 적격 글 0건."
+    "lastAttemptAt": "2026-12-19T12:10:08.903+09:00",
+    "lastSuccessAt": "2026-12-19T12:12:40.000+09:00",
+    "note": "12:10 KST 공개 조사: 국내 DC·더쿠·MLBPARK·인스티즈·여성시대 공개 부분·네이버/다음 카페/블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard·팬사이트/현지 매체를 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 질의; 중국 본토·대만·홍콩·마카오 각각 및 필리핀·말레이시아·싱가포르·브라질·멕시코 검색. 중국 내부 공개 검색: Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정·영상호·QQ 각각 도구 접근 오류. 도메인별 검색: Weibo robots 차단, 다른 중국 플랫폼 신규 스트리밍 원문 0건. Facebook·TikTok 웹 검색 robots 차단; Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색은 도구 접근 오류, YouTube 검색 페이지 결과 본문 미표시, Reddit 공개 검색 가능; 네이버 카페/블로그·인스티즈 robots 차단, 로그인·비공개 글·SNS 댓글 전수 확인 불가. 더쿠 PLAVE 762·세리에매니아 208·이것도봐주마 254·DC 아이돌 컨텐츠 290064 284는 공개 원문에서 재확인. CORTIS 인도네시아 팬베이스 24,514는 X 공개 대체 표시로 재확인; X 원문 직접 조회 제한. 다른 과거 조회수는 기존 값·확인 시점 보존. REC 축제직캠 YouTube 커뮤니티 게시물과 아셀 X 프로필은 검색 색인에 스트리밍권 안내가 보이나 개별 원문 접근·게시물 ID 확인이 안 되어 미확정. K‑POP SCOPE 한국어판·KoreanKorea 일본어 일반 방송 가이드·Kpopguidebook 인도네시아 현지화 가이드·공식 계정 대체 표시·KPOP LIVES 행사 소개는 중복 또는 상품 내용 미흡으로 제외. 중국 본토·대만·홍콩·마카오 신규 검증 원문 없음. 신규 적격 글 0건."
   },
   "regions": [
     {
@@ -1515,17 +1515,6 @@
     }
   ],
   "history": [
-    {
-      "at": "2026-12-18T22:10:38.000+09:00",
-      "kind": "research",
-      "totalPosts": 46,
-      "streamingPosts": 46,
-      "regionCount": 6,
-      "knownViews": 58919,
-      "viewCoverage": 27,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-18T22:15:33.000+09:00",
       "kind": "research",
@@ -3354,6 +3343,17 @@
     },
     {
       "at": "2026-12-19T12:06:14.000+09:00",
+      "kind": "research",
+      "totalPosts": 47,
+      "streamingPosts": 47,
+      "regionCount": 6,
+      "knownViews": 59275,
+      "viewCoverage": 27,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-19T12:12:40.000+09:00",
       "kind": "research",
       "totalPosts": 47,
       "streamingPosts": 47,
