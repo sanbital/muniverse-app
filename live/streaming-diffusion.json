@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-21T08:13:06.000+09:00",
+  "updatedAt": "2026-12-21T08:18:12.000+09:00",
   "researchDate": "2026-12-21",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-21T08:12:23.000+09:00",
-    "lastSuccessAt": "2026-12-21T08:13:06.000+09:00",
-    "note": "08:12–08:13 KST 공개 조사: 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트/매체 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 각각 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 공개 검색은 각각 도구 접근 오류; 도메인별 웹 검색에서 Weibo robots 차단, 다른 중국 플랫폼 신규 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색 접근 오류, YouTube 검색 본문 미표시, Reddit 공개 검색 가능; 인스티즈·네이버 카페/블로그 일부 robots 차단, 로그인·비공개 글·댓글 전수 확인 불가. 웹 검색 76회(브랜드명 없는 상품 표현 포함) 결과는 기존 공식 글·번역판·행사/방청 소개·2025 자료와 기존 가이드 중심. 이번 후보는 기존 CORTIS 인도네시아 팬 글·PLAVE 티켓 안내 답글·SBS 행사 자료·다국어 번역 가이드로 새 적격 원문 없음. 대만 CATCHPLAY+·일본 U-NEXT의 별도 현지 중계는 앞선 조사에서 확인했으며 Muniverse 스트리밍권 지표에서 제외. 중국 본토·대만·홍콩·마카오 신규 적격 Muniverse 원문·지역 근거 없음. 그 외 기존 글은 재확인 가능한 표시가 없어 이전 수치·metricsCheckedAt 보존. 신규 적격 스트리밍 글 0건, 신규 확인 지역 0곳."
+    "lastAttemptAt": "2026-12-21T08:17:23.000+09:00",
+    "lastSuccessAt": "2026-12-21T08:18:12.000+09:00",
+    "note": "08:17–08:18 KST 공개 조사: 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트/매체 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 각각 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 공개 검색은 각각 도구 접근 오류; 도메인별 웹 검색에서 Weibo robots 차단, 다른 중국 플랫폼 신규 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색 접근 오류, YouTube 검색 본문 미표시, Reddit 공개 검색 가능; 인스티즈·네이버 카페/블로그 일부 robots 차단, 로그인·비공개 글·댓글 전수 확인 불가. 웹 검색 76회(브랜드명 없는 상품 표현 포함) 결과는 기존 공식 글·번역판·행사/방청 소개·2025 자료와 기존 가이드 중심. 이번 후보는 판매 전 포르투갈어 현지화 가이드·기존 다국어 티켓 안내·중국 플랫폼 무관한 영상으로 새 적격 원문 없음. 대만 CATCHPLAY+·일본 U-NEXT의 별도 현지 중계는 앞선 조사에서 확인했으며 Muniverse 스트리밍권 지표에서 제외. 중국 본토·대만·홍콩·마카오 신규 적격 Muniverse 원문·지역 근거 없음. 그 외 기존 글은 재확인 가능한 표시가 없어 이전 수치·metricsCheckedAt 보존. 신규 적격 스트리밍 글 0건, 신규 확인 지역 0곳."
   },
   "regions": [
     {
@@ -1914,17 +1914,6 @@
   ],
   "history": [
     {
-      "at": "2026-12-20T18:17:59.000+09:00",
-      "kind": "research",
-      "totalPosts": 58,
-      "streamingPosts": 58,
-      "regionCount": 7,
-      "knownViews": 74945,
-      "viewCoverage": 32,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
-    {
       "at": "2026-12-20T18:23:03.000+09:00",
       "kind": "research",
       "totalPosts": 58,
@@ -3752,6 +3741,17 @@
     },
     {
       "at": "2026-12-21T08:13:06.000+09:00",
+      "kind": "research",
+      "totalPosts": 60,
+      "streamingPosts": 60,
+      "regionCount": 7,
+      "knownViews": 76366,
+      "viewCoverage": 33,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-21T08:18:12.000+09:00",
       "kind": "research",
       "totalPosts": 60,
       "streamingPosts": 60,
