@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-20T23:22:52+09:00",
+  "updatedAt": "2026-12-20T23:28:34+09:00",
   "researchDate": "2026-12-20",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-20T23:22:09.521+09:00",
-    "lastSuccessAt": "2026-12-20T23:22:52+09:00",
-    "note": "23:22 KST 공개 조사: DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 공개 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트/매체 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오와 동남아·유럽·중남미 별도 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ의 플랫폼 내부 공개 검색은 각각 도구 접근 오류; 도메인별 웹 검색에서 Weibo는 robots 차단, 다른 중국 플랫폼은 신규 적격 원문 확인 불가. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색도 접근 오류, YouTube 검색 본문 미표시, Reddit 공개 검색 가능. 인스티즈·네이버 카페/블로그 일부 robots 차단; 로그인·비공개 글과 댓글 전수 확인 불가. 검색 결과는 기존 공식 계정·동일 글 번역판·2025 자료·상품 언급 없는 행사 소개·기존 Muniverse 시청 가이드 중심. 대기원 중국어 중계 안내는 Muniverse 상품 언급이 없어 제외; A2O SOUL 일정 사이트의 Muniverse 표기는 음악방송 투표이므로 제외; 일본어 소울인 글은 12/4 기준 행사·방청 안내로 판매 중인 스트리밍권 조건·반응은 없어 제외. 중국 본토·대만·홍콩·마카오의 신규 지역 근거와 신규 구매·질문 원문 미확인. 이것도봐주마 이번 열람 후 공개 표시 338·인조이스 11 확인. 이전 반복 열람이 일부 게시글의 표시 조회수를 올린 정황이 있어 이것도봐주마 337과 인조이스 11은 이전 집계값·확인 시점 유지하고 이후 직접 재방문 중단. DC·팬플러스도 같은 이유로 재방문하지 않았으며 기존 지표를 보존; 다른 공개 지표는 이번 실시간 원문 수치를 확인하지 못함. 신규 적격 스트리밍 글 0건, 신규 확인 지역 0곳."
+    "lastAttemptAt": "2026-12-20T23:27:10.007+09:00",
+    "lastSuccessAt": "2026-12-20T23:28:34+09:00",
+    "note": "23:27 KST 공개 조사: 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 공개 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard와 현지 팬사이트/매체 웹 검색. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 및 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 공개 검색은 각각 도구 접근 오류; 도메인별 웹 검색에서 Weibo robots 차단, 다른 중국 플랫폼은 신규 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard 내부 검색 접근 오류, YouTube 검색 본문 미표시, Reddit 공개 검색 가능; 인스티즈·네이버 카페/블로그 일부 robots 차단, 로그인·비공개 글·댓글 전수 확인 불가. YouTube Shorts K-CULTURE 알리미 영상의 공개 원문 HTML에서 2026 Muniverse 유료 라이브패스 설명과 조회수 968·좋아요 20을 확인해 국가 미상 영어권 가이드 1건 추가. 영상의 ANNUAL M PICK 방청 응모 문단은 스트리밍 확산 근거로 해석하지 않음. 기존 공식 계정·동일 글 번역판·2025 자료·상품 언급 없는 행사 소개 제외. 중국 본토·대만·홍콩·마카오 신규 지역 근거 없음. DC·팬플러스·이것도봐주마·인조이스는 모니터링 열람이 표시 조회수에 영향을 줄 수 있어 이번 직접 재방문 없이 이전 수치·metricsCheckedAt 보존. 신규 적격 스트리밍 글 1건, 신규 확인 지역 0곳."
   },
   "regions": [
     {
@@ -1883,20 +1883,36 @@
       "metricCheckLabel": "공개 지표 미표시",
       "note": "Muniverse 해외 시청 경로를 명시한 원문 시청 가이드입니다. 티켓 출시 이전 내용이므로 현재 판매 조건이나 팬 구매 반응으로 해석하지 않습니다. 영어와 같은 기사의 다국어 판본만으로 작성자·독자 지역을 추정하지 않습니다.",
       "supportingUrls": []
+    },
+    {
+      "id": "youtube:p-NKAAhYCIA",
+      "eventYear": 2026,
+      "region": "unknown",
+      "title": "Stray Kids 연말 무대 안내 영상의 Muniverse 유료 라이브패스 설명",
+      "summary": "영상 설명에서 무료 방청 응모와 Muniverse의 2026 가요대제전 유료 스트리밍권을 구분한다. 라이브패스 25,000원, 방송·판매 시간, 일본 제외 제공 지역, VOD 부재와 화질·자막 조건을 안내한다. 구매 후기는 아니다.",
+      "author": "K-CULTURE 알리미",
+      "platform": "YouTube Shorts",
+      "language": "영어",
+      "url": "https://www.youtube.com/shorts/p-NKAAhYCIA",
+      "conversationKey": "youtube:p-NKAAhYCIA",
+      "publishedAt": "2026-12-17T10:52:59+09:00",
+      "publishedLabel": "2026-12-17 10:52 KST · YouTube 공개 메타데이터",
+      "scope": "streaming",
+      "kind": "guide",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": 968,
+        "reposts": null,
+        "likes": 20
+      },
+      "metricsCheckedAt": "2026-12-20",
+      "metricCheckLabel": "2026-12-20 KST YouTube 공개 원문 조회수 968·좋아요 20 직접 확인",
+      "note": "YouTube Shorts 공개 원문의 영상 설명과 videoDetails를 직접 확인. 2026 ANNUAL M PICK 방청 응모 설명은 별개이며, Muniverse 공식 유료 스트리밍권 설명만 이 조사에 해당한다. 채널 운영자의 위치·국적은 확인되지 않았고 구매자 반응 자료는 아니다.",
+      "supportingUrls": []
     }
   ],
   "history": [
-    {
-      "at": "2026-12-20T09:27:51.000+09:00",
-      "kind": "research",
-      "totalPosts": 56,
-      "streamingPosts": 56,
-      "regionCount": 7,
-      "knownViews": 74582,
-      "viewCoverage": 31,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-20T09:32:57.000+09:00",
       "kind": "research",
@@ -3733,6 +3749,17 @@
       "viewCoverage": 32,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-20T23:28:34+09:00",
+      "kind": "research",
+      "totalPosts": 60,
+      "streamingPosts": 60,
+      "regionCount": 7,
+      "knownViews": 76083,
+      "viewCoverage": 33,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
