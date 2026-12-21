@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-22T06:33:13.000+09:00",
+  "updatedAt": "2026-12-22T06:38:14.000+09:00",
   "researchDate": "2026-12-22",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-22T06:32:42.000+09:00",
-    "lastSuccessAt": "2026-12-22T06:33:13.000+09:00",
-    "note": "12/22 06:32–06:33 KST 공개 조사: 플랫폼 내부 검색 25곳, 웹 검색 96개 질의. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 개별 점검. 국내 커뮤니티, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·팬사이트·현지 매체 및 중국 플랫폼별 도메인 검색. Weibo 내부 검색 접근 오류·원문 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 내부 검색 각각 접근 오류, 도메인 검색에서 새 적격 원문 미확인. 기타 SNS·PTT·Dcard·국내 일부 내부 검색도 접근 오류; 로그인·비공개 글·댓글 전수 확인 불가. MovieForest 영문판은 전 실행에 기록한 한국어 원문의 번역본으로 중복 제외. App Store 색인의 2026 스트리밍 리뷰는 원문 확인 실패로 제외. 더쿠 767·Fanplus 670·DC 587 조회수 원문 재확인, 변동 없음. 주요 X 원문 재확인 실패로 기존 수치·시각 보존. 2025 행사·투표·타 상품·소개만 있는 글 제외. 신규 검증 스트리밍 글 0건, 신규 지역 0곳."
+    "lastAttemptAt": "2026-12-22T06:37:41.000+09:00",
+    "lastSuccessAt": "2026-12-22T06:38:14.000+09:00",
+    "note": "12/22 06:37–06:38 KST 공개 조사: 플랫폼 내부 검색 25곳, 웹 검색 96개 질의. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 개별 점검. 국내 커뮤니티, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·팬사이트·현지 매체 및 중국 플랫폼별 도메인 검색. Weibo 내부 검색 접근 오류·원문 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 내부 검색 각각 접근 오류, 도메인 검색에서 새 적격 원문 미확인. 기타 SNS·PTT·Dcard·국내 일부 내부 검색도 접근 오류; 로그인·비공개 글·댓글 전수 확인 불가. 공식 X 미러·다국어 번역은 독립 확산 중복 집계 제외. App Store 색인의 2026 스트리밍 리뷰는 원문 확인 실패로 제외. 더쿠 767·Fanplus 670·DC 587 조회수 원문 재확인, 변동 없음. 주요 X 원문 재확인 실패로 기존 수치·시각 보존. 2025 행사·투표·타 상품·소개만 있는 글 제외. 신규 검증 스트리밍 글 0건, 신규 지역 0곳."
   },
   "regions": [
     {
@@ -2049,17 +2049,6 @@
   ],
   "history": [
     {
-      "at": "2026-12-21T16:38:07.000+09:00",
-      "kind": "research",
-      "totalPosts": 61,
-      "streamingPosts": 61,
-      "regionCount": 7,
-      "knownViews": 76484,
-      "viewCoverage": 33,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
-    {
       "at": "2026-12-21T16:43:10.000+09:00",
       "kind": "research",
       "totalPosts": 61,
@@ -3887,6 +3876,17 @@
     },
     {
       "at": "2026-12-22T06:33:13.000+09:00",
+      "kind": "research",
+      "totalPosts": 64,
+      "streamingPosts": 64,
+      "regionCount": 7,
+      "knownViews": 76668,
+      "viewCoverage": 34,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-22T06:38:14.000+09:00",
       "kind": "research",
       "totalPosts": 64,
       "streamingPosts": 64,
