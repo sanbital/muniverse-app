@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-21T10:17:57.000+09:00",
+  "updatedAt": "2026-12-21T10:23:00.000+09:00",
   "researchDate": "2026-12-21",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-21T10:17:24.000+09:00",
-    "lastSuccessAt": "2026-12-21T10:17:57.000+09:00",
-    "note": "10:17 KST 공개 조사: 플랫폼 내부 공개 검색 25곳 시도 후 웹 검색 88개 질의. 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트·매체 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 검색은 각각 도구 접근 오류; 각 도메인 웹 색인에도 새 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색 접근 오류, Reddit 가능; 로그인·비공개 글·댓글 전수 확인 불가. 결과는 기존 가이드·공식 글·2025 자료 및 대만 별도 현지 중계 중심이며 새 독립 Muniverse 티켓 원문 없음. CORTIS·PLAVE·TWS 기존 글 공개 표시 조회수 변동 없어 이전 수치·metricsCheckedAt 보존. 신규 적격 스트리밍 글 0건, 신규 확인 지역 0곳."
+    "lastAttemptAt": "2026-12-21T10:22:25.000+09:00",
+    "lastSuccessAt": "2026-12-21T10:23:00.000+09:00",
+    "note": "10:22–10:23 KST 공개 조사: 플랫폼 내부 공개 검색 25곳 시도 후 웹 검색 88개 질의. 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트·매체 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 검색은 각각 도구 접근 오류; 각 도메인 웹 색인에도 새 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색 접근 오류, Reddit 가능; 로그인·비공개 글·댓글 전수 확인 불가. 결과는 기존 가이드·공식 글·2025 자료·대만 별도 중계와 11월 기준 미발표 중국어 일정표로, 새 독립 Muniverse 티켓 원문 없음. CORTIS·PLAVE·TWS 기존 글 공개 표시 조회수 변동 없어 이전 수치·metricsCheckedAt 보존. 신규 적격 스트리밍 글 0건, 신규 확인 지역 0곳."
   },
   "regions": [
     {
@@ -1914,17 +1914,6 @@
   ],
   "history": [
     {
-      "at": "2026-12-20T20:23:05.000+09:00",
-      "kind": "research",
-      "totalPosts": 59,
-      "streamingPosts": 59,
-      "regionCount": 7,
-      "knownViews": 75028,
-      "viewCoverage": 32,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
-    {
       "at": "2026-12-20T20:28:16.000+09:00",
       "kind": "research",
       "totalPosts": 59,
@@ -3752,6 +3741,17 @@
     },
     {
       "at": "2026-12-21T10:17:57.000+09:00",
+      "kind": "research",
+      "totalPosts": 60,
+      "streamingPosts": 60,
+      "regionCount": 7,
+      "knownViews": 76461,
+      "viewCoverage": 33,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-21T10:23:00.000+09:00",
       "kind": "research",
       "totalPosts": 60,
       "streamingPosts": 60,
