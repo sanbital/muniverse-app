@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-22T05:19:01.000+09:00",
+  "updatedAt": "2026-12-22T05:23:41.000+09:00",
   "researchDate": "2026-12-22",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-22T05:17:41.000+09:00",
-    "lastSuccessAt": "2026-12-22T05:19:01.000+09:00",
-    "note": "12/22 05:17–05:19 KST 공개 조사: 플랫폼 내부 검색 25곳, 웹 검색 96개 질의. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 개별 점검. 국내 커뮤니티, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·팬사이트·현지 매체 및 중국 플랫폼별 도메인 검색. Weibo 내부 검색 접근 오류·원문 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 내부 검색 각각 접근 오류, 도메인 검색에서 새 적격 원문 미확인. 기타 SNS·PTT·Dcard·국내 일부 내부 검색도 접근 오류; 로그인·비공개 글·댓글 전수 확인 불가. 일본어 여행 매체 원문에서 2026 Muniverse 글로벌 중계 언급 확인, 현지화 가이드로 분류해 지역 수 제외. 더쿠 767·Fanplus 666·DC 585 조회수 변동 없음. 주요 X 원문 재확인 실패로 기존 수치·시각 보존. 2025 행사·투표·타 상품·소개만 있는 글 제외. 신규 검증 스트리밍 언급 글 1건, 신규 확산 지역 0곳."
+    "lastAttemptAt": "2026-12-22T05:22:40.000+09:00",
+    "lastSuccessAt": "2026-12-22T05:23:41.000+09:00",
+    "note": "12/22 05:22–05:23 KST 공개 조사: 플랫폼 내부 검색 25곳, 웹 검색 96개 질의. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 개별 점검. 국내 커뮤니티, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·팬사이트·현지 매체 및 중국 플랫폼별 도메인 검색. Weibo 내부 검색 접근 오류·원문 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 내부 검색 각각 접근 오류, 도메인 검색에서 새 적격 원문 미확인. 기타 SNS·PTT·Dcard·국내 일부 내부 검색도 접근 오류; 로그인·비공개 글·댓글 전수 확인 불가. 일본어 다국어 가이드 원문의 2026 Muniverse 글로벌 중계 안내 확인, 번역판 중복 없이 현지화 가이드로 분류해 지역 수 제외. 더쿠 767·DC 585 변동 없음; Fanplus 원문 조회수 667로 갱신. 주요 X 원문 재확인 실패로 기존 수치·시각 보존. 2025 행사·투표·타 상품·소개만 있는 글 제외. 신규 검증 스트리밍 언급 글 1건, 신규 확산 지역 0곳."
   },
   "regions": [
     {
@@ -1590,11 +1590,11 @@
       "verification": "original",
       "sentiment": "info",
       "metrics": {
-        "views": 666,
+        "views": 667,
         "reposts": null,
         "likes": 1
       },
-      "metricsCheckedAt": "2026-12-22T04:55:26.000+09:00",
+      "metricsCheckedAt": "2026-12-22T05:23:41.000+09:00",
       "metricCheckLabel": "2026-12-21 23:18 KST Fanplus 공개 원문 조회수 658 직접 확인",
       "note": "국내 커뮤니티 한국어 원문 기준이며 작성자의 국적은 미확인입니다. 중국어·영어 페이지는 같은 글의 자동 번역으로 별도 확산·지역으로 세지 않습니다. 게시글 대부분은 행사·라인업 정리이고 Muniverse 중계 안내는 본문 한 문장입니다. 조회수는 이 게시글 전체의 표시값이며 Muniverse 문장만의 노출 수가 아닙니다.",
       "supportingUrls": [
@@ -1982,20 +1982,36 @@
       "metricCheckLabel": "공개 조회수·반응 수치 미표시",
       "note": "원문 2026 가요대제전 문맥에서 Muniverse 글로벌 스트리밍 계획을 직접 확인. 페이지는 관람·교통 안내가 주제이고 Muniverse 티켓 가격·구매 경험을 다루지 않음. 일본 내 U-NEXT 시청 경로와 Muniverse 판매 대상 지역을 혼동하지 않음. 일본어 현지화 가이드로서 확산 지역 수에서는 제외.",
       "supportingUrls": []
+    },
+    {
+      "id": "koreankorea:kpop-awards-winners-dates",
+      "eventYear": 2026,
+      "region": "jp_localized_guide",
+      "title": "KoreanKorea의 Muniverse 글로벌 중계 시청 경로 안내",
+      "summary": "일본어 연말 음악방송 가이드에서 2026 MBC 가요대제전의 Muniverse 글로벌 라이브 중계 예정 사실을 안내합니다. 일본·대만·홍콩 대상 설명이 있지만 Muniverse 스트리밍권 구매나 현지 팬의 반응을 확인한 글은 아닙니다.",
+      "author": "KoreanKorea",
+      "platform": "일본어 여행·K팝 가이드",
+      "language": "일본어",
+      "url": "https://koreankorea.com/jp/kpop-awards-winners-dates/",
+      "conversationKey": "koreankorea:kpop-awards-winners-dates",
+      "publishedAt": "2026-12-19",
+      "publishedLabel": "본문 내용 2026-12-19 갱신 · 자료 12-21 갱신 · 최초 게시일 미표시",
+      "scope": "streaming",
+      "kind": "guide",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수·반응 수치 미표시",
+      "note": "원문 2026 가요대제전의 Muniverse 글로벌 라이브 시청 안내 부분을 직접 확인. 일본어·번체·간체·영어 등 번역판은 같은 발행처의 한 글로 집계. 일본·대만·홍콩 팬의 자발 구매 또는 해당 지역 판매 가능성의 증거가 아니므로 현지화 가이드로 분류. 시청 세부 정보 '추후 공지'는 현재 판매 조건으로 취급하지 않음.",
+      "supportingUrls": []
     }
   ],
   "history": [
-    {
-      "at": "2026-12-21T15:23:11.000+09:00",
-      "kind": "research",
-      "totalPosts": 61,
-      "streamingPosts": 61,
-      "regionCount": 7,
-      "knownViews": 76481,
-      "viewCoverage": 33,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-21T15:28:08.000+09:00",
       "kind": "research",
@@ -3829,6 +3845,17 @@
       "streamingPosts": 62,
       "regionCount": 7,
       "knownViews": 76661,
+      "viewCoverage": 33,
+      "newPosts": 1,
+      "newStreamingPosts": 1
+    },
+    {
+      "at": "2026-12-22T05:23:41.000+09:00",
+      "kind": "research",
+      "totalPosts": 63,
+      "streamingPosts": 63,
+      "regionCount": 7,
+      "knownViews": 76662,
       "viewCoverage": 33,
       "newPosts": 1,
       "newStreamingPosts": 1
