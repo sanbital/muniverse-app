@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-21T12:23:04.000+09:00",
+  "updatedAt": "2026-12-21T12:29:09.000+09:00",
   "researchDate": "2026-12-21",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-21T12:22:26.000+09:00",
-    "lastSuccessAt": "2026-12-21T12:23:04.000+09:00",
-    "note": "12:22–12:23 KST 공개 조사: 플랫폼 내부 공개 검색 25곳 시도 후 웹 검색 96개 질의. 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트·매체 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 검색은 각각 도구 접근 오류; 각 도메인 웹 색인에도 새 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색 접근 오류, Reddit 가능; 로그인·비공개 글·댓글 전수 확인 불가. 이전 조사 대비 새 원문 검색 결과 없이 적격 신규 원문 미확인. CORTIS·PLAVE·TWS 기존 글 공개 표시 조회수 변동 없어 기존 수치·metricsCheckedAt 보존. 신규 적격 스트리밍 글 0건, 신규 확인 지역 0곳."
+    "lastAttemptAt": "2026-12-21T12:27:28.000+09:00",
+    "lastSuccessAt": "2026-12-21T12:29:09.000+09:00",
+    "note": "12:27–12:29 KST 공개 조사: 플랫폼 내부 공개 검색 25곳 시도 후 웹 검색 96개 질의. 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트·매체 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 검색은 각각 도구 접근 오류; 각 도메인 웹 색인에도 새 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색 접근 오류, Reddit 가능; 로그인·비공개 글·댓글 전수 확인 불가. 인도네시아 대상 K-pop Guidebook 원문에서 12/21 갱신된 Muniverse 티켓 가격·판매 마감·시청 조건 확인, 현지화 가이드로 지역 확산 수에는 제외. CORTIS·PLAVE·TWS 기존 글 공개 표시 조회수 변동 없어 기존 수치·metricsCheckedAt 보존. 신규 적격 스트리밍 글 1건, 신규 확인 지역 0곳."
   },
   "regions": [
     {
@@ -151,6 +151,15 @@
       "counted": false,
       "domestic": false,
       "note": "한국어 사용과 팬 영상 채널 이름만으로 작성자의 국적·거주국을 판정하지 않습니다."
+    },
+    {
+      "id": "id_localized_guide",
+      "label": "인도네시아 대상 안내",
+      "language": "인도네시아어",
+      "basis": "localized_guide",
+      "counted": false,
+      "domestic": false,
+      "note": "인도네시아 현지 시간과 Muniverse 스트리밍권을 안내한 기사입니다. 현지 팬의 구매·반응 또는 실제 도달 국가는 확인되지 않았습니다."
     }
   ],
   "posts": [
@@ -1910,20 +1919,36 @@
       "metricCheckLabel": "2026-12-20 KST YouTube 공개 원문 조회수 968·좋아요 20 직접 확인",
       "note": "YouTube Shorts 공개 원문의 영상 설명과 videoDetails를 직접 확인. 2026 ANNUAL M PICK 방청 응모 설명은 별개이며, Muniverse 공식 유료 스트리밍권 설명만 이 조사에 해당한다. 채널 운영자의 위치·국적은 확인되지 않았고 구매자 반응 자료는 아니다.",
       "supportingUrls": []
+    },
+    {
+      "id": "kpopguidebook:mbc-gayo-daejejeon-2026-jam-tayang-wib",
+      "eventYear": 2026,
+      "region": "id_localized_guide",
+      "title": "인도네시아 시간·Muniverse 라이브 티켓 안내",
+      "summary": "인도네시아 시간 기준 생중계 시작 시각과 Muniverse 티켓 가격·판매 마감·일본 제외·다시보기 미제공을 안내합니다. 12월 21일 원문 갱신에서 공개 상품 정보를 확인했습니다.",
+      "author": "K-pop Guidebook",
+      "platform": "웹 가이드",
+      "language": "인도네시아어",
+      "url": "https://www.kpopguidebook.com/2026/12/mbc-gayo-daejejeon-2026-jam-tayang-wib.html",
+      "conversationKey": null,
+      "publishedAt": "2026-12-05",
+      "publishedLabel": "2026-12-05 게시·12-21 갱신 · 시각 미표시",
+      "scope": "streaming",
+      "kind": "guide",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 지표 미표시",
+      "note": "브라질·멕시코 가이드와 같은 발행처의 인도네시아 대상 안내. 현지 팬 수요·구매 후기로 해석하지 않으며 언어별 변환본은 중복 집계하지 않습니다.",
+      "supportingUrls": []
     }
   ],
   "history": [
-    {
-      "at": "2026-12-20T22:28:20.000+09:00",
-      "kind": "research",
-      "totalPosts": 59,
-      "streamingPosts": 59,
-      "regionCount": 7,
-      "knownViews": 75113,
-      "viewCoverage": 32,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-20T22:35:08+09:00",
       "kind": "research",
@@ -3760,6 +3785,17 @@
       "viewCoverage": 33,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-21T12:29:09.000+09:00",
+      "kind": "research",
+      "totalPosts": 61,
+      "streamingPosts": 61,
+      "regionCount": 7,
+      "knownViews": 76464,
+      "viewCoverage": 33,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
