@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-21T20:49:17.000+09:00",
+  "updatedAt": "2026-12-21T20:53:58.000+09:00",
   "researchDate": "2026-12-21",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-21T20:47:34.000+09:00",
-    "lastSuccessAt": "2026-12-21T20:49:17.000+09:00",
-    "note": "20:47–20:49 KST 공개 조사: 플랫폼 내부 공개 검색 25곳과 웹 검색 103개 질의. DC·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard 및 현지 매체·팬사이트 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 및 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo 내부 검색은 접근 오류, 원문 도메인은 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ도 각각 내부 검색 도구 오류. Bilibili 후보 원문 접근 오류, Sina 공개 원문은 공연 일정뿐. 각 도메인 웹 검색에서 새 적격 스트리밍 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색도 접근 오류, Reddit·DC 및 일부 공개 원문 열람 가능; 로그인·비공개 글·댓글 전수 확인 불가. 더쿠 PLAVE 검색 결과는 기존 기록, 원문 재확인 불가; 2025 행사·투표·다국어 번역·공식 미러·행사 소개는 제외. CORTIS·TWS·DC 공개 조회수 변동 없음. PLAVE 대체 표시 6,305는 이전 확인값 6,332보다 낮고 최신성 불명으로 이전값·metricsCheckedAt 보존. 신규 검증 스트리밍 글 0건, 신규 확인 지역 0곳."
+    "lastAttemptAt": "2026-12-21T20:52:34.000+09:00",
+    "lastSuccessAt": "2026-12-21T20:53:58.000+09:00",
+    "note": "20:52–20:53 KST 공개 조사: 플랫폼 내부 공개 검색 25곳과 웹 검색 96개 질의. DC·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard 및 현지 매체·팬사이트 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어 및 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo 내부 검색은 접근 오류, 원문 도메인은 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ도 각각 내부 검색 도구 오류, 도메인 웹 검색에서 새 적격 원문 미확인. Bilibili 원문 접근 오류. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색도 접근 오류, Reddit·DC 및 일부 공개 원문 열람 가능; 로그인·비공개 글·댓글 전수 확인 불가. 2025 행사·투표·다국어 번역·공식 미러·행사 소개 제외. CORTIS 팬베이스 X 공개 대체 표시 조회수 24,931(+79), DC 원문 568(+1) 확인. TWS 5,027 변동 없음. PLAVE 대체 표시 6,305는 이전 확인값 6,332보다 낮고 최신성 불명으로 이전값·metricsCheckedAt 보존. Fanplus 공개 표시 26은 이전 31보다 낮아 보존. 신규 검증 스트리밍 글 0건, 신규 확인 지역 0곳."
   },
   "regions": [
     {
@@ -847,8 +847,8 @@
       "scope": "streaming",
       "kind": "community_post",
       "verification": "original",
-      "metricsCheckedAt": "2026-12-21T20:23:10.000+09:00",
-      "metricCheckLabel": "2026-12-21 20:23 KST 공개 원문 조회수 567 직접 확인",
+      "metricsCheckedAt": "2026-12-21T20:53:58.000+09:00",
+      "metricCheckLabel": "2026-12-21 20:53 KST 공개 원문 조회수 568 직접 확인",
       "supportingUrls": [
         {
           "label": "본문에 공유된 공식 판매 공지",
@@ -866,7 +866,7 @@
       "publishedLabel": "2026-12-14 19:31:51 KST",
       "sentiment": "info",
       "metrics": {
-        "views": 567,
+        "views": 568,
         "reposts": null,
         "likes": null
       },
@@ -1324,12 +1324,12 @@
       "verification": "original",
       "sentiment": "info",
       "metrics": {
-        "views": 24852,
+        "views": 24931,
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-21T07:43:27.000+09:00",
-      "metricCheckLabel": "2026-12-21 07:43 KST 공개 원문 24,852(X 공개 대체 표시)",
+      "metricsCheckedAt": "2026-12-21T20:53:58.000+09:00",
+      "metricCheckLabel": "2026-12-21 20:53 KST 공개 원문 24,931(X 공개 대체 표시)",
       "note": "계정이 인도네시아 팬베이스라고 표방하며 글은 인도네시아어입니다. 작성자의 국적·실제 시청자 지역은 미확인입니다. X 직접 조회는 접근 오류였고 해당 게시물의 공개 대체 표시에서 본문·답글·조회수를 확인했습니다. 원글에 Muniverse 글로벌 중계 경로가 명시되어 있어 원글 표시 조회수를 집계했으며, 고유 도달·구매자 수는 아닙니다.",
       "supportingUrls": [
         {
@@ -1949,17 +1949,6 @@
     }
   ],
   "history": [
-    {
-      "at": "2026-12-21T06:53:06.000+09:00",
-      "kind": "research",
-      "totalPosts": 60,
-      "streamingPosts": 60,
-      "regionCount": 7,
-      "knownViews": 76086,
-      "viewCoverage": 33,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-21T06:58:15.000+09:00",
       "kind": "research",
@@ -3793,6 +3782,17 @@
       "streamingPosts": 61,
       "regionCount": 7,
       "knownViews": 76510,
+      "viewCoverage": 33,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-21T20:53:58.000+09:00",
+      "kind": "research",
+      "totalPosts": 61,
+      "streamingPosts": 61,
+      "regionCount": 7,
+      "knownViews": 76590,
       "viewCoverage": 33,
       "newPosts": 0,
       "newStreamingPosts": 0
