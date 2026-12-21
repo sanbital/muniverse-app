@@ -1,4 +1,4 @@
-const CACHE = 'muniverse-pm-static-v38'
+const CACHE = 'muniverse-pm-static-v39'
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE)
