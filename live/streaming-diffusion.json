@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-21T18:03:10.000+09:00",
+  "updatedAt": "2026-12-21T18:09:37.000+09:00",
   "researchDate": "2026-12-21",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-21T18:02:31.000+09:00",
-    "lastSuccessAt": "2026-12-21T18:03:10.000+09:00",
-    "note": "18:02–18:03 KST 공개 조사: 플랫폼 내부 공개 검색 25곳 시도 후 웹 검색 96개 질의. 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트·매체 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 검색은 각각 도구 접근 오류; 각 도메인 웹 검색에서 새 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색 접근 오류, Reddit 가능; 로그인·비공개 글·댓글 전수 확인 불가. 새로 검색에 나타난 PLAVE 팬 원글은 기존 스트리밍 공지 답글과 동일 대화이며 공식 계정 미러는 별도 자발 확산이 아님. 번체 일정 가이드는 원문 미검증 후보 유지. 기존 인도네시아 현지화 가이드는 지역 확산 수에서 제외 유지. CORTIS·PLAVE·TWS·DC 기존 글 공개 표시 조회수 변동 없어 기존 수치·metricsCheckedAt 보존. 신규 검증 스트리밍 글 0건, 신규 확인 지역 0곳."
+    "lastAttemptAt": "2026-12-21T18:07:33.000+09:00",
+    "lastSuccessAt": "2026-12-21T18:09:37.000+09:00",
+    "note": "18:07–18:09 KST 공개 조사: 플랫폼 내부 공개 검색 25곳 시도 후 웹 검색 96개 질의. 국내 DC·팬플러스·더쿠·MLBPARK·인스티즈·여성시대 공개 영역·네이버/다음 카페·블로그·네이트판·에펨코리아·디미토리·아카라이브, X·Threads·Facebook·Instagram·TikTok·YouTube·Reddit·공개 Telegram·PTT·Dcard 및 현지 팬사이트·매체 점검. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어, 중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 개별 검색. Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗 공개 계정/영상호·QQ 내부 검색은 각각 도구 접근 오류; 도메인 웹 검색에서 새 적격 원문 미확인. Facebook·Instagram·TikTok·Threads·X·PTT·Dcard·YouTube 및 DC·더쿠·인스티즈·네이버·다음 내부 검색 접근 오류, Reddit 가능; 로그인·비공개 글·댓글 전수 확인 불가. 번체 일정 가이드는 원문 접근 실패로 후보 유지. 검색 신규 결과는 공식 계정 미러 또는 행사 소개로, 독립 자발 확산에 미포함. 기존 인도네시아 현지화 가이드는 지역 확산 수에서 제외 유지. CORTIS·PLAVE·TWS·DC 기존 글 공개 표시 조회수 변동 없어 기존 수치·metricsCheckedAt 보존. 신규 검증 스트리밍 글 0건, 신규 확인 지역 0곳."
   },
   "regions": [
     {
@@ -1950,17 +1950,6 @@
   ],
   "history": [
     {
-      "at": "2026-12-21T04:07:59+09:00",
-      "kind": "research",
-      "totalPosts": 60,
-      "streamingPosts": 60,
-      "regionCount": 7,
-      "knownViews": 76086,
-      "viewCoverage": 33,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
-    {
       "at": "2026-12-21T04:12:57+09:00",
       "kind": "research",
       "totalPosts": 60,
@@ -3788,6 +3777,17 @@
     },
     {
       "at": "2026-12-21T18:03:10.000+09:00",
+      "kind": "research",
+      "totalPosts": 61,
+      "streamingPosts": 61,
+      "regionCount": 7,
+      "knownViews": 76486,
+      "viewCoverage": 33,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-21T18:09:37.000+09:00",
       "kind": "research",
       "totalPosts": 61,
       "streamingPosts": 61,
