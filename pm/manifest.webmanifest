@@ -1,7 +1,7 @@
 {
   "name": "뮤니버스 업무",
   "short_name": "업무",
-  "start_url": "./#/today",
+  "start_url": "./#/daily",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",

@@ -1,0 +1,4 @@
+/* 기존 화면(팀·캘린더·게시물 검수·확인함)을 새 디자인 기준에 맞춤 */
+:root{font-size:14px;color:#16181d;background:#f6f7f8}body{background:#f6f7f8;word-break:keep-all;overflow-wrap:anywhere}h1{font-size:20px}h2{font-size:15px}
+.panel,.login-card{background:#fff;border-color:#e5e7eb;border-radius:8px}.left-nav,.topbar{background:#fff;border-color:#e5e7eb}.left-nav a.active{background:#f1f2f4}
+.pm-next{position:sticky;top:0;z-index:20;display:flex;gap:4px;align-items:center;background:#fff;border-bottom:1px solid #e5e7eb;padding:6px 14px;overflow-x:auto}.pm-next a{flex:none;color:#5b6270;text-decoration:none;font-size:14px;min-height:36px;display:flex;align-items:center;padding:0 10px;border-radius:6px}.pm-next a:hover{background:#f1f2f4}
