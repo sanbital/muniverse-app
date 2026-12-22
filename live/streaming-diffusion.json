@@ -8,9 +8,9 @@
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-22T15:28:02.000+09:00",
-    "lastSuccessAt": "2026-12-22T15:28:22.000+09:00",
-    "note": "12/22 15:28–15:28 KST 공개 조사: 플랫폼 내부 검색 25곳, 웹 검색 96개 기본 질의와 최근 1일 4개 질의. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 개별 점검. 국내 커뮤니티, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·팬사이트·현지 매체 및 중국 플랫폼별 도메인 검색. Weibo 내부 검색 접근 오류·원문 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 내부 검색 각각 접근 오류, 도메인 검색에서 새 적격 원문 미확인. 기타 SNS·PTT·Dcard·국내 일부 내부 검색도 접근 오류; 로그인·비공개 글·댓글 전수 확인 불가. 새로 노출된 Bilibili CORTIS 영상은 직캠으로 2026 Muniverse 스트리밍권과 무관해 제외. 더쿠 768·Fanplus 680·DC 610·이봐협 362 조회수 원문 재확인. 주요 X 원문 재확인 실패로 기존 수치·시각 보존. 신규 검증 스트리밍 글 0건, 신규 지역 0곳."
+    "lastAttemptAt": "2026-12-22T15:33:01.000+09:00",
+    "lastSuccessAt": "2026-12-22T15:33:24.000+09:00",
+    "note": "12/22 15:33–15:33 KST 공개 조사: 플랫폼 내부 검색 25곳, 웹 검색 96개 기본 질의와 최근 1일 4개 질의. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 개별 점검. 국내 커뮤니티, Facebook·Instagram·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·팬사이트·현지 매체 및 중국 플랫폼별 도메인 검색. Weibo 내부 검색 접근 오류·원문 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 내부 검색 각각 접근 오류, 도메인 검색에서 새 적격 원문 미확인. 기타 SNS·PTT·Dcard·국내 일부 내부 검색도 접근 오류; 로그인·비공개 글·댓글 전수 확인 불가. MLBPARK 2013 행사, 일본 K-POP STARS의 U-NEXT 별도 상품, ANNUAL M PICK 공식 X는 제외; 더쿠 목록·Muniverse 프로필 미러·FAQ는 신규 원문 아님. 더쿠 768·Fanplus 680·DC 610·이봐협 362 조회수 원문 재확인. 주요 X 원문 재확인 실패로 기존 수치·시각 보존. 신규 검증 스트리밍 글 0건, 신규 지역 0곳."
   },
   "regions": [
     {
@@ -613,8 +613,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-22T15:28:22.000+09:00",
-      "metricCheckLabel": "2026-12-22 15:28 KST 이것도봐주마 협회 공개 원문 조회수 362 직접 확인",
+      "metricsCheckedAt": "2026-12-22T15:33:24.000+09:00",
+      "metricCheckLabel": "2026-12-22 15:33 KST 이것도봐주마 협회 공개 원문 조회수 362 직접 확인",
       "note": "댓글5개 작성자는 원글 포함3명. 영어판은 자동 번역이며 별도 해외 반응 아님",
       "supportingUrls": []
     },
@@ -694,8 +694,8 @@
         "reposts": null,
         "likes": null
       },
-      "metricsCheckedAt": "2026-12-22T15:28:22.000+09:00",
-      "metricCheckLabel": "2026-12-22 15:28 KST 더쿠 공개 원문 조회수 768 직접 확인",
+      "metricsCheckedAt": "2026-12-22T15:33:24.000+09:00",
+      "metricCheckLabel": "2026-12-22 15:33 KST 더쿠 공개 원문 조회수 768 직접 확인",
       "note": "본문과 댓글 11개를 확인했습니다. 과거 끊김을 회상하는 댓글은 2026 행사 시청 후기가 아닙니다. 밤비 게시판의 동일 공식 공지 링크 재공유는 관련 링크로만 남기고 별도 확산 글·조회수로 합산하지 않습니다.",
       "supportingUrls": [
         {
@@ -856,8 +856,8 @@
       "scope": "streaming",
       "kind": "community_post",
       "verification": "original",
-      "metricsCheckedAt": "2026-12-22T15:28:22.000+09:00",
-      "metricCheckLabel": "2026-12-22 15:28 KST DC 공개 원문 조회수 610 직접 확인",
+      "metricsCheckedAt": "2026-12-22T15:33:24.000+09:00",
+      "metricCheckLabel": "2026-12-22 15:33 KST DC 공개 원문 조회수 610 직접 확인",
       "supportingUrls": [
         {
           "label": "본문에 공유된 공식 판매 공지",
@@ -1594,8 +1594,8 @@
         "reposts": null,
         "likes": 1
       },
-      "metricsCheckedAt": "2026-12-22T15:28:22.000+09:00",
-      "metricCheckLabel": "2026-12-22 15:28 KST Fanplus 공개 원문 조회수 680 직접 확인",
+      "metricsCheckedAt": "2026-12-22T15:33:24.000+09:00",
+      "metricCheckLabel": "2026-12-22 15:33 KST Fanplus 공개 원문 조회수 680 직접 확인",
       "note": "국내 커뮤니티 한국어 원문 기준이며 작성자의 국적은 미확인입니다. 중국어·영어 페이지는 같은 글의 자동 번역으로 별도 확산·지역으로 세지 않습니다. 게시글 대부분은 행사·라인업 정리이고 Muniverse 중계 안내는 본문 한 문장입니다. 조회수는 이 게시글 전체의 표시값이며 Muniverse 문장만의 노출 수가 아닙니다.",
       "supportingUrls": [
         {
@@ -2048,17 +2048,6 @@
     }
   ],
   "history": [
-    {
-      "at": "2026-12-22T01:33:45.000+09:00",
-      "kind": "research",
-      "totalPosts": 61,
-      "streamingPosts": 61,
-      "regionCount": 7,
-      "knownViews": 76639,
-      "viewCoverage": 33,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-22T01:38:51.000+09:00",
       "kind": "research",
@@ -3887,6 +3876,17 @@
     },
     {
       "at": "2026-12-22T15:28:22.000+09:00",
+      "kind": "research",
+      "totalPosts": 64,
+      "streamingPosts": 64,
+      "regionCount": 7,
+      "knownViews": 76727,
+      "viewCoverage": 34,
+      "newPosts": 0,
+      "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-22T15:33:24.000+09:00",
       "kind": "research",
       "totalPosts": 64,
       "streamingPosts": 64,
