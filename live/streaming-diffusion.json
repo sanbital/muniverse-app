@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-23T13:51:14.000+09:00",
+  "updatedAt": "2026-12-23T13:56:27.000+09:00",
   "researchDate": "2026-12-23",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-23T13:50:01.000+09:00",
-    "lastSuccessAt": "2026-12-23T13:51:14.000+09:00",
-    "note": "12/23 13:50~13:51 KST 공개 조사: 내부 공개 검색 12곳 시도, 플랫폼 도메인별 웹 검색 32곳, 국가·언어 20개와 최근 2일 6개 질의 수행. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 각각 점검. Facebook·Instagram·Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·국내 커뮤니티·팬사이트·현지 매체 도메인 검색. Weibo 내부 검색 오류·원문 robots 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 각각 내부 검색 접근 오류 및 도메인 검색 신규 적격 원문 미확인. PTT·Dcard 내부 검색 오류; Facebook·TikTok·인스티즈·네이버·다음 일부 접근 제한, 로그인·비공개·댓글 전수 확인 불가. 신규 검증 스트리밍 글 0건, 신규 지역 0곳. 검색된 더쿠 2025 티켓 글과 투표·공식 글 미러 제외. 더쿠 768·Fanplus 683·DC 621·이봐협 370 공개 원문 표시 재확인(변동 없음), X 상위 5개 원문 접근 실패로 기존 수치·시각 보존."
+    "lastAttemptAt": "2026-12-23T13:54:58.000+09:00",
+    "lastSuccessAt": "2026-12-23T13:56:27.000+09:00",
+    "note": "12/23 13:55~13:56 KST 공개 조사: 중국 플랫폼 등 내부 공개 검색 12곳 시도, 도메인별 웹 검색 32곳, 국가·언어별 20개 및 최근 2일 6개 질의 수행. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미 각각 점검. Facebook·Instagram·Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·국내 커뮤니티·팬사이트·현지 매체 도메인 검색. Weibo 내부 검색 오류·원문 robots 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 각각 내부 검색 접근 오류 및 도메인 검색 신규 적격 원문 미확인. PTT·Dcard 내부 검색 오류; Facebook·TikTok·인스티즈·네이버·다음 일부 접근 제한, 로그인·비공개·댓글 전수 확인 불가. K-Pop Stage의 한국 거주 팬 작성 영어 시청 가이드 신규 1건 원문 확인; 기사의 잘못된 라인업 정보는 확산 근거로 사용하지 않음. 신규 지역 0곳. 더쿠 768·Fanplus 683·DC 621·이봐협 370 공개 원문 표시 재확인(변동 없음), X 상위 5개 원문 접근 실패로 이전 수치·시각 보존. 공식 글 미러·투표·2025 행사 제외."
   },
   "regions": [
     {
@@ -2104,20 +2104,41 @@
       "publishedLabel": "2026-12-22 18:50 CET · 원문 표기",
       "note": "프랑스 대상 .fr 매체의 프랑스 시청 방법과 현지 시각 안내로 분류합니다. 작성자의 국적·실제 구매 여부는 확인되지 않았습니다. 행사 라인업 외에 유료 이용권 가격·시청 조건을 별도 단락으로 설명하며 팬 자발 구매 반응은 아닙니다.",
       "supportingUrls": []
+    },
+    {
+      "id": "thekpopstage:mbc-gayo-daejejeon-2026-time-lineup-how-to-watch",
+      "eventYear": 2026,
+      "region": "kr",
+      "title": "K-Pop Stage의 Muniverse 스트리밍권 가격·시청 조건 안내",
+      "summary": "한국 거주라고 밝힌 팬 매체가 2026 가요대제전 Muniverse 라이브 티켓 25,000원, 판매 마감, 일본 제외 송출, 자막·화질과 VOD 미제공 조건을 안내합니다. 구매 후기나 판매량 자료는 아닙니다.",
+      "author": "Dal",
+      "platform": "K-Pop Stage",
+      "language": "영어",
+      "url": "https://thekpopstage.com/mbc-gayo-daejejeon-2026-time-lineup-how-to-watch/",
+      "conversationKey": null,
+      "publishedAt": "2026-12-21",
+      "publishedLabel": "2026-12-21 · 게시 시각 미표시",
+      "scope": "streaming",
+      "kind": "guide",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수·재게시·좋아요 미표시",
+      "note": "원문 How to watch 단락에서 2026 Muniverse 스트리밍권 가격·판매 마감·시청 조건을 확인했습니다. 필자는 About에서 한국에 거주하는 팬이라고 자기소개해 한국으로 분류하되 국적·독자 위치·구매 여부는 추측하지 않습니다. 기사 라인업은 공식 발표와 불일치하는 항목이 있어 확정 출연진 근거로 사용하지 않습니다. 팬의 자발적 구매 반응이 아닌 시청 가이드입니다.",
+      "supportingUrls": [
+        {
+          "label": "필자의 한국 거주 자기소개",
+          "url": "https://thekpopstage.com/about/"
+        }
+      ]
     }
   ],
   "history": [
-    {
-      "at": "2026-12-22T05:03:26.000+09:00",
-      "kind": "research",
-      "totalPosts": 61,
-      "streamingPosts": 61,
-      "regionCount": 7,
-      "knownViews": 76659,
-      "viewCoverage": 33,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-22T05:08:37.000+09:00",
       "kind": "research",
@@ -3954,6 +3975,17 @@
       "viewCoverage": 34,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-23T13:56:27.000+09:00",
+      "kind": "research",
+      "totalPosts": 67,
+      "streamingPosts": 67,
+      "regionCount": 7,
+      "knownViews": 76749,
+      "viewCoverage": 34,
+      "newPosts": 1,
+      "newStreamingPosts": 1
     }
   ],
   "methodology": {
