@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "eventYear": 2026,
   "campaign": "2026 MBC 가요대제전 스트리밍권",
-  "updatedAt": "2026-12-22T18:38:45.000+09:00",
-  "researchDate": "2026-12-22",
+  "updatedAt": "2026-12-23T13:37:23.000+09:00",
+  "researchDate": "2026-12-23",
   "collection": {
     "intervalMinutes": 5,
     "cadenceStartedAt": "2026-12-16T15:07:48+09:00",
     "status": "partial",
-    "lastAttemptAt": "2026-12-22T18:38:01.000+09:00",
-    "lastSuccessAt": "2026-12-22T18:38:45.000+09:00",
-    "note": "12/22 18:38 KST 공개 조사: 중국 플랫폼 등 내부 검색 12곳 시도, 플랫폼별 웹 검색 32개와 지역·언어별 20개, 최근 2일 6개 질의 수행. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 개별 점검. Facebook·Instagram·Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·국내 커뮤니티·팬사이트·현지 매체 도메인 검색. Weibo 내부 검색 접근 오류 및 원문 robots.txt 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 내부 검색 각각 접근 오류, 도메인 검색에서 새 적격 원문 미확인. PTT·Dcard 내부 검색도 접근 오류; Facebook·TikTok·인스티즈·네이버 일부 원문 접근 제한, 로그인·비공개 글·댓글 전수 확인 불가. Sina TUIDE 일정과 DC 하츠투하츠 판매 안내는 기존 기록, 신규 검색 결과의 투표·2025 영상·공식 글 미러는 제외. 더쿠 768·Fanplus 683·DC 616·이봐협 368 조회수 공개 원문 재확인. 주요 X 원문 접근 실패로 기존 수치·시각 보존. 신규 검증 스트리밍 글 0건, 신규 지역 0곳."
+    "lastAttemptAt": "2026-12-23T13:33:52.703+09:00",
+    "lastSuccessAt": "2026-12-23T13:37:23.000+09:00",
+    "note": "12/23 13:33~13:37 KST 공개 조사: 중국 등 플랫폼 내부 공개 검색 12곳 시도, 도메인별 웹 검색 32곳, 국가·언어별 20개와 최근·가격/구매 14개 질의 수행. 한국어·영어·일본어·간체·번체·태국어·인도네시아어·베트남어·이탈리아어·프랑스어·스페인어·포르투갈어로 한국·일본·중국 본토·대만·홍콩·마카오·동남아·유럽·중남미를 별도 점검. Facebook·Instagram·Weibo·샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ·TikTok·X·Threads·YouTube·Reddit·Telegram·PTT·Dcard·국내 커뮤니티·팬사이트·매체 검색. Weibo 내부 검색 오류·원문 robots 차단; 샤오홍슈·더우인·빌리빌리·콰이쇼우·즈후·티에바·토우탸오·위챗·QQ 각각 내부 검색 접근 오류 및 도메인 검색 신규 적격 원문 미확인. PTT·Dcard 내부 검색 오류; Facebook·TikTok·인스티즈·네이버·다음 일부 접근 제한, 로그인·비공개·댓글 전수 확인 불가. 공개 원문에서 한국 IMR 기사와 프랑스 DL GAMING 기사 신규 2건 확인; IMR 영문판 중복 제외, 기존 라파 글 재확인, 신규 지역 0곳. 주요 원문 더쿠 768·Fanplus 683·DC 616·이봐협 368 표시값 재확인(변동 없음). X 상위 원문 접근 실패로 기존 수치·시각 보존. 검색색인·공식 글 미러·투표·2025 행사 제외."
   },
   "regions": [
     {
@@ -2045,20 +2045,68 @@
           "url": "https://movieforest.co.kr/kr/about/"
         }
       ]
+    },
+    {
+      "eventYear": 2026,
+      "conversationKey": null,
+      "scope": "streaming",
+      "kind": "media_article",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수·재게시·좋아요 미표시",
+      "id": "imr:mbc-gayo-daejejeon-2026-ticket-live",
+      "region": "kr",
+      "title": "IMR의 Muniverse 스트리밍권 가격·시청 조건 안내",
+      "summary": "한국 매체 IMR의 원문이 2026 가요대제전 Muniverse 생중계권 25,000원, 판매 마감, 시청 기기·지역·자막, VOD 미제공 조건을 안내합니다. 팬 구매 후기나 관객 수는 아닙니다.",
+      "author": "IMR Editor",
+      "platform": "IMR",
+      "language": "한국어",
+      "url": "https://imr.kr/2026/12/18/mbc-gayo-daejejeon-2026-ticket-live/",
+      "publishedAt": "2026-12-18",
+      "publishedLabel": "2026-12-18 · 게시 시각 미표시(12-20 수정)",
+      "note": "한국 매체 원문에서 행사 출연진 소개와 구분되는 스트리밍권 가격·판매 마감·시청 조건 단락을 확인했습니다. 영문판은 같은 기사의 번역으로 중복 집계하지 않습니다. 기자·독자 국적이나 구매 여부는 확인되지 않았습니다.",
+      "supportingUrls": [
+        {
+          "label": "같은 기사의 영문판(중복 제외)",
+          "url": "https://imr.kr/en/mbc-gayo-2026-ilsan-tickets/"
+        }
+      ]
+    },
+    {
+      "eventYear": 2026,
+      "conversationKey": null,
+      "scope": "streaming",
+      "kind": "media_article",
+      "verification": "original",
+      "sentiment": "info",
+      "metrics": {
+        "views": null,
+        "reposts": null,
+        "likes": null
+      },
+      "metricsCheckedAt": null,
+      "metricCheckLabel": "공개 조회수·재게시·좋아요 미표시",
+      "id": "dlgaming:A6523",
+      "region": "fr",
+      "title": "프랑스 DL GAMING의 Muniverse 유료 생중계권 안내",
+      "summary": "프랑스어 매체 DL GAMING이 2026 가요대제전의 Muniverse 유료 스트리밍권 25,000원, 프랑스 시청 시각, 일본 제외 시청 지역·자막·화질과 VOD 미제공을 안내합니다.",
+      "author": "David (La Rédac)",
+      "platform": "DL GAMING",
+      "language": "프랑스어",
+      "url": "https://dlgaming.fr/2026-mbc-gayo-daejejeon-line-up-complet-et-duos-du-31-decembre-idA6523.html",
+      "publishedAt": "2026-12-22T18:50:00+01:00",
+      "publishedLabel": "2026-12-22 18:50 CET · 원문 표기",
+      "note": "프랑스 대상 .fr 매체의 프랑스 시청 방법과 현지 시각 안내로 분류합니다. 작성자의 국적·실제 구매 여부는 확인되지 않았습니다. 행사 라인업 외에 유료 이용권 가격·시청 조건을 별도 단락으로 설명하며 팬 자발 구매 반응은 아닙니다.",
+      "supportingUrls": []
     }
   ],
   "history": [
-    {
-      "at": "2026-12-22T04:43:43.000+09:00",
-      "kind": "research",
-      "totalPosts": 61,
-      "streamingPosts": 61,
-      "regionCount": 7,
-      "knownViews": 76639,
-      "viewCoverage": 33,
-      "newPosts": 0,
-      "newStreamingPosts": 0
-    },
     {
       "at": "2026-12-22T04:48:42.000+09:00",
       "kind": "research",
@@ -3895,6 +3943,17 @@
       "viewCoverage": 34,
       "newPosts": 0,
       "newStreamingPosts": 0
+    },
+    {
+      "at": "2026-12-23T13:37:23.000+09:00",
+      "kind": "research",
+      "totalPosts": 66,
+      "streamingPosts": 66,
+      "regionCount": 7,
+      "knownViews": 76742,
+      "viewCoverage": 34,
+      "newPosts": 2,
+      "newStreamingPosts": 2
     }
   ],
   "methodology": {
