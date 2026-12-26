@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>뮤니버스 실시간 운영 현황</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 16px; color: #1c2940; background: #f4f6fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    button, select, input { font: inherit; }
+    button { cursor: pointer; }
+    button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #758cff; outline-offset: 2px; }
+    header { background: #101827; color: white; padding: 24px max(20px, calc((100vw - 1200px)/2)); display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+    header b { font-size: 12px; letter-spacing: .15em; color: #8bacff; }
+    h1 { font-size: 24px; margin: 5px 0; }
+    header small { color: #b6c2d4; }
+    main { max-width: 1240px; margin: auto; padding: 22px 18px 60px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 12px; }
+    .status { color: #4f5e74; font-size: 14px; line-height: 1.4; }
+    .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #e1a329; margin-right: 7px; }
+    .dot.ok { background: #16875b; }
+    .dot.bad { background: #c7384b; }
+    .refresh { border: 1px solid #cad3df; border-radius: 10px; background: white; padding: 10px 14px; min-height: 44px; white-space: nowrap; }
+    nav { display: flex; border-bottom: 1px solid #d7dee8; margin-bottom: 22px; gap: 4px; background: #f4f6fa; }
+    nav button { border: 0; border-bottom: 3px solid transparent; background: none; color: #52617b; font-weight: 700; padding: 12px 18px; min-height: 48px; }
+    nav button.on { border-color: #3656ca; color: #2646b0; }
+    section { display: none; }
+    section.on { display: block; }
+    .card { background: white; border: 1px solid #e1e7ee; border-radius: 13px; padding: 18px; margin-bottom: 16px; box-shadow: 0 2px 8px #15253b08; }
+    h2 { font-size: 18px; margin: 0 0 14px; }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+    .card-head h2 { margin-bottom: 4px; }
+    .image-link { display: none; color: #3154c2; font-size: 14px; font-weight: 700; padding: 6px 0; }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+    .metric { background: white; border: 1px solid #e1e7ee; border-radius: 12px; padding: 16px; }
+    .metric span { font-size: 14px; color: #52617b; }
+    .metric strong { display: block; font-size: 25px; margin-top: 5px; font-variant-numeric: tabular-nums; }
+    .muted { color: #5e6c81; font-size: 14px; line-height: 1.5; }
+    .empty { padding: 28px; text-align: center; color: #617087; border: 1px dashed #c9d2df; border-radius: 9px; }
+    .capture { max-width: 100%; height: auto; display: block; border: 1px solid #e0e5ed; border-radius: 9px; }
+    .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .controls input, .controls select { border: 1px solid #b9c6d8; background: white; border-radius: 10px; padding: 10px 12px; min-height: 44px; font-size: 16px; }
+    .controls input { min-width: 220px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 13px; }
+    .vote { border: 1px solid #dce4ef; border-radius: 12px; padding: 16px; min-width: 0; }
+    .vote h3 { font-size: 16px; line-height: 1.4; margin: 0 0 9px; overflow-wrap: anywhere; }
+    .vote-meta { color: #52617b; font-size: 14px; line-height: 1.5; }
+    .lumi-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin: 12px 0 8px; }
+    .lumi { padding: 10px 6px; border-radius: 9px; text-align: center; background: #f4f6fb; min-width: 0; }
+    .lumi span { display: block; font-size: 12px; color: #47566e; white-space: nowrap; }
+    .lumi strong { display: block; margin-top: 4px; font-size: 17px; font-variant-numeric: tabular-nums; }
+    .lumi.gold { background: #fff5da; }
+    .lumi.ad { background: #eaf4ff; }
+    .lumi.free { background: #f0edff; }
+    .lumi-total { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: #52617b; margin-bottom: 16px; }
+    .source-times { display: flex; gap: 7px; flex-wrap: wrap; margin: -4px 0 14px; }
+    .source-time { padding: 6px 9px; border-radius: 7px; background: #eaf5ef; color: #22633e; font-size: 12px; line-height: 1.4; }
+    .source-time.late { background: #fff0ef; color: #a42b3b; }
+    .cand { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; font-size: 14px; line-height: 1.4; margin-top: 12px; }
+    .cand span { overflow-wrap: anywhere; }
+    .cand b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .bar { height: 6px; background: #eef0f7; border-radius: 6px; margin-top: 5px; }
+    .bar i { height: 6px; background: #6962df; display: block; border-radius: 6px; }
+    .tablewrap { overflow: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; }
+    th, td { padding: 10px; border-bottom: 1px solid #e9edf3; font-size: 14px; text-align: left; }
+    th { background: #f7f9fc; color: #52617b; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .option td { background: #fafbfe; color: #5e6c81; }
+    .option td:first-child { padding-left: 28px; }
+    .sale-cards { display: none; }
+    .sale-card { border: 1px solid #dce4ef; border-radius: 13px; padding: 16px; margin-bottom: 12px; background: #fff; }
+    .sale-card h3 { font-size: 16px; line-height: 1.4; margin: 0; overflow-wrap: anywhere; }
+    .sale-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .sale-status { font-size: 13px; font-weight: 700; color: #3c5872; background: #edf3f9; border-radius: 8px; padding: 5px 8px; white-space: nowrap; }
+    .sale-card .orders { color: #5e6c81; font-size: 13px; margin: 9px 0; }
+    .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    .stat { background: #f4f7fb; border-radius: 9px; padding: 9px 7px; text-align: center; min-width: 0; }
+    .stat span { display: block; font-size: 12px; color: #52617b; }
+    .stat strong { display: block; font-size: 18px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+    .option-list { border-top: 1px solid #e6ebf2; margin-top: 14px; padding-top: 12px; }
+    .option-list h4 { font-size: 14px; margin: 0 0 10px; }
+    .option-item { padding: 10px 0; border-top: 1px solid #edf0f5; }
+    .option-item:first-of-type { border-top: 0; padding-top: 0; }
+    .option-name { font-size: 14px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; margin-bottom: 8px; }
+    @media (max-width: 700px) {
+      header { padding: 18px 16px 16px; align-items: flex-start; }
+      header h1 { font-size: 21px; }
+      header small:last-child { font-size: 13px; }
+      header > small { display: none; }
+      main { padding: 16px 12px calc(36px + env(safe-area-inset-bottom)); }
+      .top { align-items: stretch; margin-bottom: 10px; }
+      .status { align-self: center; min-width: 0; }
+      .refresh { padding: 9px 11px; font-size: 14px; }
+      nav { position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 0 -12px 16px; padding: 0 12px; box-shadow: 0 4px 10px #15253b08; }
+      nav button { padding: 11px 4px; }
+      .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      .metric { padding: 13px; }
+      .metric strong { font-size: 21px; }
+      .card { padding: 15px; margin-bottom: 12px; }
+      .grid { grid-template-columns: minmax(0, 1fr); }
+      .controls { display: grid; grid-template-columns: 1fr; gap: 9px; }
+      .controls input, .controls select { width: 100%; min-width: 0; }
+      .image-link { display: inline-block; }
+      .tablewrap { display: none; }
+      .sale-cards { display: block; }
+      .vote { padding: 14px; }
+    }
+    @media (max-width: 380px) {
+      .top { flex-wrap: wrap; }
+      .refresh { width: 100%; }
+      .sale-card-head { display: block; }
+      .sale-status { display: inline-block; margin-top: 7px; }
+    }
+  </style>
+</head>
+<body>
+  <header><div><b>MUNIVERSE</b><h1>실시간 운영 현황</h1><small>대시보드 캡처 · 진행 중 투표 · 판매 중 상품</small></div><small>운영 현황</small></header>
+  <main>
+    <div class="top"><div class="status" role="status" aria-live="polite"><i id="dot" class="dot"></i><span id="status">데이터를 불러오는 중</span></div><button id="refresh" class="refresh" type="button">지금 새로고침</button></div>
+    <div id="source-times" class="source-times" aria-label="항목별 실제 수집 시각"></div>
+    <nav aria-label="운영 현황" role="tablist">
+      <button id="tab-dashboard" role="tab" aria-controls="dashboard" aria-selected="true" data-tab="dashboard" class="on" type="button">대시보드</button>
+      <button id="tab-votes" role="tab" aria-controls="votes" aria-selected="false" data-tab="votes" type="button">투표</button>
+      <button id="tab-sales" role="tab" aria-controls="sales" aria-selected="false" data-tab="sales" type="button">판매</button>
+    </nav>
+    <section id="dashboard" class="on" role="tabpanel" aria-labelledby="tab-dashboard">
+      <div id="metrics" class="metrics"></div>
+      <div class="card">
+        <div class="card-head"><div><h2>어드민 메인 화면</h2><small id="captured" class="muted"></small></div><a id="image-open" class="image-link" target="_blank" rel="noopener" href="/api/image">캡처 원본 확대</a></div>
+        <div id="image" class="empty">첫 캡처를 기다리고 있습니다.</div>
+      </div>
+    </section>
+    <section id="votes" role="tabpanel" aria-labelledby="tab-votes">
+      <div class="card"><h2>진행 중 투표</h2>
+        <div class="controls"><select id="category" aria-label="투표 카테고리"><option value="">전체 카테고리</option></select><input id="vote-search" type="search" aria-label="투표명 또는 후보 검색" placeholder="투표명·후보 검색"></div>
+        <p id="vote-summary" class="muted"></p><div id="vote-list" class="grid"></div>
+      </div>
+    </section>
+    <section id="sales" role="tabpanel" aria-labelledby="tab-sales">
+      <div class="card"><h2>판매 중 상품</h2>
+        <div class="controls"><input id="sale-search" type="search" aria-label="상품명 또는 옵션 검색" placeholder="상품명·옵션 검색"><select id="sale-sort" aria-label="판매 상품 정렬"><option value="total">판매 수량 많은 순</option><option value="domestic">국내 판매 많은 순</option><option value="overseas">해외 판매 많은 순</option><option value="name">상품명순</option></select></div>
+        <p id="sale-summary" class="muted"></p>
+        <div class="tablewrap"><table><thead><tr><th>상품 / 옵션</th><th>상태</th><th class="num">국내</th><th class="num">해외</th><th class="num">계</th><th class="num">결제완료 주문</th></tr></thead><tbody id="sale-body"></tbody></table></div>
+        <div id="sale-cards" class="sale-cards"></div>
+      </div>
+    </section>
+  </main>
+  <script>
+    var state = null;
+    var apiBase = document.documentElement.dataset.apiBase || '';
+    var snapshotUrl = apiBase ? apiBase + '/public-snapshot' : '/api/snapshot';
+    var imageUrl = apiBase ? apiBase + '/public-image' : '/api/image';
+    var refreshing = false;
+    var lastFetchAt = 0;
+    var fmt = function(x) { return Number.isFinite(x) ? x.toLocaleString('ko-KR') : '—'; };
+    var esc = function(x) { return String(x == null ? '' : x).replace(/[&<>"']/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+    function status(text, mode) { document.getElementById('status').textContent = text; document.getElementById('dot').className = 'dot ' + mode; }
+    function parsedTime(value) {
+      if (!value) return NaN;
+      return Date.parse(/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(value) ? value.replace(' ', 'T') + '+09:00' : value);
+    }
+    function sourceStatus() {
+      if (!state) return;
+      var sources = [['대시보드', state.capturedAt], ['투표', state.voteCheckedAt], ['판매', state.salesCheckedAt]];
+      var stale = sources.filter(function(s) { return !Number.isFinite(parsedTime(s[1])) || Date.now() - parsedTime(s[1]) > 120000; });
+      document.getElementById('source-times').innerHTML = sources.map(function(s) {
+        var time = parsedTime(s[1]), late = !Number.isFinite(time) || Date.now() - time > 120000;
+        return '<span class="source-time' + (late ? ' late' : '') + '">' + s[0] + ' ' + (Number.isFinite(time) ? new Date(time).toLocaleTimeString('ko-KR', {timeZone:'Asia/Seoul',hour12:false}) : '미수집') + (late ? ' · 지연' : '') + '</span>';
+      }).join('');
+      status(stale.length ? stale.map(function(s) { return s[0]; }).join('·') + ' 수집 지연' : '1분 자동 갱신 중', stale.length ? 'bad' : 'ok');
+    }
+    function activateTab(id) {
+      if (!['dashboard', 'votes', 'sales'].includes(id)) id = 'dashboard';
+      document.querySelectorAll('nav button').forEach(function(b) { var on = b.dataset.tab === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', String(on)); });
+      document.querySelectorAll('main section').forEach(function(s) { s.classList.toggle('on', s.id === id); });
+    }
+    document.querySelectorAll('nav button').forEach(function(b) { b.onclick = function() { location.hash = b.dataset.tab; activateTab(b.dataset.tab); }; });
+    window.addEventListener('hashchange', function() { activateTab(location.hash.slice(1)); });
+    activateTab(location.hash.slice(1));
+    function dashboard() {
+      var d = state.dashboard || {};
+      var m = [['최근 30분 접속', d.users30m], ['어제 DAU', d.dau], ['오늘 결제액', d.revenueToday, true], ['진행 투표', d.activeVotes]];
+      document.getElementById('metrics').innerHTML = m.map(function(x) { return '<div class="metric"><span>' + esc(x[0]) + '</span><strong>' + (x[2] && Number.isFinite(x[1]) ? '₩' : '') + fmt(x[1]) + '</strong></div>'; }).join('');
+      document.getElementById('captured').textContent = state.capturedAt ? new Date(state.capturedAt).toLocaleString('ko-KR', {timeZone:'Asia/Seoul'}) + ' 기준' : '';
+      var img = document.getElementById('image');
+      var link = document.getElementById('image-open');
+      if (state.hasScreenshot) {
+        var url = imageUrl + '?t=' + encodeURIComponent(state.capturedAt || '');
+        img.innerHTML = '<img class="capture" alt="어드민 최신 화면" src="' + url + '">';
+        img.className = '';
+        link.href = url;
+        link.style.display = 'inline-block';
+      } else {
+        img.textContent = '첫 캡처를 기다리고 있습니다.';
+        img.className = 'empty';
+        link.style.display = 'none';
+      }
+    }
+    function votes() {
+      var all = state.votes || [], sel = document.getElementById('category'), current = sel.value;
+      sel.innerHTML = '<option value="">전체 카테고리</option>' + Array.from(new Set(all.map(function(v) { return v.category || '미분류'; }))).sort().map(function(c) { return '<option value="' + esc(c) + '">' + esc(c) + '</option>'; }).join('');
+      sel.value = current;
+      var q = document.getElementById('vote-search').value.toLowerCase();
+      var list = all.filter(function(v) { return (!sel.value || (v.category || '미분류') === sel.value) && (!q || (v.title || '').toLowerCase().includes(q) || (v.candidates || []).some(function(c) { return (c.name || '').toLowerCase().includes(q); })); });
+      document.getElementById('vote-summary').textContent = '진행 중 ' + fmt(all.length) + '건 · 표시 ' + fmt(list.length) + '건 · 후보별 상위 5위 · 루미는 투표별 누적 사용량';
+      document.getElementById('vote-list').innerHTML = list.length ? list.map(function(v) {
+        var top = Math.max(1, ...(v.candidates || []).map(function(c) { return c.votes || 0; }));
+        var meta = esc(v.category || '미분류') + (Number.isFinite(v.totalVotes) ? ' · 총 ' + fmt(v.totalVotes) + '표' : '');
+        var lumi = '<div class="lumi-grid" aria-label="루미별 사용량">' + [['골드루미',v.gold,'gold'],['애드루미',v.ad,'ad'],['프리루미',v.free,'free']].map(function(x) { return '<div class="lumi ' + x[2] + '"><span>' + x[0] + '</span><strong>' + fmt(x[1]) + '</strong></div>'; }).join('') + '</div><div class="lumi-total"><span>사용량 합계</span><b>' + fmt(v.lumiUsed) + ' 루미</b></div>';
+        return '<article class="vote"><h3>' + esc(v.title) + '</h3><div class="vote-meta">' + meta + '</div>' + lumi + (v.candidates || []).slice(0, 5).map(function(c, i) { return '<div class="cand"><span>' + (i + 1) + '위 ' + esc(c.name) + '</span><b>' + fmt(c.votes) + '표</b></div><div class="bar"><i style="width:' + Math.max(0, Math.round((c.votes || 0) / top * 100)) + '%"></i></div>'; }).join('') + '</article>';
+      }).join('') : '<div class="empty">표시할 검증된 투표 데이터가 없습니다.</div>';
+    }
+    function statRow(x) { return '<div class="stat-row"><div class="stat"><span>국내</span><strong>' + fmt(x.domestic) + '</strong></div><div class="stat"><span>해외</span><strong>' + fmt(x.overseas) + '</strong></div><div class="stat"><span>계</span><strong>' + fmt(x.total) + '</strong></div></div>'; }
+    function sales() {
+      var all = state.sales || [], q = document.getElementById('sale-search').value.toLowerCase(), sort = document.getElementById('sale-sort').value;
+      var list = all.filter(function(s) { return (s.name || '').toLowerCase().includes(q) || (s.options || []).some(function(o) { return (o.name || '').toLowerCase().includes(q); }); }).slice();
+      list.sort(function(a, b) { return sort === 'name' ? (a.name || '').localeCompare(b.name || '', 'ko') : (b[sort] || 0) - (a[sort] || 0); });
+      document.getElementById('sale-summary').textContent = '상품 ' + fmt(all.length) + '건 · 표시 ' + fmt(list.length) + '건 · 결제완료 수량' + (state.saleScope ? ' · ' + state.saleScope : '');
+      document.getElementById('sale-body').innerHTML = list.length ? list.map(function(s) {
+        return '<tr><td>' + esc(s.name) + '</td><td>' + esc(s.status || '판매중') + '</td><td class="num">' + fmt(s.domestic) + '</td><td class="num">' + fmt(s.overseas) + '</td><td class="num">' + fmt(s.total) + '</td><td class="num">' + fmt(s.orders) + '</td></tr>' + (s.options || []).map(function(o) { return '<tr class="option"><td>↳ ' + esc(o.name) + '</td><td></td><td class="num">' + fmt(o.domestic) + '</td><td class="num">' + fmt(o.overseas) + '</td><td class="num">' + fmt(o.total) + '</td><td></td></tr>'; }).join('');
+      }).join('') : '<tr><td colspan="6" class="muted">표시할 검증된 판매 데이터가 없습니다.</td></tr>';
+      document.getElementById('sale-cards').innerHTML = list.length ? list.map(function(s) {
+        return '<article class="sale-card"><div class="sale-card-head"><h3>' + esc(s.name) + '</h3><span class="sale-status">' + esc(s.status || '판매중') + '</span></div><div class="orders">결제완료 주문 ' + fmt(s.orders) + '건</div>' + statRow(s) + ((s.options || []).length ? '<div class="option-list"><h4>옵션별 판매</h4>' + s.options.map(function(o) { return '<div class="option-item"><div class="option-name">' + esc(o.name) + '</div>' + statRow(o) + '</div>'; }).join('') + '</div>' : '') + '</article>';
+      }).join('') : '<div class="empty">표시할 검증된 판매 데이터가 없습니다.</div>';
+    }
+    async function refresh() {
+      if (refreshing) return;
+      refreshing = true;
+      var button = document.getElementById('refresh');
+      button.disabled = true;
+      button.textContent = '불러오는 중';
+      try {
+        var r = await fetch(snapshotUrl, {cache:'no-store', signal: AbortSignal.timeout(15000)});
+        if (!r.ok) throw Error('HTTP ' + r.status);
+        state = await r.json();
+        lastFetchAt = Date.now();
+        dashboard(); votes(); sales();
+        sourceStatus();
+      } catch (e) { status('조회 실패 · 잠시 후 다시 시도합니다', 'bad'); }
+      finally { refreshing = false; button.disabled = false; button.textContent = '지금 새로고침'; }
+    }
+    document.getElementById('refresh').onclick = refresh;
+    ['category', 'vote-search', 'sale-search', 'sale-sort'].forEach(function(id) {
+      document.getElementById(id).addEventListener(id === 'category' || id === 'sale-sort' ? 'change' : 'input', function() { if (state) (id === 'category' || id === 'vote-search' ? votes : sales)(); });
+    });
+    refresh();
+    setInterval(refresh, 60000);
+    setInterval(sourceStatus, 15000);
+    document.addEventListener('visibilitychange', function() { if (!document.hidden && Date.now() - lastFetchAt > 10000) refresh(); });
+    window.addEventListener('online', refresh);
+  </script>
+</body>
+</html>
+
