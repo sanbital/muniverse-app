@@ -113,6 +113,11 @@
     .year-end-project dl { margin: 18px 0 0; padding-top: 8px; border-top: 1px solid #e6ebf2; }
     .year-end-project dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 9px 0; font-size: 14px; }
     .year-end-project dt { color: #52617b; }
+    .shipping-summary { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 12px; padding:12px 14px; margin:12px 0; background:#eaf6f1; color:#11644c; border-radius:10px; font-variant-numeric:tabular-nums; }
+    .shipping-summary b+b { font-size:20px; }
+    .shipping-summary small { width:100%; text-align:right; }
+    .year-end-project dd small.shipping-detail { color:#11644c; font-weight:700; }
+    #year-end-inclusive { font-weight:700; color:#11644c; }
     .year-end-project dd { margin: 0; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
     .year-end-project dd small { display: block; color: #5e6c81; font-weight: 400; margin-top: 3px; }
     .year-end-note { margin: 12px 0 0; font-size: 12px; color: #5e6c81; line-height: 1.6; }
@@ -197,9 +202,9 @@
     </section>
     <section id="year-end" role="tabpanel" aria-labelledby="tab-year-end">
       <div class="year-end-heading"><h2>2026 연말 시상식 매출</h2><p class="muted">종료된 투표 실적과 현재 판매 중인 연기대상·가요대제전 스트리밍을 함께 조회합니다.</p></div>
-      <div class="card year-end-total"><div><h3>매출 환산 합계</h3><strong id="year-end-total">집계 중</strong><p id="year-end-total-note" class="muted"></p></div><p class="muted">골드·애드루미 + 스트리밍 상품 결제액 환산</p></div>
+      <div class="card year-end-total"><div><h3>매출 환산 합계 · 배송비 제외</h3><strong id="year-end-total">집계 중</strong><p id="year-end-inclusive" hidden></p><p id="year-end-total-note" class="muted"></p></div><p class="muted">골드·애드루미 + 스트리밍 상품 결제액 환산</p></div>
       <div id="year-end-projects" class="year-end-grid"></div>
-      <div class="card year-end-method"><h2>집계 기준</h2><p class="muted">투표는 골드루미 사용량 × 10원 + 애드루미 사용량 × 1.5원으로 환산합니다. 프리루미는 0원입니다. 애뉴얼 엠 픽은 예선·결선 각 6개 부문을 합산했고, 베스트 OST 투표와 함께 2026년 12월 29일 종료 통계를 확인했습니다. 애드루미 환산액은 소수 원을 유지합니다.</p><p class="muted">스트리밍은 가요대제전 빨간나무 리워드 1·2·3과 연기대상 PREMIUM TICKET 정식 상품의 결제완료 내역을 합산합니다. 현금 결제액에 실제 사용된 골드루미 × 10원, 애드루미 × 1.5원을 더하며 프리루미는 0원입니다. 현금과 사용 루미가 모두 없는 무료 발급은 0원이며 테스트 상품과 배송비는 제외합니다. 해외 현금 결제는 오늘을 제외한 최근 7일 중 공시 환율의 산술평균으로 환산합니다. 결제 수수료 차감 전 금액이며 정산액과 차이가 있을 수 있습니다.</p><p id="year-end-fx" class="muted"></p><p id="year-end-updated" class="year-end-note">스트리밍 판매 데이터 수집을 기다리고 있습니다.</p></div>
+      <div class="card year-end-method"><h2>집계 기준</h2><p class="muted">투표는 골드루미 사용량 × 10원 + 애드루미 사용량 × 1.5원으로 환산합니다. 프리루미는 0원입니다. 애뉴얼 엠 픽은 예선·결선 각 6개 부문을 합산했고, 베스트 OST 투표와 함께 2026년 12월 29일 종료 통계를 확인했습니다. 애드루미 환산액은 소수 원을 유지합니다.</p><p class="muted">스트리밍은 가요대제전 빨간나무 리워드 1·2·3과 연기대상 PREMIUM TICKET 정식 상품의 결제완료 내역을 합산합니다. 현금 결제액에 실제 사용된 골드루미 × 10원, 애드루미 × 1.5원을 더하며 프리루미는 0원입니다. 현금과 사용 루미가 모두 없는 무료 발급은 0원이며 테스트 상품은 제외합니다. 기본 합계는 배송비를 제외하며, 배송비 포함 금액에는 가요대제전 주문에서 결제한 배송비를 더합니다. 해외 현금 결제는 오늘을 제외한 최근 7일 중 공시 환율의 산술평균으로 환산합니다. 결제 수수료 차감 전 금액이며 정산액과 차이가 있을 수 있습니다.</p><p id="year-end-fx" class="muted"></p><p id="year-end-updated" class="year-end-note">스트리밍 판매 데이터 수집을 기다리고 있습니다.</p></div>
     </section>
     <section id="streaming" role="tabpanel" aria-labelledby="tab-streaming">
       <div class="diffusion-heading"><div><div class="diffusion-kicker">2026 MBC 가요대제전 · 전 세계 공개 채널</div><h2>스트리밍권 확산 현황</h2><p id="diffusion-updated" class="muted">조사 자료를 불러오는 중</p></div><span class="diffusion-cadence">5분 간격 조사</span></div>
@@ -238,14 +243,19 @@
     function yearEndModel(sales,payments,fx) {
       var preliminaryGold=1922221,finalGold=2608033,ostGold=1658219,preliminaryAd=968385,finalAd=1017780,ostAd=853825;
       var all=Array.isArray(sales)?sales:[],verified=validYearEndPayments(payments);
+      function convertMoney(values) {
+        if (!values || !['KRW','USD','JPY'].every(function(c){return Number.isFinite(values[c]) && values[c]>=0;})) return null;
+        if (values.USD && !(fx && Number.isFinite(fx.usdKrw) && fx.usdKrw>0)) return null;
+        if (values.JPY && !(fx && Number.isFinite(fx.jpyKrw) && fx.jpyKrw>0)) return null;
+        return Math.round(values.KRW + values.USD*(fx && fx.usdKrw || 0) + values.JPY*(fx && fx.jpyKrw || 0));
+      }
       function receipt(p,name) {
         var live=all.filter(function(s){return s.name===name;}),quantity=live.length===1&&Number.isSafeInteger(live[0].total)?live[0].total:null;
         var liveOrders=live.length===1&&Number.isSafeInteger(live[0].orders)?live[0].orders:null;
         var amounts=p?p.amounts:null,lumy=p?(p.lumy||{gold:0,ad:0,free:0}):null;
-        var fxReady=amounts&&(!amounts.USD||fx&&Number.isFinite(fx.usdKrw)&&fx.usdKrw>0)&&(!amounts.JPY||fx&&Number.isFinite(fx.jpyKrw)&&fx.jpyKrw>0);
-        var cashAmount=fxReady?Math.round(amounts.KRW+amounts.USD*(fx&&fx.usdKrw||0)+amounts.JPY*(fx&&fx.jpyKrw||0)):null;
+        var cashAmount=convertMoney(amounts),shippingAmount=convertMoney(p && p.shipping);
         var lumyAmount=lumy?lumy.gold*10+lumy.ad*1.5:null;
-        return {quantity:p?p.quantity:null,orders:p?p.orders:null,freeOrders:p?p.freeOrders:null,liveQuantity:quantity,liveOrders:liveOrders,amounts:amounts,lumy:lumy,cashAmount:cashAmount,lumyAmount:lumyAmount,amount:cashAmount===null||lumyAmount===null?null:cashAmount+lumyAmount};
+        return {shipping:p && p.shipping,shippingAmount:shippingAmount,quantity:p?p.quantity:null,orders:p?p.orders:null,freeOrders:p?p.freeOrders:null,liveQuantity:quantity,liveOrders:liveOrders,amounts:amounts,lumy:lumy,cashAmount:cashAmount,lumyAmount:lumyAmount,amount:cashAmount===null||lumyAmount===null?null:cashAmount+lumyAmount};
       }
       var products=[1,2,3].map(function(reward){var p=verified?payments.products.find(function(x){return x.reward===reward;}):null;return Object.assign({reward:reward},receipt(p,'[빨간나무 리워드 Rewards '+reward+'] 2026 MBC 가요대제전 LIVE TICKET'));});
       var drama=receipt(verified?payments.drama:null,'2026 MBC 연기대상 PREMIUM TICKET');
@@ -254,7 +264,8 @@
       var preliminary=preliminaryGoldAmount+preliminaryAdAmount,final=finalGoldAmount+finalAdAmount,ost=ostGoldAmount+ostAdAmount;
       var complete=products.every(function(p){return p.amount!==null;});
       var streaming=complete?products.reduce(function(n,p){return n+p.amount;},0):null;
-      return {preliminaryAd:preliminaryAd,finalAd:finalAd,ostAd:ostAd,preliminaryGoldAmount:preliminaryGoldAmount,finalGoldAmount:finalGoldAmount,ostGoldAmount:ostGoldAmount,preliminaryAdAmount:preliminaryAdAmount,finalAdAmount:finalAdAmount,ostAdAmount:ostAdAmount,annualGoldAmount:preliminaryGoldAmount+finalGoldAmount,annualAdAmount:preliminaryAdAmount+finalAdAmount,preliminaryGold:preliminaryGold,finalGold:finalGold,ostGold:ostGold,preliminary:preliminary,final:final,annual:preliminary+final,ost:ost,voteSubtotal:preliminary+final+ost,products:products,streaming:streaming,drama:drama,quantity:verified?products.reduce(function(n,p){return n+p.quantity;},0):null,freeOrders:verified?products.reduce(function(n,p){return n+p.freeOrders;},0):null,countsMatch:verified&&products.concat(drama).every(function(p){return p.liveQuantity===p.quantity&&p.liveOrders===p.orders;}),checkedAt:verified?payments.checkedAt:null,total:streaming===null||drama.amount===null?null:preliminary+final+ost+streaming+drama.amount};
+      var shipping=products.every(function(p){return p.shippingAmount!==null;})?products.reduce(function(sum,p){return sum+p.shippingAmount;},0):null;
+      return {shipping:shipping,preliminaryAd:preliminaryAd,finalAd:finalAd,ostAd:ostAd,preliminaryGoldAmount:preliminaryGoldAmount,finalGoldAmount:finalGoldAmount,ostGoldAmount:ostGoldAmount,preliminaryAdAmount:preliminaryAdAmount,finalAdAmount:finalAdAmount,ostAdAmount:ostAdAmount,annualGoldAmount:preliminaryGoldAmount+finalGoldAmount,annualAdAmount:preliminaryAdAmount+finalAdAmount,preliminaryGold:preliminaryGold,finalGold:finalGold,ostGold:ostGold,preliminary:preliminary,final:final,annual:preliminary+final,ost:ost,voteSubtotal:preliminary+final+ost,products:products,streaming:streaming,drama:drama,quantity:verified?products.reduce(function(n,p){return n+p.quantity;},0):null,freeOrders:verified?products.reduce(function(n,p){return n+p.freeOrders;},0):null,countsMatch:verified&&products.concat(drama).every(function(p){return p.liveQuantity===p.quantity&&p.liveOrders===p.orders;}),checkedAt:verified?payments.checkedAt:null,total:streaming===null||drama.amount===null?null:preliminary+final+ost+streaming+drama.amount};
     }
     function yearEndFxWindow(now) {
       var today = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
@@ -301,10 +312,13 @@
     function yearEndRevenue() {
       var model=yearEndModel(state && state.sales,yearEndPaymentData(),yearEndFx), checked=state && state.salesCheckedAt;
       document.getElementById('year-end-total').textContent=model.total===null?'환율·결제 집계 대기':won(model.total);
+      var inclusive=document.getElementById('year-end-inclusive');
+      inclusive.hidden=model.total===null || model.shipping===null;
+      inclusive.textContent=inclusive.hidden?'':'가요대제전 배송비 포함 '+won(model.total+model.shipping);
       document.getElementById('year-end-total-note').textContent=model.total===null?'확인된 투표 환산액 '+won(model.voteSubtotal):'4개 항목 합산 · 가요대제전 '+fmt(model.quantity)+'개 · 연기대상 '+fmt(model.drama.quantity)+'개'+(model.countsMatch?'':' · 추가 판매분 금액 확인 중');
       var annual='<article class="card year-end-project"><span class="year-end-badge">투표 종료 · 예선 + 결선</span><h3>애뉴얼 엠 픽</h3><strong class="project-amount">'+won(model.annual)+'</strong><p class="muted">예선·결선 각 6개 부문 · 골드 + 애드</p><p class="year-end-note">골드 '+won(model.annualGoldAmount)+' · 애드 '+won(model.annualAdAmount)+'</p><dl><div><dt>예선</dt><dd>'+won(model.preliminary)+'<small>골드루미 '+fmt(model.preliminaryGold)+'개 × 10원</small><small>애드루미 '+fmt(model.preliminaryAd)+'개 × 1.5원</small></dd></div><div><dt>결선</dt><dd>'+won(model.final)+'<small>골드루미 '+fmt(model.finalGold)+'개 × 10원</small><small>애드루미 '+fmt(model.finalAd)+'개 × 1.5원</small></dd></div></dl><p class="year-end-note">2026.12.07 ~ 12.28 진행 · 12.29 최종 통계 확인</p></article>';
       var ost='<article class="card year-end-project"><span class="year-end-badge">투표 종료</span><h3>연기대상 베스트 OST 투표</h3><strong class="project-amount">'+won(model.ost)+'</strong><p class="muted">베스트 OST상 골드·애드루미 환산액</p><dl><div><dt>골드루미</dt><dd>'+won(model.ostGoldAmount)+'<small>'+fmt(model.ostGold)+'개 × 10원</small></dd></div><div><dt>애드루미</dt><dd>'+won(model.ostAdAmount)+'<small>'+fmt(model.ostAd)+'개 × 1.5원</small></dd></div></dl><p class="year-end-note">2026.12.11 ~ 12.24 진행 · 12.29 최종 통계 확인</p></article>';
-      var streaming='<article class="card year-end-project"><span class="year-end-badge live">판매 중 · 현금 + 루미 결제</span><h3>가요대제전 스트리밍</h3><strong class="project-amount">'+(model.streaming===null?'집계 대기':won(model.streaming))+'</strong><p class="muted">상품 결제액 + 사용 루미 환산 · 배송비 제외</p><dl>'+model.products.map(function(p){return '<div><dt>리워드 '+p.reward+'</dt><dd>'+won(p.amount)+'<small>'+(p.amounts?yearEndCurrencyLine(p.amounts):'통화별 금액 미확인')+'</small>'+(yearEndLumyLine(p.lumy)?'<small>'+yearEndLumyLine(p.lumy)+'</small>':'')+'<small>'+(p.quantity===null?'수량 미확인':fmt(p.quantity)+'개 · '+fmt(p.orders)+'건')+(p.liveQuantity!==null&&p.liveQuantity!==p.quantity?' · 최신 수량 '+fmt(p.liveQuantity)+'개':'')+'</small></dd></div>';}).join('')+'</dl><p class="year-end-note">결제·루미 사용 확인 '+yearEndTime(model.checkedAt)+' (KST) · 프로그램에서 1분 자동 집계</p></article>';
+      var streaming='<article class="card year-end-project"><span class="year-end-badge live">판매 중 · 현금 + 루미 결제</span><h3>가요대제전 스트리밍</h3><strong class="project-amount">'+(model.streaming===null?'집계 대기':won(model.streaming))+'</strong><p class="muted">배송비 제외 · 상품 결제액 + 사용 루미 환산</p><div class="shipping-summary"><b>배송비 포함</b><b>'+(model.shipping===null||model.streaming===null?'집계 대기':won(model.streaming+model.shipping))+'</b>'+(model.shipping===null?'':'<small>배송비 '+won(model.shipping)+'</small>')+'</div><dl>'+model.products.map(function(p){return '<div><dt>리워드 '+p.reward+'</dt><dd>'+won(p.amount)+(p.shippingAmount===null||p.amount===null?'':'<small class="shipping-detail">배송비 포함 '+won(p.amount+p.shippingAmount)+'</small><small>배송비 '+yearEndCurrencyLine(p.shipping)+'</small>')+'<small>상품 '+(p.amounts?yearEndCurrencyLine(p.amounts):'통화별 금액 미확인')+'</small>'+(yearEndLumyLine(p.lumy)?'<small>'+yearEndLumyLine(p.lumy)+'</small>':'')+'<small>'+(p.quantity===null?'수량 미확인':fmt(p.quantity)+'개 · '+fmt(p.orders)+'건')+(p.liveQuantity!==null&&p.liveQuantity!==p.quantity?' · 최신 수량 '+fmt(p.liveQuantity)+'개':'')+'</small></dd></div>';}).join('')+'</dl><p class="year-end-note">결제·루미 사용 확인 '+yearEndTime(model.checkedAt)+' (KST) · 프로그램에서 1분 자동 집계</p></article>';
       var d=model.drama;
       var dramaCard='<article class="card year-end-project"><span class="year-end-badge live">판매 중 · 정식 프리미엄 티켓</span><h3>연기대상 스트리밍</h3><strong class="project-amount">'+(d.amount===null?'집계 대기':won(d.amount))+'</strong><p class="muted">2026 MBC 연기대상 PREMIUM TICKET</p><dl><div><dt>판매 수량</dt><dd>'+fmt(d.quantity)+'개<small>결제완료 '+fmt(d.orders)+'건</small></dd></div><div><dt>현금 결제</dt><dd>'+won(d.cashAmount)+'</dd></div><div><dt>루미 결제</dt><dd>'+won(d.lumyAmount)+'<small>'+yearEndLumyLine(d.lumy)+'</small></dd></div></dl><p class="year-end-note">사용 루미 없는 무료 발급 '+fmt(d.freeOrders)+'건 · 테스트 상품 제외<br>결제·루미 사용 확인 '+yearEndTime(model.checkedAt)+' (KST)</p></article>';
       document.getElementById('year-end-projects').innerHTML=annual+ost+dramaCard+streaming;
